@@ -11320,7 +11320,7 @@ Esta tercera entrega suma la implementación y el despliegue del Sprint 2 y la v
 
 ## Video App Validation
 
-En esta sección se documenta la validación de las aplicaciones de Serenia ya construidas, y no del prototipo de la sección 4.3.2, con personas de los dos segmentos objetivo: los adultos mayores que viven solos usan la aplicación Android y los familiares a distancia, la aplicación Flutter. Cada sesión se grabó en un video independiente, y para cada una se presenta la captura, la ficha de la persona entrevistada, el registro de las tareas que realizó por su cuenta, con los errores y la ayuda requerida, el enlace al video y un resumen de sus apreciaciones. La evidencia de la distribución de la aplicación Android a los testers se presenta en la sección 4.2.2.8.
+En esta sección se documenta la validación de las aplicaciones de Serenia ya construidas, y no del prototipo, con personas de los dos segmentos objetivo: los adultos mayores que viven solos usan la aplicación Android y los familiares a distancia, la aplicación Flutter. Cada sesión se grabó en un video independiente, y para cada una se presenta la captura, la ficha de la persona entrevistada, el registro de las tareas que realizó por su cuenta, con los errores y la ayuda requerida, el enlace al video y un resumen de sus apreciaciones.
 
 ### Segmento 1: Adultos mayores que viven solos
 
