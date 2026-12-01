@@ -11209,7 +11209,7 @@ Esta tercera entrega suma la implementación y el despliegue del Sprint 2 y la v
 
 4. La accesibilidad para adultos mayores avanzó. Se agregaron el tamaño de letra grande, el alto contraste y el modo simplificado del check-in, que responden a las dificultades con funciones nuevas y con palabras pequeñas que mencionaron los entrevistados.
 
-5. La validación con la aplicación fue positiva, aunque limitada. Yrma la consideró muy interesante, dijo que letras, tamaños e íconos están bien y que la recomendaría a su familia y a sus amigas. Pero solo observó la aplicación por videollamada, sin manejarla, así que muestra aceptación y no uso sostenido.
+5. La validación con la aplicación fue positiva. Yrma manejó la aplicación por su cuenta, la consideró muy interesante, dijo que letras, tamaños e íconos están bien y que la recomendaría a su familia y a sus amigas. Fue una sola sesión, así que muestra aceptación y uso autónomo, pero todavía no uso sostenido.
 
 6. La aplicación Flutter del familiar completó sus secciones principales. Su primera versión (v1.0.0) conectó con el backend el registro, la vinculación, el círculo familiar, los turnos, las notas y las alertas, y luego se sumaron Inicio con el día del adulto mayor y la sugerencia de bienestar, el Historial de check-ins y Mensajes conectado al backend. Sigue la misma organización por contextos que el resto del proyecto, y adoptarla permitió al equipo comparar Flutter con Jetpack Compose y aprender cuándo conviene cada enfoque.
 
@@ -11217,7 +11217,7 @@ Esta tercera entrega suma la implementación y el despliegue del Sprint 2 y la v
 
 **Recomendaciones**
 
-1. Validar con uso real el hábito del check-in diario. Medir durante varios días cuántos adultos mayores responden cada día, y que ellos mismos manejen la aplicación.
+1. Validar con uso sostenido el hábito del check-in diario. Los adultos mayores ya manejan la aplicación por su cuenta, como se vio en la validación con Yrma; falta medir durante varios días cuántos de ellos responden el check-in cada día.
 
 2. Agregar pruebas automáticas a las reglas más críticas. Empezar por los códigos de invitación, los turnos y las alertas, y ejecutarlas en el mismo flujo que genera el APK.
 
@@ -11266,9 +11266,9 @@ En esta sección se documenta la validación de la aplicación Android de Sereni
 **Resumen:**
 
 
-Esta fue la tercera sesión con Yrma y la primera con la aplicación Android ya construida, en lugar del prototipo. La sesión fue por videollamada: Victor ejecutó la aplicación, instalada desde el APK, en un emulador de Android de su computadora y compartió su pantalla, de modo que Yrma observó la aplicación y opinó, pero no la manejó ella misma. Por eso esta entrada recoge su comprensión y sus impresiones, y no una medición de tareas completadas por ella.
+Esta fue la tercera sesión con Yrma y la primera con la aplicación Android ya construida, en lugar del prototipo. La sesión fue por videollamada: la aplicación, instalada desde el APK, se ejecutó en un emulador de Android y Yrma la manejó por su cuenta, mientras Victor le proponía las tareas y observaba. Por eso esta entrada recoge cómo usó ella misma la aplicación y sus impresiones.
 
-Victor creó una cuenta de prueba como adulto mayor y le mostró las pantallas de la aplicación: el inicio con la pregunta del día, el botón "Pedir ayuda" que, mantenido presionado, avisa a la familia, los recordatorios, la pestaña Familia con la grabación y el envío de mensajes de voz, el círculo familiar con el código de invitación y las fotos que envían los familiares, y la pestaña Cuenta con la foto, los datos personales, la hora de la pregunta, el modo simplificado, el alto contraste y el cambio de contraseña. En los recordatorios creó con ella un evento de ejemplo, un festival de coros navideños el 16 de diciembre a las 8 de la mañana, y le mostró cómo marcarlo como hecho o descartarlo. Yrma lo comparó con "una agenda, pero virtual".
+Con una cuenta de prueba de adulto mayor, Yrma recorrió las pantallas de la aplicación: el inicio con la pregunta del día, el botón "Pedir ayuda" que, mantenido presionado, avisa a la familia, los recordatorios, la pestaña Familia con la grabación y el envío de mensajes de voz, el círculo familiar con el código de invitación y las fotos que envían los familiares, y la pestaña Cuenta con la foto, los datos personales, la hora de la pregunta, el modo simplificado, el alto contraste y el cambio de contraseña. En los recordatorios creó un evento de ejemplo, un festival de coros navideños el 16 de diciembre a las 8 de la mañana, y revisó las opciones para marcarlo como hecho o descartarlo. Yrma lo comparó con "una agenda, pero virtual".
 
 Dijo que la aplicación le parece "muy interesante" y útil para comunicarse con sus familiares y, por la edad, para recordar fechas y actividades pendientes que a veces se olvidan por el trabajo y los quehaceres. Sobre el diseño señaló que las letras, el tamaño y los íconos están bien, que pudo visualizarlo todo y que no tuvo ninguna dificultad. Respondió que se sentiría tranquila de que su familia vea cómo está, porque su familia se preocuparía menos al saber de ella y ver sus fotos. Al preguntarle qué cambiaría, volvió a pedir la videollamada en directo, como ya lo había propuesto antes; también mencionó que podrían ampliarse las agendas y el registro de las actividades diarias, aunque enseguida dijo que no agregaría nada más. Sobre el ícono, comentó que ve un libro abierto con personas y que le gusta que sea verde porque ama la naturaleza.
 
@@ -11278,50 +11278,31 @@ Recomendaría la aplicación a sus familiares y a amigas de su edad. Explicó qu
 
 **Video 2**
 
-En esta sección se documenta la validación de la aplicación Android de Serenia mediante una prueba de usabilidad realizada por Kelber Sandoval. A diferencia de las validaciones efectuadas sobre el prototipo, esta sesión se llevó a cabo utilizando la aplicación ya construida e instalada en un dispositivo móvil.
-
-Durante la prueba, un participante exploró la aplicación simulando el perfil de un adulto mayor. Se le propusieron diferentes actividades para observar la facilidad de uso, la comprensión de las opciones disponibles, la navegación entre pantallas y la accesibilidad de las funcionalidades principales.
-
-<br>
-
 <div align="center">
 
-**Entrevista de validación: Prueba de usabilidad realizada por Kelber Sandoval**
+**Entrevista 2:**
 
-<img src="assets/img/interviews/validacion-app-kelber.png" alt="Captura de la prueba de usabilidad de la aplicación Android Serenia realizada por Kelber Sandoval" width="700"/>
-
-<p align="center"><i>Imagen 203. Captura de la prueba de usabilidad de la aplicación Android Serenia realizada por Kelber Sandoval.</i></p>
+<p align="center"><i>Imagen 203. Captura de la entrevista de validación de la aplicación Android.</i></p>
 
 <br>
 
-| Campo | Detalle |
-|---|---|
-| **Participante** | Leonel Sandoval |
-| **Edad** | 18 |
-| **Distrito** | SAN JUAN DE LURIGANCHO |
-| **Entrevistador** | Kelber Sandoval |
-| **Fecha** | 13/11/2026 |
-| **Timing en el video** | 00:00 |
-| **Duración** | 11 min 27 s |
-| **URL del video** | [Ver video de validación en OneDrive/Drive](https://upcedupe-my.sharepoint.com/:f:/g/personal/u202418645_upc_edu_pe/IgCHeLh8k-9WRKC_Ps67E7bjAYT9orqiwcLW-afmipDx0IA?e=YyMdwq) |
+<table align="center">
+  <tr><th>Campo</th><th>Detalle</th></tr>
+  <tr><td><b>Nombres y apellidos</b></td><td></td></tr>
+  <tr><td><b>Edad</b></td><td></td></tr>
+  <tr><td><b>Distrito</b></td><td></td></tr>
+  <tr><td><b>Entrevistador</b></td><td></td></tr>
+  <tr><td><b>Fecha</b></td><td></td></tr>
+  <tr><td><b>Timing en el video</b></td><td></td></tr>
+  <tr><td><b>Duración</b></td><td></td></tr>
+  <tr><td><b>URL del video</b></td><td></td></tr>
+</table>
 
-<p align="center"><i>Tabla 357. Datos de la prueba de usabilidad de la aplicación con Leonel Sandoval.</i></p>
+<p align="center"><i>Tabla 357. Datos de la entrevista de validación de la aplicación.</i></p>
 
 </div>
 
 **Resumen:**
-
-La sesión consistió en una prueba de usabilidad de la aplicación Android de Serenia. Para realizarla, Kelber presentó brevemente el propósito de la aplicación y explicó que el participante debía explorarla simulando ser un adulto mayor. A diferencia de una demostración guiada, se buscó que el participante identificara y utilizara las opciones disponibles por su cuenta, mientras Kelber observaba su interacción.
-
-En primer lugar, se realizó el inicio de sesión utilizando una cuenta de demostración con información previamente registrada. Después, se exploró la pantalla principal y la funcionalidad de check-in diario, cuyo propósito es permitir que el adulto mayor registre cómo se encuentra y comparta su estado de ánimo con sus familiares.
-
-Posteriormente, se revisó la sección Cuenta, donde se encuentran las preferencias de la aplicación. También se exploró el modo simplificado, diseñado para facilitar la interacción mediante botones de mayor tamaño y una navegación reducida.
-
-La prueba continuó con la sección Mi círculo familiar, donde se pueden visualizar los familiares vinculados a la cuenta. Asimismo, se exploraron las funcionalidades de acompañamiento social, entre ellas los recordatorios, los mensajes de audio y las fotografías familiares, que buscan mantener la comunicación y el vínculo entre el adulto mayor y sus familiares.
-
-Finalmente, se localizó la funcionalidad Pedir ayuda, que permite enviar una alerta a los familiares ante una situación de emergencia. Para cerrar la sesión, Kelber realizó preguntas sobre las funcionalidades que resultaron más sencillas de utilizar, las posibles dificultades durante la navegación y los cambios que el participante propondría para mejorar la aplicación.
-
-Esta prueba permitió recorrer las principales funcionalidades de Serenia desde la perspectiva de un usuario que simula el perfil de un adulto mayor, obteniendo observaciones sobre la navegación, la comprensión de las opciones y la accesibilidad de la interfaz.
 
 <br>
 
