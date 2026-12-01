@@ -10737,11 +10737,11 @@ Se mergearon 4 Pull Requests hacia `develop`: `feature/README` (#11), `feature/p
 | **Sprint 3** | Sprint 3 |
 |---|---|
 | **Sprint Planning Background** | |
-| Date | [COMPLETAR] |
-| Sprint Period | 2026-11-14 al [COMPLETAR] |
+| Date | 2026-11-25 |
+| Sprint Period | 2026-11-14 al 2026-12-01 |
 | Evidence Cut-off | [COMPLETAR fecha y versiones evaluadas de backend, Android y Flutter] |
-| Time | [COMPLETAR] |
-| Location | [COMPLETAR] |
+| Time | 16:45 pm |
+| Location | Universidad Peruana de Ciencias Aplicadas |
 | Prepared By | Gallardo Morales, Carla Alejandra |
 | Attendees (to planning meeting) | Contreras Torres, Arturo Valentino / Gallardo Morales, Carla Alejandra / Garcia Paredes, Victor Manuel / Salinas Guzman, Brianna Cristina / Sandoval Aiquipa, Kelber Yamir |
 | Sprint 2 Review summary | En el Sprint 2 se completaron las 21 historias comprometidas (79 story points). El backend v2.0.0 quedó desplegado en Azure App Service, con 57 operaciones en 17 grupos documentadas en Swagger. La aplicación Android v2.0.0 incorporó la respuesta, el horario, la rotación de preguntas y la pausa del check-in, además del modo simplificado, el botón "Pedir ayuda" que se mantiene presionado y la revisión del audio antes de enviarlo. Se distribuyó a los testers con Firebase App Distribution. La aplicación Flutter v1.0.0 conectó con el backend el registro, la vinculación, los turnos, las notas y las alertas del familiar. US16, US20 y US21 se aceptaron con su recorrido completo, mientras que US17 y US18 se aceptaron con su servicio comprobado en Swagger. Para el Sprint 3 quedaron sus pantallas en la aplicación del familiar, la pestaña Inicio y la conexión de Mensajes con el backend. |
@@ -10767,6 +10767,80 @@ Se mergearon 4 Pull Requests hacia `develop`: `feature/README` (#11), `feature/p
 #### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
 #### 4.2.3.9. Team Collaboration Insights during Sprint
+
+Durante el Sprint 3 el equipo continuó trabajando con la estrategia de control de versiones GitFlow. El desarrollo de la aplicación móvil Flutter, el ajuste del backend y la documentación del informe se trabajaron en ramas independientes (`feature/*` y `fix/*`), cuyos cambios se integraron mediante Pull Requests. Esto permitió mantener la trazabilidad del trabajo de cada integrante.
+
+A continuación se presentan los analíticos de colaboración extraídos de GitHub Insights para los repositorios de la aplicación Flutter, del backend y del informe. Estos analíticos cubren del 14 de noviembre al 1 de diciembre de 2026 y no consideran los merge commits. Los datos de la aplicación Flutter y del backend corresponden a la rama `main`, y los del informe a la rama `develop`. Los repositorios serenia-mobile-android y serenia-website no registraron cambios en este periodo y se mantienen en la versión `v2.0.0` publicada en el Sprint 2.
+
+**Resumen de actividad: Repositorio serenia-mobile-flutter (aplicación móvil)**
+
+Top Committers: Repositorio serenia-mobile-flutter
+En la rama `main` de la aplicación Flutter se registraron 88 commits durante el Sprint 3: Arturouu con 87 commits y brianna-salinas con 1 commit. Arturouu implementó la pestaña Inicio del familiar con el check-in del día, el turno y los avisos de emergencia e inactividad, el historial de check-ins con el detalle por día, la reproducción de audios y el envío de fotografías en la pestaña Mensajes, y las pequeñas victorias y sugerencias de Wellbeing Monitoring. También corrigió el detalle de las alertas de inactividad, agregó la opción de deshacer al resolver una alerta y actualizó el README. brianna-salinas configuró el workflow de GitHub Actions para distribuir la aplicación en Android con Firebase App Distribution.
+
+<div align="center">
+
+![insight](./assets/img/insight-sprint3/insight3_1.png)
+  <br/><i>Imagen 191. Top committers del repositorio de la aplicación flutter durante el Sprint 3.</i>
+
+</div>
+
+Pull Requests mergeados: Repositorio serenia-mobile-flutter
+Se mergearon 9 Pull Requests. Siete se integraron a `develop`: `feature/socialcompanionship` (#21), `feature/dailycheckin` (#22), `feature/wellbeingmonitoring` (#23 y #26), `fix/alertsandsafety` (#24), `fix/carecircle` (#27) y `fix/readme` (#28). Dos se integraron a `main`: `develop` (#29), con los cambios de los siete anteriores, y `feature/firebase-ci` (#30).
+
+<div align="center">
+
+![insight](./assets/img/insight-sprint3/insight3_2.png)
+  <br/><i>Imagen 192. Pull requests mergeados en el repositorio de la aplicación flutter durante el Sprint 3.</i>
+
+</div>
+
+**Resumen de actividad: Repositorio serenia-platform (backend)**
+
+Top Committers: Repositorio serenia-platform
+En la rama `main` del backend se registró 1 commit durante el Sprint 3, realizado por Arturouu. El cambio corresponde al bounded context Daily Check-in y ajustó las preguntas del check-in para que todas puedan responderse con las opciones bien, regular o mal.
+
+<div align="center">
+
+![insight](./assets/img/insight-sprint3/insight3_3.png)
+  <br/><i>Imagen 193. Top committers del repositorio de la plataforma durante el Sprint 3.</i>
+
+</div>
+
+Pull Requests mergeados: Repositorio serenia-platform
+Se mergearon 2 Pull Requests: `feature/daily-check-in-questions` (#16) hacia `develop` y la integración de `develop` a `main` (#17).
+
+<div align="center">
+
+![insight](./assets/img/insight-sprint3/insight3_4.png)
+  <br/><i>Imagen 194. Pull requests mergeados en el repositorio de la plataforma durante el Sprint 3.</i>
+
+</div>
+
+**Resumen de actividad: Repositorio serenia-report (informe)**
+
+Top Committers: Repositorio serenia-report
+En la rama `develop` del informe se registraron 26 commits durante el Sprint 3: Arturouu con 17 commits, vicmacode con 8 commits y Carlsss28 con 1 commit. Arturouu preparó la estructura de la entrega TB2, corrigió la jerarquía de los encabezados, reorganizó los wireframes y mock-ups, unificó la numeración de imágenes y tablas y revisó la bibliografía, las conclusiones y la validación de la aplicación. vicmacode agregó el seguimiento de los hallazgos heurísticos, precisó el significado de la confirmación de entrega de las alertas, justificó los participantes del segmento familiar fuera del rango de edad y completó el periodo, los roles y el alcance del Sprint 2. Carlsss28 documentó el Sprint Planning 3, incluida la retrospectiva del Sprint 2.
+
+<div align="center">
+
+![insight](./assets/img/insight-sprint3/insights5.png)
+  <br/><i>Imagen 195. Top committers del repositorio serenia-report durante el Sprint 3.</i>
+
+</div>
+
+Pull Requests mergeados: Repositorio serenia-report
+Se mergearon 13 Pull Requests hacia `develop` (del #183 al #195): `feature/new-tb2`, `feature/fix-headings`, `feature/standardize-mockups`, `feature/numbering-and-images`, `fix/alert-delivery-meaning`, `fix/heuristic-findings-follow-up`, `fix/family-segment-definition`, `fix/platform-scope-sprint-2`, `fix/lacx-flutter-roles`, `fix/sprint-2-period`, `fix/bibliography-cleanup`, `fix/app-validation-autonomous-use` y `feature/sprintplanning3`.
+
+<div align="center">
+
+![insight](./assets/img/insight-sprint3/insights6.png)
+  <br/><i>Imagen 196. Pull requests mergeados en el repositorio serenia-report durante el Sprint 3.</i>
+
+</div>
+
+
+
+
 
 ## 4.3. Validation Interviews
 
