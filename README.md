@@ -1456,6 +1456,8 @@ Finalmente, existe una dificultad tecnológica recurrente. Las entrevistadas uti
 
 A partir de las cuatro entrevistas realizadas a familiares de adultos mayores que viven separados de ellos, se identificaron características comunes relacionadas con la distancia, la preocupación por el bienestar del adulto mayor, la comunicación familiar y la necesidad de contar con información sobre su estado sin invadir su privacidad. Estos aspectos permiten reconocer patrones relevantes para la construcción del arquetipo del segmento.
 
+El segmento se definió para familiares de 25 a 59 años. Tres de los cuatro entrevistados están fuera de ese rango: Isabel (60 años) y Enrique (74 años), que acompañan a un padre de 89 y a una madre de 96 años, y José (20 años), que acompaña a su abuela. Se incluyeron porque cumplen el mismo rol de acompañamiento a distancia que define al segmento, y sus respuestas coinciden con las de Kevin (27 años) en los patrones principales del análisis. Además, representan dos casos que Serenia también atiende: el hijo que también es adulto mayor y cuida a un padre de edad avanzada, y el nieto joven que asume parte del cuidado.
+
 **Características objetivas**
 
 | Característica | Resultado | Porcentaje |
@@ -10898,6 +10900,8 @@ Luego probó el prototipo de la aplicación móvil y valoró de forma positiva l
 
 
 #### Segmento 2: Familiares a distancia
+
+Como en las entrevistas de descubrimiento, participan José (20 años) y Enrique (74 años), que están fuera del rango de edad del segmento pero cumplen su rol de acompañamiento a distancia (ver sección 2.2.3).
 
 <div align="center">
 
