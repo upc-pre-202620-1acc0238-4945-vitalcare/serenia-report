@@ -4061,7 +4061,8 @@ La siguiente tabla ordena las 46 historias del Product Backlog y asigna cada una
 | 43 | US26 | Sección institucional de la startup | 1 | Sprint 3 |
 | 44 | US27 | Envío de fotografía al adulto mayor | 2 | Sprint 3 |
 | 45| SP01 | Integración de Firebase Cloud Messaging | 5 | Sprint 3 |
-| 46 | SP02 | Grabación, almacenamiento y reproducción de audio | 5 | Sprint 3 || 47 | US28 | Registro de cuenta del familiar a distancia | 2 | Sprint 3 |
+| 46 | SP02 | Grabación, almacenamiento y reproducción de audio | 5 | Sprint 3 |
+| 47 | US28 | Registro de cuenta del familiar a distancia | 2 | Sprint 3 |
 | 48 | US29 | Inicio de sesión | 2 | Sprint 3 |
 | 49 | US30 | Cierre de sesión | 1 | Sprint 3 |
 | 50 | US31 | Edición de datos de perfil y foto | 3 | Sprint 3 |
@@ -10733,6 +10734,23 @@ Se mergearon 4 Pull Requests hacia `develop`: `feature/README` (#11), `feature/p
 ### 4.2.3. Sprint 3
 
 #### 4.2.3.1. Sprint Planning 3
+| **Sprint 3** | Sprint 3 |
+|---|---|
+| **Sprint Planning Background** | |
+| Date | [COMPLETAR] |
+| Sprint Period | 2026-11-14 al [COMPLETAR] |
+| Evidence Cut-off | [COMPLETAR fecha y versiones evaluadas de backend, Android y Flutter] |
+| Time | [COMPLETAR] |
+| Location | [COMPLETAR] |
+| Prepared By | Gallardo Morales, Carla Alejandra |
+| Attendees (to planning meeting) | Contreras Torres, Arturo Valentino / Gallardo Morales, Carla Alejandra / Garcia Paredes, Victor Manuel / Salinas Guzman, Brianna Cristina / Sandoval Aiquipa, Kelber Yamir |
+| Sprint 2 Review summary | En el Sprint 2 se completaron las 21 historias comprometidas (79 story points). El backend v2.0.0 quedó desplegado en Azure App Service, con 57 operaciones en 17 grupos documentadas en Swagger. La aplicación Android v2.0.0 incorporó la respuesta, el horario, la rotación de preguntas y la pausa del check-in, además del modo simplificado, el botón "Pedir ayuda" que se mantiene presionado y la revisión del audio antes de enviarlo. Se distribuyó a los testers con Firebase App Distribution. La aplicación Flutter v1.0.0 conectó con el backend el registro, la vinculación, los turnos, las notas y las alertas del familiar. US16, US20 y US21 se aceptaron con su recorrido completo, mientras que US17 y US18 se aceptaron con su servicio comprobado en Swagger. Para el Sprint 3 quedaron sus pantallas en la aplicación del familiar, la pestaña Inicio y la conexión de Mensajes con el backend. |
+| Sprint 2 Retrospective summary | Funcionó bien: mantener GitFlow con ramas feature/ y fix/ y Pull Requests, separar el trabajo por bounded context y automatizar la generación y distribución del APK de Android con GitHub Actions. Por mejorar: la validación de los servicios siguió siendo manual con Swagger UI, por lo que quedó pendiente el acuerdo de agregar pruebas automatizadas. La aplicación Flutter se desarrolló al final del sprint, ya que su repositorio se creó el 12 de noviembre y su primera versión se publicó el 13, y todavía no se distribuía a los testers. Acuerdos para el Sprint 3: agregar pruebas automatizadas a las reglas más críticas (códigos de invitación, turnos y alertas), repartir el desarrollo a lo largo del sprint, distribuir la aplicación Flutter a los testers y validar las aplicaciones con usuarios. |
+| **Sprint Goal & User Stories** | |
+| Sprint 3 Goal | Nuestro objetivo es completar la experiencia de Serenia con la gestión de la cuenta y del vínculo familiar, los recordatorios de contacto social, el envío y la visualización de fotografías, las notas compartidas, las pequeñas victorias, la gestión y el historial de alertas, y las secciones pendientes de la landing page. También investigaremos la integración de Firebase Cloud Messaging y la grabación, el almacenamiento y la reproducción de audio. Creemos que esto brinda al adulto mayor una comunicación más cercana con su familia, y a los familiares mayor autonomía para coordinar y dar seguimiento a su cuidado. Esto se confirmará cuando el familiar administre su cuenta, programe un recordatorio, envíe una fotografía que el adulto mayor pueda ver, y reconozca, resuelva y consulte las alertas desde su aplicación, y cuando ambos spikes cuenten con una conclusión técnica documentada. |
+| Sprint 3 Velocity | 60 |
+| Sum of Story Points | 55 |
+
 
 #### 4.2.3.2. Aspect Leaders and Collaborators
 
