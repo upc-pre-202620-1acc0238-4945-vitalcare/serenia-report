@@ -11322,7 +11322,7 @@ Esta tercera entrega suma la implementación y el despliegue del Sprint 2 y la v
 
 **Video 1**
 
-En esta sección se documenta la validación de la aplicación Android de Serenia con adultos mayores, es decir, con la aplicación ya construida y no con el prototipo de la sección 4.3.2. Cada sesión se grabó en un video independiente, y para cada una se presenta la captura, la ficha de la persona entrevistada, el enlace al video y un resumen de sus apreciaciones. La evidencia de la distribución de la aplicación a los testers se presenta en la sección 4.2.2.8.
+En esta sección se documenta la validación de la aplicación Android de Serenia con adultos mayores, es decir, con la aplicación ya construida y no con el prototipo de la sección 4.3.2. Cada sesión se grabó en un video independiente, y para cada una se presenta la captura, la ficha de la persona entrevistada, el registro de las tareas que realizó por su cuenta, con los errores y la ayuda requerida, el enlace al video y un resumen de sus apreciaciones. La evidencia de la distribución de la aplicación a los testers se presenta en la sección 4.2.2.8.
 
 <br>
 
@@ -11349,6 +11349,26 @@ En esta sección se documenta la validación de la aplicación Android de Sereni
 </table>
 
 <p align="center"><i>Tabla 356. Datos de la entrevista de validación de la aplicación con Yrma Huamán Jiménez.</i></p>
+
+</div>
+
+**Registro de tareas:**
+
+Yrma completó por su cuenta las seis tareas, sin errores y sin necesitar ayuda; Victor solo le indicó qué tarea realizar en cada momento.
+
+<div align="center">
+
+<table align="center">
+  <tr><th>#</th><th>Tarea</th><th>¿La completó por su cuenta?</th><th>Errores</th><th>Ayuda requerida</th></tr>
+  <tr><td>1</td><td>Revisar el inicio y la pregunta del día</td><td>Sí</td><td>Ninguno</td><td>Ninguna</td></tr>
+  <tr><td>2</td><td>Ubicar el botón "Pedir ayuda" y su gesto de mantenerlo presionado</td><td>Sí</td><td>Ninguno</td><td>Ninguna</td></tr>
+  <tr><td>3</td><td>Crear un recordatorio y revisar las opciones para marcarlo como hecho o descartarlo</td><td>Sí</td><td>Ninguno</td><td>Ninguna</td></tr>
+  <tr><td>4</td><td>Revisar la grabación y el envío de mensajes de voz en la pestaña Familia</td><td>Sí</td><td>Ninguno</td><td>Ninguna</td></tr>
+  <tr><td>5</td><td>Revisar el círculo familiar, el código de invitación y las fotos de los familiares</td><td>Sí</td><td>Ninguno</td><td>Ninguna</td></tr>
+  <tr><td>6</td><td>Revisar la pestaña Cuenta: datos personales, hora de la pregunta, modo simplificado, alto contraste y cambio de contraseña</td><td>Sí</td><td>Ninguno</td><td>Ninguna</td></tr>
+</table>
+
+<p align="center"><i>Tabla 357. Registro de tareas de Yrma Huamán Jiménez en la validación de la aplicación.</i></p>
 
 </div>
 
@@ -11387,7 +11407,25 @@ Recomendaría la aplicación a sus familiares y a amigas de su edad. Explicó qu
   <tr><td><b>URL del video</b></td><td></td></tr>
 </table>
 
-<p align="center"><i>Tabla 357. Datos de la entrevista de validación de la aplicación.</i></p>
+<p align="center"><i>Tabla 358. Datos de la entrevista de validación de la aplicación.</i></p>
+
+</div>
+
+**Registro de tareas:**
+
+<div align="center">
+
+<table align="center">
+  <tr><th>#</th><th>Tarea</th><th>¿La completó por su cuenta?</th><th>Errores</th><th>Ayuda requerida</th></tr>
+  <tr><td>1</td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>2</td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>3</td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>4</td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>5</td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>6</td><td></td><td></td><td></td><td></td></tr>
+</table>
+
+<p align="center"><i>Tabla 359. Registro de tareas de la entrevista de validación de la aplicación.</i></p>
 
 </div>
 
