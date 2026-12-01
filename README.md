@@ -11142,6 +11142,20 @@ El botón de emergencia, por su naturaleza, debe ser de fácil acceso. Sin embar
 **Recomendación:**
 Requerir una interacción intencional para confirmar la emergencia. En lugar de un solo toque, implementar un botón de "Mantener presionado por 3 segundos" (con una animación de llenado circular) o un "Deslizar para pedir ayuda" (Swipe to SOS).
 
+**Seguimiento de los hallazgos**
+
+Después de la evaluación, el equipo atendió los cinco hallazgos en las aplicaciones. La Tabla 353 resume, para cada uno, el cambio aplicado, su responsable, la versión en la que se incorporó y la comprobación realizada sobre el código y las pantallas de cada aplicación. La comprensión del gesto de "Pedir ayuda" y de la revisión del audio forma parte de las tareas de las sesiones de validación con adultos mayores.
+
+| # | Hallazgo | Corrección aplicada | Responsable | Versión | Comprobación |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | Envío de audio sin revisión | Tras grabar, la aplicación del adulto mayor muestra una pantalla de revisión en la que escucha su audio y elige "Enviar a mi familia" o "Grabar de nuevo". | Arturo Contreras | Android v2.0.0 (13/11/2026) | Pantalla de revisión del audio en el flujo del adulto mayor (sección 3.1.4.3, Familia). |
+| 2 | Alertas sin jerarquía de color | En la aplicación del familiar, las alertas de emergencia ("Pidió ayuda") usan el rojo de error y las de inactividad ("Sin responder") el ámbar de advertencia, tanto en la lista como en el detalle. | Victor García | Flutter v1.0.0 (14/11/2026) | Pantallas de alertas del familiar (sección 3.1.4.3, Alertas). |
+| 3 | Mensaje de pausa ambiguo | El inicio del familiar acompaña el estado "Hoy prefirió no responder" con la explicación "Pausó sus preguntas por hoy. No se enviará alerta.", que deja claro que la pausa fue una decisión del adulto mayor. | Arturo Contreras | Flutter, rama main (30/11/2026) | Tarjeta de pausa del inicio del familiar (sección 3.1.4.3, Inicio y seguimiento diario). |
+| 4 | Turnos sin confirmación | Para cambiar un turno, el familiar elige a quién pasarlo en una pantalla propia y lo confirma con el botón "Pasarle el turno a" y el nombre del familiar, con la opción "Cancelar". Quitar el vínculo, que deja libres los turnos futuros, pide la confirmación "Sí, quitar mi vínculo". | Carla Gallardo | Flutter v1.0.0 (14/11/2026) | Pantallas de turnos y de quitar el vínculo (sección 3.1.4.3, Círculo, turnos y notas). |
+| 5 | Activación accidental del botón de auxilio | En la aplicación del adulto mayor, "Pedir ayuda" se activa al mantenerlo presionado durante tres segundos; si se suelta antes, no se envía ningún aviso. | Arturo Contreras | Android v2.0.0 (13/11/2026) | Pantallas del botón de ayuda (sección 3.1.4.3, Pedir ayuda) y demostración en la validación con Yrma Huamán (sección Video App Validation). |
+
+<p align="center"><i>Tabla 353. Seguimiento de los hallazgos de la evaluación heurística.</i></p>
+
 
 <div style="page-break-after: always;"></div>
 
@@ -11215,7 +11229,7 @@ En esta sección se documenta la validación de la aplicación Android de Sereni
   <tr><td><b>URL del video</b></td><td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202012001_upc_edu_pe/IQAD58Zl6XkYTrsH73qTai27AZgOBrQqlpHlBtTX8ehtn3I?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&amp;e=nTYCMB">Ver video en OneDrive</a></td></tr>
 </table>
 
-<p align="center"><i>Tabla 353. Datos de la entrevista de validación de la aplicación con Yrma Huamán Jiménez.</i></p>
+<p align="center"><i>Tabla 354. Datos de la entrevista de validación de la aplicación con Yrma Huamán Jiménez.</i></p>
 
 </div>
 
@@ -11261,7 +11275,7 @@ Durante la prueba, un participante exploró la aplicación simulando el perfil d
 | **Duración** | 11 min 27 s |
 | **URL del video** | [Ver video de validación en OneDrive/Drive](https://upcedupe-my.sharepoint.com/:f:/g/personal/u202418645_upc_edu_pe/IgCHeLh8k-9WRKC_Ps67E7bjAYT9orqiwcLW-afmipDx0IA?e=YyMdwq) |
 
-<p align="center"><i>Tabla 354. Datos de la prueba de usabilidad de la aplicación con Leonel Sandoval.</i></p>
+<p align="center"><i>Tabla 355. Datos de la prueba de usabilidad de la aplicación con Leonel Sandoval.</i></p>
 
 </div>
 
