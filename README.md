@@ -10739,7 +10739,7 @@ Se mergearon 4 Pull Requests hacia `develop`: `feature/README` (#11), `feature/p
 | **Sprint Planning Background** | |
 | Date | 2026-11-25 |
 | Sprint Period | 2026-11-14 al 2026-12-01 |
-| Evidence Cut-off | [COMPLETAR fecha y versiones evaluadas de backend, Android y Flutter] |
+| Evidence Cut-off | 2026-12-01. Versiones evaluadas: backend v3.0.0 (2026-12-01) y aplicación Flutter v2.0.(2026-12-01). |
 | Time | 16:45 pm |
 | Location | Universidad Peruana de Ciencias Aplicadas |
 | Prepared By | Gallardo Morales, Carla Alejandra |
@@ -10837,9 +10837,6 @@ Se mergearon 13 Pull Requests hacia `develop` (del #183 al #195): `feature/new-t
   <br/><i>Imagen 196. Pull requests mergeados en el repositorio serenia-report durante el Sprint 3.</i>
 
 </div>
-
-
-
 
 
 ## 4.3. Validation Interviews
