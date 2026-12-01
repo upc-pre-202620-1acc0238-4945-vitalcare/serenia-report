@@ -9977,6 +9977,8 @@ Los 5 integrantes del equipo participaron en la implementación de la plataforma
 |---|---|
 | **Sprint Planning Background** | 
 | Date | 2026-11-07 |
+| Sprint Period | 2026-10-11 al 2026-11-13 |
+| Evidence Cut-off | 2026-11-13. Versiones evaluadas: backend v2.0.0 (2026-11-12), aplicación Android v2.0.0 y aplicación Flutter v1.0.0 (2026-11-13). |
 | Time | 11:00 AM |
 | Location | Universidad Peruana de Ciencias Aplicadas - Pabellon L |
 | Prepared By | Gallardo Morales, Carla Alejandra |
@@ -10682,7 +10684,7 @@ El primer APK se subió de forma manual el 12 de noviembre de 2026, a las 8:03 p
 
 #### 4.2.2.9. Team Collaboration Insights during Sprint
 Durante el Sprint 2 el equipo mantuvo el flujo de trabajo colaborativo aplicando la estrategia de control de versiones GitFlow. El desarrollo de la aplicación móvil Android y del backend se trabajó en ramas independientes (`feature/*` y `fix/*`) creadas desde `develop`, y los cambios se integraron mediante Pull Requests. Esto permitió revisar cada contribución antes de integrarla y mantener la trazabilidad del trabajo de cada integrante.
-A continuación se presentan los analíticos de colaboración extraídos de GitHub Insights para ambos repositorios durante el período del Sprint 2 (del 11 de octubre al 11 de noviembre de 2026).
+A continuación se presentan los analíticos de colaboración extraídos de GitHub Insights para los repositorios de la aplicación Android y del backend. Estos analíticos cubren del 11 de octubre al 11 de noviembre de 2026. Los aportes del 12 y 13 de noviembre, entre ellos los de la aplicación Flutter, cuyo repositorio se creó el 12 de noviembre, se presentan con sus commits en la Tabla 337 (sección 4.2.2.4), y la actividad del informe hasta el 13 de noviembre se presenta en la Imagen 6 (sección Project Report Collaboration Insights).
 
 **Resumen de actividad: Repositorio serenia-mobile-android (aplicación móvil)**
 
@@ -11177,9 +11179,9 @@ Después de la evaluación, el equipo atendió los cinco hallazgos en las aplica
 | # | Hallazgo | Corrección aplicada | Responsable | Versión | Comprobación |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | Envío de audio sin revisión | Tras grabar, la aplicación del adulto mayor muestra una pantalla de revisión en la que escucha su audio y elige "Enviar a mi familia" o "Grabar de nuevo". | Arturo Contreras | Android v2.0.0 (13/11/2026) | Pantalla de revisión del audio en el flujo del adulto mayor (sección 3.1.4.3, Familia). |
-| 2 | Alertas sin jerarquía de color | En la aplicación del familiar, las alertas de emergencia ("Pidió ayuda") usan el rojo de error y las de inactividad ("Sin responder") el ámbar de advertencia, tanto en la lista como en el detalle. | Victor García | Flutter v1.0.0 (14/11/2026) | Pantallas de alertas del familiar (sección 3.1.4.3, Alertas). |
+| 2 | Alertas sin jerarquía de color | En la aplicación del familiar, las alertas de emergencia ("Pidió ayuda") usan el rojo de error y las de inactividad ("Sin responder") el ámbar de advertencia, tanto en la lista como en el detalle. | Victor García | Flutter v1.0.0 (13/11/2026) | Pantallas de alertas del familiar (sección 3.1.4.3, Alertas). |
 | 3 | Mensaje de pausa ambiguo | El inicio del familiar acompaña el estado "Hoy prefirió no responder" con la explicación "Pausó sus preguntas por hoy. No se enviará alerta.", que deja claro que la pausa fue una decisión del adulto mayor. | Arturo Contreras | Flutter, rama main (30/11/2026) | Tarjeta de pausa del inicio del familiar (sección 3.1.4.3, Inicio y seguimiento diario). |
-| 4 | Turnos sin confirmación | Para cambiar un turno, el familiar elige a quién pasarlo en una pantalla propia y lo confirma con el botón "Pasarle el turno a" y el nombre del familiar, con la opción "Cancelar". Quitar el vínculo, que deja libres los turnos futuros, pide la confirmación "Sí, quitar mi vínculo". | Carla Gallardo | Flutter v1.0.0 (14/11/2026) | Pantallas de turnos y de quitar el vínculo (sección 3.1.4.3, Círculo, turnos y notas). |
+| 4 | Turnos sin confirmación | Para cambiar un turno, el familiar elige a quién pasarlo en una pantalla propia y lo confirma con el botón "Pasarle el turno a" y el nombre del familiar, con la opción "Cancelar". Quitar el vínculo, que deja libres los turnos futuros, pide la confirmación "Sí, quitar mi vínculo". | Carla Gallardo | Flutter v1.0.0 (13/11/2026) | Pantallas de turnos y de quitar el vínculo (sección 3.1.4.3, Círculo, turnos y notas). |
 | 5 | Activación accidental del botón de auxilio | En la aplicación del adulto mayor, "Pedir ayuda" se activa al mantenerlo presionado durante tres segundos; si se suelta antes, no se envía ningún aviso. | Arturo Contreras | Android v2.0.0 (13/11/2026) | Pantallas del botón de ayuda (sección 3.1.4.3, Pedir ayuda) y demostración en la validación con Yrma Huamán (sección Video App Validation). |
 
 <p align="center"><i>Tabla 355. Seguimiento de los hallazgos de la evaluación heurística.</i></p>
