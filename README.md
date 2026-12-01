@@ -6782,7 +6782,7 @@ En esta capa se representan las reglas de generación, despacho y atención de a
 | confirmDelivery(confirmedAt) | public | Marca las notificaciones como entregadas, es decir, disponibles en el backend para que cada familiar vinculado vea la alerta en su aplicación, y registra el evento `EmergencyAlertDeliveryConfirmed`. Solo procede si la alerta fue despachada. |
 | acknowledge(relativeId, acknowledgedAt) | public | Registra que un familiar está atendiendo la emergencia y el evento `EmergencyAlertAcknowledged`. Solo procede si la alerta fue despachada y aún no ha sido reconocida. |
 | resolve(relativeId, resolutionNote, resolvedAt) | public | Marca como resuelta una emergencia previamente reconocida, guarda la nota de resolución y registra el evento `EmergencyAlertResolved`. |
-| isDeliveryConfirmed() | public | Indica si la alerta quedó disponible para todos los familiares vinculados; con ello la aplicación confirma al adulto mayor que su aviso quedó registrado para su familia. No indica que el aviso haya llegado al celular del familiar. |
+| isDeliveryConfirmed() | public | Indica si la alerta quedó disponible para todos los familiares vinculados; con ello la aplicación confirma al adulto mayor que su aviso quedó registrado para su familia. |
 | isOpen() | public | Indica si la alerta aún no ha sido resuelta. |
 
 <p align="center"><i>Tabla 238. Métodos de EmergencyAlert (Alerts & Safety).</i></p>
@@ -6813,7 +6813,7 @@ En esta capa se representan las reglas de generación, despacho y atención de a
 
 **Sub-capa Model: Entities**
 
-`AlertNotification`: representa el aviso de una alerta de emergencia dirigido a un familiar vinculado. Pertenece al aggregate `EmergencyAlert`. En la versión actual la entrega ocurre dentro de la plataforma: una notificación entregada es una alerta registrada en el backend para ese familiar y disponible en la sección Alertas de su aplicación, que la muestra al abrir esa sección o al actualizarla. El aviso push al celular del familiar depende de la integración de Firebase Cloud Messaging (spike SP01) y no forma parte de esta confirmación.
+`AlertNotification`: representa el aviso de una alerta de emergencia dirigido a un familiar vinculado. Pertenece al aggregate `EmergencyAlert`. En la versión actual la entrega ocurre dentro de la plataforma: una notificación entregada es una alerta registrada en el backend para ese familiar y disponible en la sección Alertas de su aplicación, que la muestra al abrir esa sección o al actualizarla. El aviso push al celular del familiar se incorpora con la integración de Firebase Cloud Messaging (spike SP01).
 
 | Atributo | Tipo | Visibilidad | Descripción |
 | --- | --- | --- | --- |
@@ -6949,7 +6949,7 @@ El reconocimiento y la resolución responden 409 Conflict cuando la alerta no ad
 
 | Nombre | Atributos | Descripción |
 | --- | --- | --- |
-| AlertResource | id, olderAdultId, type, status, checkInId, triggeredAt, deliveryConfirmed, acknowledgedBy, acknowledgedAt, resolvedBy, resolvedAt, resolutionNote | Representación de una alerta de cualquier tipo, con su estado de atención. `deliveryConfirmed` es verdadero cuando la alerta quedó disponible para todos los familiares vinculados dentro de la plataforma; no confirma la recepción en su celular. |
+| AlertResource | id, olderAdultId, type, status, checkInId, triggeredAt, deliveryConfirmed, acknowledgedBy, acknowledgedAt, resolvedBy, resolvedAt, resolutionNote | Representación de una alerta de cualquier tipo, con su estado de atención. `deliveryConfirmed` es verdadero cuando la alerta quedó disponible para todos los familiares vinculados dentro de la plataforma. |
 | ResolveAlertResource | resolutionNote | Datos de entrada para resolver una alerta. |
 
 <p align="center"><i>Tabla 252. Interface Layer, sub-capa REST: Resources (Alerts & Safety).</i></p>
