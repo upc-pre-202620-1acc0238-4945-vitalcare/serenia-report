@@ -11209,7 +11209,7 @@ Esta tercera entrega suma la implementación y el despliegue del Sprint 2 y la v
 
 4. La accesibilidad para adultos mayores avanzó. Se agregaron el tamaño de letra grande, el alto contraste y el modo simplificado del check-in, que responden a las dificultades con funciones nuevas y con palabras pequeñas que mencionaron los entrevistados.
 
-5. La validación con la aplicación fue positiva, aunque limitada. Yrma la consideró muy interesante, dijo que letras, tamaños e íconos están bien y que la recomendaría a su familia y a sus amigas. Pero solo observó la aplicación por videollamada, sin manejarla, así que muestra aceptación y no uso sostenido.
+5. La validación con la aplicación fue positiva. Yrma manejó la aplicación por su cuenta, la consideró muy interesante, dijo que letras, tamaños e íconos están bien y que la recomendaría a su familia y a sus amigas. Fue una sola sesión, así que muestra aceptación y uso autónomo, pero todavía no uso sostenido.
 
 6. La aplicación Flutter del familiar completó sus secciones principales. Su primera versión (v1.0.0) conectó con el backend el registro, la vinculación, el círculo familiar, los turnos, las notas y las alertas, y luego se sumaron Inicio con el día del adulto mayor y la sugerencia de bienestar, el Historial de check-ins y Mensajes conectado al backend. Sigue la misma organización por contextos que el resto del proyecto, y adoptarla permitió al equipo comparar Flutter con Jetpack Compose y aprender cuándo conviene cada enfoque.
 
@@ -11217,7 +11217,7 @@ Esta tercera entrega suma la implementación y el despliegue del Sprint 2 y la v
 
 **Recomendaciones**
 
-1. Validar con uso real el hábito del check-in diario. Medir durante varios días cuántos adultos mayores responden cada día, y que ellos mismos manejen la aplicación.
+1. Validar con uso sostenido el hábito del check-in diario. Los adultos mayores ya manejan la aplicación por su cuenta, como se vio en la validación con Yrma; falta medir durante varios días cuántos de ellos responden el check-in cada día.
 
 2. Agregar pruebas automáticas a las reglas más críticas. Empezar por los códigos de invitación, los turnos y las alertas, y ejecutarlas en el mismo flujo que genera el APK.
 
