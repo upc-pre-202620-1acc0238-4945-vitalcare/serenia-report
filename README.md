@@ -10082,6 +10082,30 @@ A continuación, se presentan algunos de los commits más representativos que ev
 
 <p align="center"><i>Tabla 337. Commits de desarrollo del Sprint 2.</i></p>
 
+**Alcance terminado por plataforma al cierre del Sprint 2**
+
+Al cierre del Sprint 2, las historias del sprint quedaron terminadas en el backend y en la aplicación Android, y la aplicación Flutter del familiar publicó su primera versión. La Tabla 338 resume lo terminado en cada plataforma y la Tabla 339 detalla, para las historias que el familiar usa desde su aplicación, dónde quedó implementada cada una y cómo se comprobó.
+
+| Plataforma | Terminado en el Sprint 2 | Versión |
+| :--- | :--- | :--- |
+| Backend Serenia Platform | Servicios de todas las historias del sprint: alertas por inactividad (US16, TS10), alertas de emergencia (TS08), historial de check-ins (US17), sugerencias de bienestar (US18, TS13), asignación y consulta de turnos (US20, US21, TS11), mensajes de audio (TS06), recordatorios de contacto social (TS07), notas compartidas (TS12), panel de estado (TS09), preferencias del check-in con horario, pausa y modo simplificado (US05, US07, US08) y control de acceso a los datos de bienestar (NF03). Documentados en Swagger (sección 4.2.2.7). | v2.0.0, desplegada en Azure App Service |
+| Aplicación Android (adulto mayor) | Respuesta del check-in con su estado de ánimo (US03), horario del check-in (US05), preguntas que rotan cada día (US06), pausa diaria (US07), modo simplificado (US08), botón "Pedir ayuda" que se activa al mantenerlo presionado y mensajes de audio con revisión antes de enviarlos. Conectada al backend y distribuida a los testers por Firebase App Distribution. | v2.0.0 |
+| Aplicación Flutter (familiar) | Registro e inicio de sesión del familiar, vinculación con el código de invitación, miembros del círculo, notas compartidas, turnos de atención con el turno de hoy, su asignación y su reasignación (US20, US21), lista y detalle de alertas de emergencia y de inactividad con su reconocimiento y resolución (US16), y cuenta. Conectada al backend. La sección Mensajes presentaba su diseño con datos de ejemplo y la pestaña Inicio, su estructura base. | v1.0.0 |
+
+<p align="center"><i>Tabla 338. Alcance terminado por plataforma al cierre del Sprint 2.</i></p>
+
+| Historia | Servicio en el backend | Pantalla en la aplicación del familiar | Comprobación |
+| :--- | :--- | :--- | :--- |
+| US16. Alerta por inactividad del check-in | `GET /api/v1/alerts` con las alertas `INACTIVITY`, y su reconocimiento y resolución (Sprint 2) | Alertas y detalle de la alerta, Flutter v1.0.0 (Sprint 2) | Swagger (sección 4.2.2.7) y pantallas de alertas (sección 3.1.4.3) |
+| US17. Historial de check-ins del adulto mayor | `GET /api/v1/check-ins` por rango de fechas (Sprint 2) | Historial y detalle del check-in, Flutter, 27/11/2026 (Sprint 3) | Swagger (sección 4.2.2.7) en el Sprint 2; pantalla en el Sprint 3 |
+| US18. Sugerencia de acción por patrón de malestar | `GET /api/v1/wellbeing-suggestions` y su descarte (Sprint 2) | Sugerencia en la pestaña Inicio, Flutter, 30/11/2026 (Sprint 3) | Swagger (sección 4.2.2.7) en el Sprint 2; pantalla en el Sprint 3 |
+| US20. Asignación de turnos de atención | `POST` y `PUT /api/v1/care-circles/{careCircleId}/care-shifts` (Sprint 2) | Turnos y Reasignar turno, Flutter v1.0.0 (Sprint 2) | Swagger (sección 4.2.2.7) y pantallas de turnos (sección 3.1.4.3) |
+| US21. Consulta del turno de atención vigente | `GET /api/v1/care-circles/{careCircleId}/care-shifts` con la fecha de hoy (Sprint 2) | Turno de hoy en Turnos, Flutter v1.0.0 (Sprint 2); también en Inicio desde el 27/11/2026 (Sprint 3) | Swagger (sección 4.2.2.7) y pantallas de turnos (sección 3.1.4.3) |
+
+<p align="center"><i>Tabla 339. Implementación y comprobación de las historias del familiar del Sprint 2.</i></p>
+
+De este modo, US16, US20 y US21 se aceptaron en el Sprint 2 con su recorrido completo, desde el servicio hasta la pantalla del familiar, y US17 y US18 se aceptaron con su servicio en el backend comprobado en Swagger. Sus pantallas en la aplicación del familiar se completaron en el Sprint 3, junto con la pestaña Inicio y la conexión de Mensajes con el backend.
+
 #### 4.2.2.5. Testing Suite Evidence for Sprint Review
 
 Durante el Sprint 2, las actividades de validación se enfocaron en comprobar el comportamiento de los servicios REST y el cumplimiento de las funcionalidades implementadas. Para ello, se realizaron pruebas funcionales manuales mediante la documentación interactiva de Swagger UI, utilizando la opción *Try it out* para ejecutar solicitudes HTTP y verificar las respuestas obtenidas.
@@ -10101,7 +10125,7 @@ A continuación, se presentan las principales pruebas ejecutadas durante el spri
 | Activación del modo simplificado | `/api/v1/check-in-preferences/{preferencesId}/simplified-mode` | PUT | 200 OK |
 | Validación de parámetros obligatorios | `/api/v1/check-ins` | GET | 400 Bad Request |
 
-<p align="center"><i>Tabla 338. Pruebas ejecutadas durante el Sprint 2.</i></p>
+<p align="center"><i>Tabla 340. Pruebas ejecutadas durante el Sprint 2.</i></p>
 
 **Evidencias de ejecución de pruebas**
 
@@ -10254,7 +10278,7 @@ Durante el Sprint 2 se actualizó la documentación de los Web Services de **Ser
 | Wellbeing Monitoring | GET | `/api/v1/wellbeing-suggestions?olderAdultId={olderAdultId}` | Obtener sugerencias de bienestar activas |
 | Wellbeing Monitoring | POST | `/api/v1/wellbeing-suggestions/{suggestionId}/dismiss?olderAdultId={olderAdultId}` | Descartar sugerencia de bienestar |
 
-<p align="center"><i>Tabla 339. Endpoints documentados en el Sprint 2.</i></p>
+<p align="center"><i>Tabla 341. Endpoints documentados en el Sprint 2.</i></p>
 
 ---
 
@@ -10275,7 +10299,7 @@ Durante el Sprint 2 se actualizó la documentación de los Web Services de **Ser
 | TS12 | Gestión de notas compartidas | `/api/v1/care-circles/{careCircleId}/shared-notes` (3 acciones) |
 | NF03 | Control de acceso a los datos de bienestar | Todos los endpoints protegidos con `bearerAuth`; responden `403` si el usuario no es el adulto mayor ni un familiar con vínculo activo |
 
-<p align="center"><i>Tabla 340. Relación entre las historias del Sprint 2 y los endpoints.</i></p>
+<p align="center"><i>Tabla 342. Relación entre las historias del Sprint 2 y los endpoints.</i></p>
 
 ---
 
@@ -10560,7 +10584,7 @@ Al consultar el historial sin enviar `from` ni `to`, la API responde `400` con `
 | `0391681` | 2026-11-11 | vicmacode | Se deja un único enlace al repositorio en la documentación OpenAPI |
 | `479b3ad` | 2026-11-11 | vicmacode | Respuesta `400` cuando falta un parámetro de la petición o tiene un valor inválido |
 
-<p align="center"><i>Tabla 341. Commits de documentación de los Web Services del Sprint 2.</i></p>
+<p align="center"><i>Tabla 343. Commits de documentación de los Web Services del Sprint 2.</i></p>
 
 #### 4.2.2.8. Software Deployment Evidence for Sprint Review
 
@@ -10579,7 +10603,7 @@ El backend `serenia-platform` quedó publicado en https://serenia-platform.azure
 | Consultar un endpoint protegido sin token, por ejemplo `/api/v1/alerts` | Responde 401 Unauthorized, lo que confirma que la API exige el token JWT |
 | Registrar una cuenta desde la aplicación Android contra el servicio | Se crea un usuario con el rol `OLDER_ADULT` y su contraseña queda almacenada cifrada (hash) |
 
-<p align="center"><i>Tabla 342. Verificación del despliegue de los Web Services en el Sprint 2.</i></p>
+<p align="center"><i>Tabla 344. Verificación del despliegue de los Web Services en el Sprint 2.</i></p>
 
 <br>
 
@@ -10642,7 +10666,7 @@ El primer APK se subió de forma manual el 12 de noviembre de 2026, a las 8:03 p
 | Versión publicada por el pipeline | 1.0 (110), generada al integrar `develop` en `main` |
 | Backend usado por la aplicación | https://serenia-platform.azurewebsites.net/api/v1/ (dirección por defecto de `API_BASE_URL`) |
 
-<p align="center"><i>Tabla 343. Distribución de la aplicación móvil en el Sprint 2.</i></p>
+<p align="center"><i>Tabla 345. Distribución de la aplicación móvil en el Sprint 2.</i></p>
 
 <br>
 
@@ -10654,7 +10678,7 @@ El primer APK se subió de forma manual el 12 de noviembre de 2026, a las 8:03 p
 | Web Services | `upc-pre-202620-1acc0238-4945-vitalcare/serenia-platform` | https://serenia-platform.azurewebsites.net/swagger-ui/index.html |
 | Aplicación móvil | `upc-pre-202620-1acc0238-4945-vitalcare/serenia-mobile-android` | Firebase App Distribution, con acceso para los testers invitados |
 
-<p align="center"><i>Tabla 344. Resumen de enlaces de despliegue del Sprint 2.</i></p>
+<p align="center"><i>Tabla 346. Resumen de enlaces de despliegue del Sprint 2.</i></p>
 
 #### 4.2.2.9. Team Collaboration Insights during Sprint
 Durante el Sprint 2 el equipo mantuvo el flujo de trabajo colaborativo aplicando la estrategia de control de versiones GitFlow. El desarrollo de la aplicación móvil Android y del backend se trabajó en ramas independientes (`feature/*` y `fix/*`) creadas desde `develop`, y los cambios se integraron mediante Pull Requests. Esto permitió revisar cada contribución antes de integrarla y mantener la trazabilidad del trabajo de cada integrante.
@@ -10811,7 +10835,7 @@ Los User Flows propuestos corresponden a las funcionalidades core de la aplicaci
   <tr><td><b>Duración</b></td><td>11 min 03 s</td></tr>
 </table>
 
-<p align="center"><i>Tabla 345. Datos de la entrevista de validación con Yrma Huamán Jiménez.</i></p>
+<p align="center"><i>Tabla 347. Datos de la entrevista de validación con Yrma Huamán Jiménez.</i></p>
 
 </div>
 
@@ -10846,7 +10870,7 @@ Lo más fácil fue identificar los botones por su color llamativo; lo más difí
   <tr><td><b>Duración</b></td><td>07 min 50 s</td></tr>
 </table>
 
-<p align="center"><i>Tabla 346. Datos de la entrevista de validación con Yolanda Bardalez Hernandez.</i></p>
+<p align="center"><i>Tabla 348. Datos de la entrevista de validación con Yolanda Bardalez Hernandez.</i></p>
 
 </div>
 
@@ -10883,7 +10907,7 @@ Finalmente, tras revisar la sección de la cuenta y el flujo completo de la inte
   <tr><td><b>Duración</b></td><td>12 min 03 s</td></tr>
 </table>
 
-<p align="center"><i>Tabla 347. Datos de la entrevista de validación con Eva Martinez Torres.</i></p>
+<p align="center"><i>Tabla 349. Datos de la entrevista de validación con Eva Martinez Torres.</i></p>
 
 </div>
 
@@ -10923,7 +10947,7 @@ Como en las entrevistas de descubrimiento, participan José (20 años) y Enrique
   <tr><td><b>Duración</b></td><td>5 min 04 s</td></tr>
 </table>
 
-<p align="center"><i>Tabla 348. Datos de la entrevista de validación con José Cámara.</i></p>
+<p align="center"><i>Tabla 350. Datos de la entrevista de validación con José Cámara.</i></p>
 
 
 </div>
@@ -10955,7 +10979,7 @@ Durante la sesión de validación, José interactuó con la Landing Page y los f
   <tr><td><b>Duración</b></td><td>6 min 54 s</td></tr>
 </table>
 
-<p align="center"><i>Tabla 349. Datos de la entrevista de validación con Kevin.</i></p>
+<p align="center"><i>Tabla 351. Datos de la entrevista de validación con Kevin.</i></p>
 
 </div>
 
@@ -10989,7 +11013,7 @@ Kevin evaluó el prototipo móvil y la Landing Page enfocándose en la usabilida
   <tr><td><b>Duración</b></td><td>11 min 39 s</td></tr>
 </table>
 
-<p align="center"><i>Tabla 350. Datos de la entrevista de validación con Enrique Isaias Guzmán Miranda.</i></p>
+<p align="center"><i>Tabla 352. Datos de la entrevista de validación con Enrique Isaias Guzmán Miranda.</i></p>
 
 **Resumen:**
 
@@ -11040,7 +11064,7 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 | **3** | **Problema mayor:** ocurre frecuentemente o los usuarios no son capaces de resolverlos. Es importante que sean corregidos y se les debe asignar una prioridad alta. |
 | **4** | **Problema muy grave:** un error de gran impacto que impide al usuario continuar con el uso de la herramienta. Es imperativo que sea corregido antes del lanzamiento. |
 
-<p align="center"><i>Tabla 351. Escala de severidad de la evaluación heurística.</i></p>
+<p align="center"><i>Tabla 353. Escala de severidad de la evaluación heurística.</i></p>
 
 **TABLA RESUMEN DE PROBLEMAS**
 
@@ -11052,7 +11076,7 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 | 4 | La pantalla de turnos de atención carece de confirmación visual al intentar cancelar o liberar un día asignado. | 3 | Usability: Prevención de errores |
 | 5 | El botón de auxilio es susceptible a toques accidentales por falta de un gesto de confirmación (ej. mantener presionado). | 4 | Usability: Prevención de errores |
 
-<p align="center"><i>Tabla 352. Resumen de problemas de la evaluación heurística.</i></p>
+<p align="center"><i>Tabla 354. Resumen de problemas de la evaluación heurística.</i></p>
 
 ---
 
@@ -11148,7 +11172,7 @@ Requerir una interacción intencional para confirmar la emergencia. En lugar de 
 
 **Seguimiento de los hallazgos**
 
-Después de la evaluación, el equipo atendió los cinco hallazgos en las aplicaciones. La Tabla 353 resume, para cada uno, el cambio aplicado, su responsable, la versión en la que se incorporó y la comprobación realizada sobre el código y las pantallas de cada aplicación. La comprensión del gesto de "Pedir ayuda" y de la revisión del audio forma parte de las tareas de las sesiones de validación con adultos mayores.
+Después de la evaluación, el equipo atendió los cinco hallazgos en las aplicaciones. La Tabla 355 resume, para cada uno, el cambio aplicado, su responsable, la versión en la que se incorporó y la comprobación realizada sobre el código y las pantallas de cada aplicación. La comprensión del gesto de "Pedir ayuda" y de la revisión del audio forma parte de las tareas de las sesiones de validación con adultos mayores.
 
 | # | Hallazgo | Corrección aplicada | Responsable | Versión | Comprobación |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -11158,7 +11182,7 @@ Después de la evaluación, el equipo atendió los cinco hallazgos en las aplica
 | 4 | Turnos sin confirmación | Para cambiar un turno, el familiar elige a quién pasarlo en una pantalla propia y lo confirma con el botón "Pasarle el turno a" y el nombre del familiar, con la opción "Cancelar". Quitar el vínculo, que deja libres los turnos futuros, pide la confirmación "Sí, quitar mi vínculo". | Carla Gallardo | Flutter v1.0.0 (14/11/2026) | Pantallas de turnos y de quitar el vínculo (sección 3.1.4.3, Círculo, turnos y notas). |
 | 5 | Activación accidental del botón de auxilio | En la aplicación del adulto mayor, "Pedir ayuda" se activa al mantenerlo presionado durante tres segundos; si se suelta antes, no se envía ningún aviso. | Arturo Contreras | Android v2.0.0 (13/11/2026) | Pantallas del botón de ayuda (sección 3.1.4.3, Pedir ayuda) y demostración en la validación con Yrma Huamán (sección Video App Validation). |
 
-<p align="center"><i>Tabla 353. Seguimiento de los hallazgos de la evaluación heurística.</i></p>
+<p align="center"><i>Tabla 355. Seguimiento de los hallazgos de la evaluación heurística.</i></p>
 
 
 <div style="page-break-after: always;"></div>
@@ -11185,7 +11209,7 @@ Esta tercera entrega suma la implementación y el despliegue del Sprint 2 y la v
 
 5. La validación con la aplicación fue positiva, aunque limitada. Yrma la consideró muy interesante, dijo que letras, tamaños e íconos están bien y que la recomendaría a su familia y a sus amigas. Pero solo observó la aplicación por videollamada, sin manejarla, así que muestra aceptación y no uso sostenido.
 
-6. La aplicación Flutter del familiar tiene su primera versión. Sigue la misma organización por contextos que el resto del proyecto, y adoptarla permitió al equipo comparar Flutter con Jetpack Compose y aprender cuándo conviene cada enfoque. Todavía faltan pantallas por terminar.
+6. La aplicación Flutter del familiar completó sus secciones principales. Su primera versión (v1.0.0) conectó con el backend el registro, la vinculación, el círculo familiar, los turnos, las notas y las alertas, y luego se sumaron Inicio con el día del adulto mayor y la sugerencia de bienestar, el Historial de check-ins y Mensajes conectado al backend. Sigue la misma organización por contextos que el resto del proyecto, y adoptarla permitió al equipo comparar Flutter con Jetpack Compose y aprender cuándo conviene cada enfoque.
 
 <br>
 
@@ -11195,7 +11219,7 @@ Esta tercera entrega suma la implementación y el despliegue del Sprint 2 y la v
 
 2. Agregar pruebas automáticas a las reglas más críticas. Empezar por los códigos de invitación, los turnos y las alertas, y ejecutarlas en el mismo flujo que genera el APK.
 
-3. Terminar y distribuir la aplicación Flutter del familiar. Completar Inicio, Historial y Mensajes, y distribuirla a los testers como la de Android.
+3. Distribuir la aplicación Flutter del familiar a los testers como la de Android, con un flujo automático que publique cada versión en Firebase App Distribution, y validarla con familiares a distancia.
 
 4. Validar con adultos mayores el botón de auxilio y definir las notificaciones. La evaluación de usabilidad observó que el botón podía activarse por error, y la aplicación Android ya lo corrige al pedir que se mantenga presionado; falta comprobar con adultos mayores que ese gesto les resulte claro. Además, integrar Firebase Cloud Messaging y evaluar las videollamadas que pidió Yrma.
 
@@ -11233,7 +11257,7 @@ En esta sección se documenta la validación de la aplicación Android de Sereni
   <tr><td><b>URL del video</b></td><td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202012001_upc_edu_pe/IQAD58Zl6XkYTrsH73qTai27AZgOBrQqlpHlBtTX8ehtn3I?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&amp;e=nTYCMB">Ver video en OneDrive</a></td></tr>
 </table>
 
-<p align="center"><i>Tabla 354. Datos de la entrevista de validación de la aplicación con Yrma Huamán Jiménez.</i></p>
+<p align="center"><i>Tabla 356. Datos de la entrevista de validación de la aplicación con Yrma Huamán Jiménez.</i></p>
 
 </div>
 
@@ -11279,7 +11303,7 @@ Durante la prueba, un participante exploró la aplicación simulando el perfil d
 | **Duración** | 11 min 27 s |
 | **URL del video** | [Ver video de validación en OneDrive/Drive](https://upcedupe-my.sharepoint.com/:f:/g/personal/u202418645_upc_edu_pe/IgCHeLh8k-9WRKC_Ps67E7bjAYT9orqiwcLW-afmipDx0IA?e=YyMdwq) |
 
-<p align="center"><i>Tabla 355. Datos de la prueba de usabilidad de la aplicación con Leonel Sandoval.</i></p>
+<p align="center"><i>Tabla 357. Datos de la prueba de usabilidad de la aplicación con Leonel Sandoval.</i></p>
 
 </div>
 
