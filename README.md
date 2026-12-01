@@ -6779,10 +6779,10 @@ En esta capa se representan las reglas de generación, despacho y atención de a
 | --- | --- | --- |
 | trigger(olderAdultId, triggeredAt) | public (static) | Factory que registra la activación del botón de auxilio y el evento `EmergencyAlertRaised`. |
 | dispatch(relativeIds, dispatchedAt) | public | Registra una notificación para cada familiar vinculado y registra el evento `EmergencyAlertDispatched`. Si no hay familiares vinculados, marca el despacho como fallido y registra el evento `EmergencyAlertDispatchFailed`. |
-| confirmDelivery(confirmedAt) | public | Marca las notificaciones como entregadas, de modo que la alerta queda visible para cada familiar, y registra el evento `EmergencyAlertDeliveryConfirmed`. Solo procede si la alerta fue despachada. |
+| confirmDelivery(confirmedAt) | public | Marca las notificaciones como entregadas, es decir, disponibles en el backend para que cada familiar vinculado vea la alerta en su aplicación, y registra el evento `EmergencyAlertDeliveryConfirmed`. Solo procede si la alerta fue despachada. |
 | acknowledge(relativeId, acknowledgedAt) | public | Registra que un familiar está atendiendo la emergencia y el evento `EmergencyAlertAcknowledged`. Solo procede si la alerta fue despachada y aún no ha sido reconocida. |
 | resolve(relativeId, resolutionNote, resolvedAt) | public | Marca como resuelta una emergencia previamente reconocida, guarda la nota de resolución y registra el evento `EmergencyAlertResolved`. |
-| isDeliveryConfirmed() | public | Indica si la entrega fue confirmada; con ello se informa al adulto mayor que su familia fue notificada. |
+| isDeliveryConfirmed() | public | Indica si la alerta quedó disponible para todos los familiares vinculados; con ello la aplicación confirma al adulto mayor que su aviso quedó registrado para su familia. No indica que el aviso haya llegado al celular del familiar. |
 | isOpen() | public | Indica si la alerta aún no ha sido resuelta. |
 
 <p align="center"><i>Tabla 238. Métodos de EmergencyAlert (Alerts & Safety).</i></p>
@@ -6813,7 +6813,7 @@ En esta capa se representan las reglas de generación, despacho y atención de a
 
 **Sub-capa Model: Entities**
 
-`AlertNotification`: representa el aviso de una alerta de emergencia dirigido a un familiar vinculado. Pertenece al aggregate `EmergencyAlert`.
+`AlertNotification`: representa el aviso de una alerta de emergencia dirigido a un familiar vinculado. Pertenece al aggregate `EmergencyAlert`. En la versión actual la entrega ocurre dentro de la plataforma: una notificación entregada es una alerta registrada en el backend para ese familiar y disponible en la sección Alertas de su aplicación, que la muestra al abrir esa sección o al actualizarla. El aviso push al celular del familiar depende de la integración de Firebase Cloud Messaging (spike SP01) y no forma parte de esta confirmación.
 
 | Atributo | Tipo | Visibilidad | Descripción |
 | --- | --- | --- | --- |
@@ -6863,7 +6863,7 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | --- | --- | --- |
 | AlertType | EMERGENCY, INACTIVITY | Tipo de alerta; distingue ambos aggregates en la persistencia. |
 | AlertStatus | RAISED, DISPATCHED, DISPATCH_FAILED, ACKNOWLEDGED, RESOLVED | Estado de la alerta. Una emergencia pasa por RAISED, DISPATCHED o DISPATCH_FAILED, ACKNOWLEDGED y RESOLVED; una inactividad, por RAISED, ACKNOWLEDGED y RESOLVED. |
-| DeliveryStatus | SENT, DELIVERED | Estado de una notificación de emergencia. |
+| DeliveryStatus | SENT, DELIVERED | Estado de una notificación de emergencia: SENT cuando se registra para el familiar y DELIVERED cuando queda disponible en su aplicación. |
 | AttentionAction | ACKNOWLEDGED, RESOLVED | Acción de un familiar sobre una alerta. |
 
 <p align="center"><i>Tabla 245. Domain Layer, sub-capa Model: Enumerations (Alerts & Safety).</i></p>
@@ -6937,7 +6937,7 @@ Clases que exponen el bounded context hacia el exterior y traducen las peticione
 
 | Nombre | Endpoints | Descripción |
 | --- | --- | --- |
-| EmergencyAlertsController | POST /api/v1/emergency-alerts, POST /api/v1/emergency-alerts/{alertId}/acknowledge, POST /api/v1/emergency-alerts/{alertId}/resolve | Punto de entrada de la activación del botón de auxilio, reservada al propio adulto mayor, y de la atención de emergencias por parte de los familiares. La activación responde 201 Created con el estado final de la alerta, que indica si la familia fue notificada o si el despacho falló. |
+| EmergencyAlertsController | POST /api/v1/emergency-alerts, POST /api/v1/emergency-alerts/{alertId}/acknowledge, POST /api/v1/emergency-alerts/{alertId}/resolve | Punto de entrada de la activación del botón de auxilio, reservada al propio adulto mayor, y de la atención de emergencias por parte de los familiares. La activación responde 201 Created con el estado final de la alerta, que indica si la alerta quedó disponible para la familia (`DISPATCHED` con `deliveryConfirmed`) o si el despacho falló (`DISPATCH_FAILED`). |
 | InactivityAlertsController | POST /api/v1/inactivity-alerts/{alertId}/acknowledge, POST /api/v1/inactivity-alerts/{alertId}/resolve | Punto de entrada de la atención de alertas de inactividad por parte de los familiares. |
 | AlertsController | GET /api/v1/alerts?olderAdultId={olderAdultId}, GET /api/v1/alerts/{alertId} | Punto de entrada de la vista de alertas, con su tipo y estado, para el adulto mayor y sus familiares vinculados. |
 
@@ -6949,7 +6949,7 @@ El reconocimiento y la resolución responden 409 Conflict cuando la alerta no ad
 
 | Nombre | Atributos | Descripción |
 | --- | --- | --- |
-| AlertResource | id, olderAdultId, type, status, checkInId, triggeredAt, deliveryConfirmed, acknowledgedBy, acknowledgedAt, resolvedBy, resolvedAt, resolutionNote | Representación de una alerta de cualquier tipo, con su estado de atención. |
+| AlertResource | id, olderAdultId, type, status, checkInId, triggeredAt, deliveryConfirmed, acknowledgedBy, acknowledgedAt, resolvedBy, resolvedAt, resolutionNote | Representación de una alerta de cualquier tipo, con su estado de atención. `deliveryConfirmed` es verdadero cuando la alerta quedó disponible para todos los familiares vinculados dentro de la plataforma; no confirma la recepción en su celular. |
 | ResolveAlertResource | resolutionNote | Datos de entrada para resolver una alerta. |
 
 <p align="center"><i>Tabla 252. Interface Layer, sub-capa REST: Resources (Alerts & Safety).</i></p>
@@ -7105,7 +7105,7 @@ Esta tabla almacena las alertas de emergencia y de inactividad en una misma estr
 | id | binary(16) | PK | Identificador único de la notificación. |
 | alert_id | binary(16) | NOT NULL, FK → alerts.id | Alerta de emergencia a la que pertenece la notificación. |
 | relative_id | binary(16) | NOT NULL, FK → users.id | Familiar al que se dirige la notificación. |
-| status | delivery_status | NOT NULL | Estado de la notificación: SENT o DELIVERED. |
+| status | delivery_status | NOT NULL | Estado de la notificación: SENT (registrada para el familiar) o DELIVERED (disponible en su aplicación). |
 | sent_at | datetime(6) | NOT NULL | Instante del envío de la notificación, en UTC. |
 | delivered_at | datetime(6) | - | Instante en que la notificación quedó disponible para el familiar. Nulo mientras no se confirme. |
 
@@ -7134,7 +7134,7 @@ Esta tabla deja constancia de qué familiar reconoció una alerta y cuál la res
 |---|---|---|
 | alert_type | EMERGENCY, INACTIVITY | Tipo de alerta; distingue ambos aggregates en la tabla `alerts`. |
 | alert_status | RAISED, DISPATCHED, DISPATCH_FAILED, ACKNOWLEDGED, RESOLVED | Estado de la alerta a lo largo de su ciclo de vida. |
-| delivery_status | SENT, DELIVERED | Estado de entrega de una notificación de emergencia. |
+| delivery_status | SENT, DELIVERED | Estado de entrega de una notificación de emergencia dentro de la plataforma. |
 | attention_action | ACKNOWLEDGED, RESOLVED | Acción de un familiar sobre una alerta. |
 
 <p align="center"><i>Tabla 265. Enumeraciones de la base de datos (Alerts & Safety).</i></p>
@@ -7618,7 +7618,7 @@ Todos los productos comparten cuatro criterios: pocas opciones visibles a la vez
 | Producto | Tipo de navegación principal | Elementos de apoyo |
 | --- | --- | --- |
 | Aplicación móvil del adulto mayor | Barra de navegación inferior con cuatro destinos | Botón de ayuda visible en la pantalla de inicio, flecha de retorno en pantallas secundarias, flujos lineales por pasos |
-| Aplicación móvil del familiar a distancia | Barra de navegación inferior con cinco destinos | Acceso al perfil desde la pantalla de inicio, navegación local por sección, enlaces contextuales y notificaciones push con acceso directo |
+| Aplicación móvil del familiar a distancia | Barra de navegación inferior con cinco destinos | Acceso al perfil desde la pantalla de inicio, navegación local por sección, enlaces contextuales y notificaciones push con acceso directo, previstas con la integración de Firebase Cloud Messaging (spike SP01) |
 | Landing page web | Barra de navegación superior fija con anclas a secciones | Selector de idioma, botón "Probar gratis" repetido, menú adaptado a móvil, pie de página |
 
 <p align="center"><i>Tabla 275. Tipo de navegación principal y elementos de apoyo por producto.</i></p>
@@ -8386,7 +8386,7 @@ Un user flow muestra la ruta que sigue el usuario para lograr su objetivo, con l
   <br/><i>Imagen 131. User Flow 3. Pedir ayuda (Segmento 1).</i>
 </div>
 
-**Condiciones del flujo:** el botón "Ayuda" está siempre a la vista en la pantalla de inicio del adulto mayor, de modo que puede activarlo sin tener que buscarlo. Al activarlo, el sistema registra la emergencia y confirma al usuario que avisó a su familia. Si el círculo tiene familiares vinculados, todos reciben la alerta al mismo tiempo y la ven en la sección Alertas de su aplicación con las etiquetas "Emergencia" y "Pendiente". Si no hay familiares vinculados, la emergencia queda registrada con un despacho fallido y nadie es notificado.
+**Condiciones del flujo:** el botón "Ayuda" está siempre a la vista en la pantalla de inicio del adulto mayor, de modo que puede activarlo sin tener que buscarlo. Al activarlo, el sistema registra la emergencia y confirma al usuario que avisó a su familia. Si el círculo tiene familiares vinculados, la alerta queda disponible al mismo tiempo para todos, que la ven en la sección Alertas de su aplicación con las etiquetas "Emergencia" y "Pendiente". Si no hay familiares vinculados, la emergencia queda registrada con un despacho fallido y nadie es notificado.
 
 **Segmento 2: familiares a distancia**
 
@@ -9704,7 +9704,7 @@ Las siguientes capturas muestran la interacción con la documentación OpenAPI d
 </p>
 <p align="center"><em>Imagen 147. Respuesta 201 de POST /api/v1/family-links.</em></p>
 
-**Botón de ayuda (`POST /api/v1/emergency-alerts`).** Con el token de Rosa, la API registra la emergencia y responde `201` con la alerta de tipo `EMERGENCY` en estado `DISPATCHED` y `deliveryConfirmed: true`, lo que indica que la familia vinculada fue notificada. Los campos de reconocimiento y resolución permanecen en `null` hasta que un familiar atienda la alerta.
+**Botón de ayuda (`POST /api/v1/emergency-alerts`).** Con el token de Rosa, la API registra la emergencia y responde `201` con la alerta de tipo `EMERGENCY` en estado `DISPATCHED` y `deliveryConfirmed: true`, lo que indica que la alerta quedó registrada para cada familiar vinculado y disponible en la sección Alertas de su aplicación. Los campos de reconocimiento y resolución permanecen en `null` hasta que un familiar atienda la alerta.
 
 <p align="center">
   <img src="./assets/img/sprint/serenia-api-img/post-emergency-alerts-response.png" alt="Respuesta 201 de POST /api/v1/emergency-alerts" width="900">
@@ -10365,7 +10365,7 @@ curl -X PUT "https://serenia-platform.azurewebsites.net/api/v1/users/3f2b8c9e-6a
 
 ##### GET `/api/v1/alerts?olderAdultId={olderAdultId}`
 **Parámetros:** Query `olderAdultId`*
-**Response 200:** lista de alertas de ambos tipos, de la más reciente a la más antigua. Cuando el adulto mayor no responde su check-in dentro del plazo, el check-in pasa a `MISSED` y se genera automáticamente una alerta de tipo `INACTIVITY` que se notifica a los familiares vinculados; `checkInId` identifica el check-in perdido.
+**Response 200:** lista de alertas de ambos tipos, de la más reciente a la más antigua. Cuando el adulto mayor no responde su check-in dentro del plazo, el check-in pasa a `MISSED` y se genera automáticamente una alerta de tipo `INACTIVITY` que queda disponible para los familiares vinculados en la sección Alertas de su aplicación; `checkInId` identifica el check-in perdido.
 ```json
 [
   {
