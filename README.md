@@ -10937,6 +10937,24 @@ Las historias implementadas antes del sprint, en la aplicación Android v2.0.0, 
 
 #### 4.2.3.6. Execution Evidence for Sprint Review
 
+Al cierre del Sprint 3, la aplicación Flutter del familiar quedó completa y conectada al backend en todas sus pestañas: Inicio, Alertas, Círculo, Mensajes y Cuenta. Ya no quedan secciones con datos de ejemplo. La aplicación Android del adulto mayor y la landing page se mantienen en la versión publicada en el Sprint 2, en la que ya estaban implementadas las historias del sprint que les corresponden.
+
+La siguiente tabla resume las vistas de la aplicación Flutter implementadas o completadas durante el sprint.
+
+| Vista | Qué muestra | Historias |
+| :--- | :--- | :--- |
+| Inicio | El check-in del día del adulto mayor, el turno de hoy, los avisos de emergencia e inactividad, las pequeñas victorias de la semana y la sugerencia de bienestar con las acciones de llamar y descartar. | US19, US36, US37 |
+| Historial de check-ins | Los check-ins de los últimos tres meses agrupados por semana, con un filtro por respuesta y un mensaje cuando no hay registros. | US17 |
+| Detalle del día | La respuesta del adulto mayor en un día y los indicadores de esa semana. | US17 |
+| Mensajes | Los audios del adulto mayor con su reproducción y su progreso, y la cuadrícula de fotografías enviadas por el familiar. | SP02, US27 |
+| Revisión de la fotografía | La fotografía elegida antes de enviarla al adulto mayor. | US27 |
+| Alertas | Las alertas ordenadas por fecha con su tipo y su estado, y la resolución con la opción «Deshacer». | US38, US39, US42 |
+| Detalle de la alerta de inactividad | La hora de la pregunta, el tiempo de espera y el check-in que no se respondió. | US42 |
+
+<p align="center"><i>Tabla 0. Vistas de la aplicación Flutter implementadas en el Sprint 3.</i></p>
+
+<!-- Pendiente: capturas de las vistas de la aplicación Flutter (Inicio, Historial, Detalle del día, Mensajes, Revisión de la fotografía, Alertas) y enlace al video del sprint. -->
+
 #### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
 #### 4.2.3.8. Software Deployment Evidence for Sprint Review
