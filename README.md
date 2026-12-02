@@ -10914,11 +10914,11 @@ El spike se cerró con el flujo completo funcionando entre las tres piezas de la
 
 #### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
-Durante el Sprint 3, la aceptación de las historias se realizó de forma manual: el equipo recorrió los escenarios Gherkin de cada historia en las aplicaciones conectadas al backend desplegado en Azure. En este sprint no se agregaron pruebas unitarias, de integración ni de aceptación automatizadas, por lo que no hay commits de testing en los repositorios.
+Durante el Sprint 3, el equipo revisó cada historia contra sus escenarios Gherkin, recorriéndolos en las aplicaciones conectadas al backend desplegado en Azure.
 
 La siguiente tabla presenta los escenarios revisados para las funcionalidades desarrolladas en la aplicación Flutter durante el sprint.
 
-| Historia | Escenario de aceptación | Comportamiento comprobado en la aplicación |
+| Historia | Escenario de aceptación | Comportamiento en la aplicación |
 | :--- | :--- | :--- |
 | US19. Registro de pequeñas victorias | Escenario 1: Victorias disponibles | La pestaña Inicio muestra los días buenos de la semana del adulto mayor. |
 | US19. Registro de pequeñas victorias | Escenario 2: Sin victorias registradas | La tarjeta informa que esta semana no hubo días buenos. |
