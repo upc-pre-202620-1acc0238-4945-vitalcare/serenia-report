@@ -10760,17 +10760,17 @@ A continuación, se presenta la matriz Leadership-and-Collaboration (LACX), que 
 
 | Team Member (Last Name, First Name) | GitHub Username | Identity & Care Circle Leader (L) / Collaborator (C) | Social Companionship & Audio Spike Leader (L) / Collaborator (C) | Check-in, Wellbeing & Alerts Leader (L) / Collaborator (C) | Backend & API Leader (L) / Collaborator (C) | Landing Page Leader (L) / Collaborator (C) | App Distribution Leader (L) / Collaborator (C) | Agile & Documentation Leader (L) / Collaborator (C) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Contreras Torres, Arturo Valentino | Arturouu | L | L | L | L | — | C | C |
-| Gallardo Morales, Carla Alejandra | Carlsss28 | C | — | — | — | L | — | C |
-| García Paredes, Victor Manuel | vicmacode | — | — | C | C | C | — | L |
-| Salinas Guzman, Brianna Cristina | brianna-salinas | — | C | — | — | C | L | — |
+| Contreras Torres, Arturo Valentino | Arturouu | L | L | L | L | L | C | C |
+| Gallardo Morales, Carla Alejandra | Carlsss28 | C | — | — | — | — | — | C |
+| García Paredes, Victor Manuel | vicmacode | — | — | C | C | — | — | L |
+| Salinas Guzman, Brianna Cristina | brianna-salinas | — | C | — | — | — | L | — |
 | Sandoval Aiquipa, Kelber Yamir | Kyesei | C | C | C | — | — | C | C |
 
 <p align="center"><i>Tabla 347. Matriz Leadership-and-Collaboration (LACX) del Sprint 3.</i></p>
 
 *L: Leader (responsable principal). C: Collaborator (colaborador). —: sin responsabilidad individual registrada en esta distribución.*
 
-Arturo Contreras lideró los aspectos de la aplicación Flutter y del backend, ya que concentró el desarrollo de las pantallas del familiar que quedaban pendientes. Brianna Salinas estuvo a cargo de la distribución de la aplicación Flutter con Firebase App Distribution, Carla Gallardo de la landing page y Victor García del seguimiento del Sprint Backlog y de la documentación del informe. Kelber Sandoval colaboró en la revisión de las historias contra sus criterios de aceptación.
+Arturo Contreras lideró los aspectos de la aplicación Flutter, del backend y de la landing page, ya que concentró el desarrollo de las pantallas del familiar que quedaban pendientes y agregó la misión y la visión a la landing page. Brianna Salinas estuvo a cargo de la distribución de la aplicación Flutter con Firebase App Distribution y Victor García del seguimiento del Sprint Backlog y de la documentación del informe. Carla Gallardo colaboró en la revisión de la cuenta y del vínculo familiar y en la documentación, y Kelber Sandoval en la revisión de las historias contra sus criterios de aceptación.
 
 #### 4.2.3.3. Sprint Backlog 3
 
@@ -10797,7 +10797,7 @@ El Sprint Backlog estuvo conformado por las siguientes historias de usuario y el
 | Sprint 3 | US12 | Postergación de recordatorio de contacto social | T3-03 | Posponer recordatorio en Android | Revisar la opción para posponer un recordatorio dentro del mismo día. | 2 | Brianna Salinas | Done |
 | Sprint 3 | US19 | Registro de pequeñas victorias | T3-04 | Pequeñas victorias en Inicio | Mostrar en la pestaña Inicio los días buenos de la semana, o un mensaje cuando no los hay. | 2 | Arturo Contreras | Done |
 | Sprint 3 | US24 | Presentación del modelo de dos aplicaciones | T3-05 | Secciones Cómo funciona y Para quién | Revisar que la landing page explique el uso conectado de ambas aplicaciones y distinga cada segmento. | 1 | Victor García | Done |
-| Sprint 3 | US26 | Sección institucional de la startup | T3-06 | Sección del producto y del equipo | Revisar la sección de la landing page que presenta al equipo detrás de Serenia. | 1 | Carla Gallardo | Done |
+| Sprint 3 | US26 | Sección institucional de la startup | T3-06 | Misión y visión en la landing page | Agregar la misión y la visión de VitalCare a la sección Conócenos, junto al video sobre el equipo. | 1 | Arturo Contreras | Done |
 | Sprint 3 | US27 | Envío de fotografía al adulto mayor | T3-07 | Envío de fotografías en Mensajes | Elegir una fotografía, revisarla y enviarla o descartarla desde la pestaña Mensajes. | 2 | Arturo Contreras | Done |
 | Sprint 3 | SP02 | Spike: Grabación, almacenamiento y reproducción de audio | T3-08 | Reproducción de audios en Flutter | Reproducir en la aplicación del familiar los audios grabados en Android y documentar la conclusión del spike. | 5 | Arturo Contreras | Done |
 | Sprint 3 | US28 | Registro de cuenta del familiar a distancia | T3-09 | Registro del familiar | Revisar el registro del familiar y la validación de sus datos. | 2 | Arturo Contreras | Done |
@@ -10822,11 +10822,13 @@ El Sprint Backlog estuvo conformado por las siguientes historias de usuario y el
 
 **Total de Story Points:** 50.
 
-El spike SP01, sobre la integración de Firebase Cloud Messaging, se retiró del sprint y no se desarrolló, por lo que se mantiene en el Product Backlog.
+La velocity del Sprint 3, de 60 story points, corresponde a la capacidad que el equipo estimó para el sprint. De esa capacidad se comprometieron 50 story points, que son los que se aceptaron al cierre.
+
+El spike SP01, sobre la integración de Firebase Cloud Messaging, se cerró sin desarrollarse, ya que el docente indicó que no era necesario para el proyecto.
 
 #### 4.2.3.4. Development Evidence for Sprint Review
 
-Durante el Sprint 3, el desarrollo se concentró en la aplicación Flutter del familiar, que completó las pantallas que quedaban pendientes y conectó con el backend las secciones que todavía mostraban datos de ejemplo. Se implementó la pestaña Inicio con el check-in del día, el turno de hoy, los avisos de emergencia e inactividad, las pequeñas victorias de la semana y la sugerencia de bienestar. También se agregaron el historial de check-ins agrupado por semana con el detalle de cada día, la pestaña Mensajes con la reproducción de los audios del adulto mayor y el envío de fotografías, y la resolución de alertas con la opción de deshacer. En el backend se ajustaron las preguntas del check-in para que todas puedan responderse con bien, regular o mal, y en la aplicación Flutter se configuró su distribución a los testers.
+Durante el Sprint 3, el desarrollo se concentró en la aplicación Flutter del familiar, que completó las pantallas que quedaban pendientes y conectó con el backend las secciones que todavía mostraban datos de ejemplo. Se implementó la pestaña Inicio con el check-in del día, el turno de hoy, los avisos de emergencia e inactividad, las pequeñas victorias de la semana y la sugerencia de bienestar. También se agregaron el historial de check-ins agrupado por semana con el detalle de cada día, la pestaña Mensajes con la reproducción de los audios del adulto mayor y el envío de fotografías, y la resolución de alertas con la opción de deshacer. En el backend se ajustaron las preguntas del check-in para que todas puedan responderse con bien, regular o mal, en la landing page se agregaron la misión y la visión de VitalCare, y en la aplicación Flutter se configuró su distribución a los testers.
 
 A continuación, se presentan los commits más representativos de la implementación del Sprint 3.
 
@@ -10865,9 +10867,20 @@ A continuación, se presentan los commits más representativos de la implementac
 
 <p align="center"><i>Tabla 350. Commits de desarrollo del Sprint 3 en el backend.</i></p>
 
+**Repositorio:** `serenia-website`
+
+**URL del repositorio:** https://github.com/upc-pre-202620-1acc0238-4945-vitalcare/serenia-website
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| serenia-website | feature/landing-mission-vision | cfccbac | feat(landing): add mission and vision cards to the about us section | La sección Conócenos presenta la misión y la visión de VitalCare antes de los videos sobre el producto y el equipo. Autor: Arturouu. | 01/12/2026 |
+| serenia-website | feature/landing-mission-vision | e7308e3 | feat(i18n): add english texts for the mission and vision cards | Traducción al inglés de los textos de la misión y la visión. Autor: Arturouu. | 01/12/2026 |
+
+<p align="center"><i>Tabla 351. Commits de desarrollo del Sprint 3 en la landing page.</i></p>
+
 **Alcance de las historias del Sprint 3**
 
-Varias historias del Sprint 3 ya contaban con una implementación adelantada al iniciar el sprint: la aplicación Android v2.0.0 y la aplicación Flutter v1.0.0, publicadas el 12 y el 13 de noviembre de 2026, incluían la cuenta, el vínculo familiar, los recordatorios, la galería de fotografías, las notas y la reasignación de turnos. En el Sprint 3 el equipo revisó esas historias contra sus criterios de aceptación y concentró el desarrollo nuevo en la aplicación Flutter. La siguiente tabla indica, para cada historia, dónde quedó implementada y cuándo se desarrolló.
+Varias historias del Sprint 3 ya contaban con una implementación adelantada al iniciar el sprint: la aplicación Android v2.0.0 y la aplicación Flutter v1.0.0, publicadas el 12 y el 13 de noviembre de 2026, incluían la cuenta, el vínculo familiar, los recordatorios, la galería de fotografías, las notas y la reasignación de turnos, y la landing page ya presentaba el uso de las dos aplicaciones. En el Sprint 3 el equipo revisó esas historias contra sus criterios de aceptación y concentró el desarrollo nuevo en la aplicación Flutter. La siguiente tabla indica, para cada historia, dónde quedó implementada y cuándo se desarrolló.
 
 | Historia | Implementación | Desarrollo |
 | :--- | :--- | :--- |
@@ -10876,7 +10889,7 @@ Varias historias del Sprint 3 ya contaban con una implementación adelantada al 
 | US19. Registro de pequeñas victorias | Flutter: tarjeta de pequeñas victorias con los días buenos de la semana en la pestaña Inicio, o un mensaje si no los hay. | Sprint 3, 30 de noviembre de 2026 |
 | US22. Notas compartidas entre familiares | Flutter: creación y edición de notas desde el círculo familiar. | Flutter v1.0.0, 13 de noviembre de 2026 |
 | US24. Presentación del modelo de dos aplicaciones | Landing page: secciones «Cómo funciona» y «Para quién», que presentan el uso de cada aplicación por segmento. | Landing page, 8 de octubre de 2026 |
-| US26. Sección institucional de la startup | Landing page: sección «El producto y el equipo detrás de Serenia», con el video sobre el equipo. | Landing page, 13 de noviembre de 2026 |
+| US26. Sección institucional de la startup | Landing page: la sección «Conócenos» presenta la misión y la visión de VitalCare junto al video sobre el equipo. | Video sobre el equipo el 13 de noviembre de 2026; misión y visión en el Sprint 3, 1 de diciembre de 2026 |
 | US27. Envío de fotografía al adulto mayor | Flutter: elegir una fotografía en Mensajes, revisarla y enviarla o descartarla. | Sprint 3, 27 de noviembre de 2026 |
 | SP02. Grabación, almacenamiento y reproducción de audio | Android graba y envía el audio, el backend lo almacena y Flutter lo reproduce. | Grabación y almacenamiento en el Sprint 2; reproducción en Flutter en el Sprint 3, 27 de noviembre de 2026 |
 | US28. Registro de cuenta del familiar a distancia | Flutter: registro del familiar con validación de sus datos. | Flutter v1.0.0, 13 de noviembre de 2026 |
@@ -10895,7 +10908,7 @@ Varias historias del Sprint 3 ya contaban con una implementación adelantada al 
 | US41. Visualización de fotografías recibidas | Android: galería de fotografías recibidas, con el mensaje «Aún no hay fotos» cuando no hay ninguna. | Android v2.0.0, 6 de noviembre de 2026 |
 | US42. Consulta del historial de alertas | Flutter: lista de alertas ordenadas por fecha, con su tipo y su estado; el detalle de una alerta de inactividad muestra el check-in no respondido. | Flutter v1.0.0; detalle de inactividad en el Sprint 3, 30 de noviembre de 2026 |
 
-<p align="center"><i>Tabla 351. Implementación de las historias del Sprint 3.</i></p>
+<p align="center"><i>Tabla 352. Implementación de las historias del Sprint 3.</i></p>
 
 **Conclusión técnica del spike SP02: grabación, almacenamiento y reproducción de audio**
 
@@ -10910,7 +10923,7 @@ El spike se cerró con el flujo completo funcionando entre las tres piezas de la
 | Reproducción en Flutter | Paquete `just_audio`. La aplicación descarga el archivo con el token del familiar desde `GET .../audio-messages/{audioMessageId}/media`, lo guarda en caché y lo reproduce; el endpoint admite solicitudes por rango de bytes (`206`), lo que permite desplazarse dentro del audio. Al escucharlo se registra la reproducción con `POST .../play`. |
 | Seguridad y privacidad | El contenedor de Blob Storage no tiene acceso público. El archivo solo se entrega a quien envió el audio o a sus destinatarios, con un token JWT válido; cualquier otro usuario recibe `403`. |
 
-<p align="center"><i>Tabla 352. Conclusión técnica del spike SP02.</i></p>
+<p align="center"><i>Tabla 353. Conclusión técnica del spike SP02.</i></p>
 
 #### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
@@ -10931,13 +10944,13 @@ La siguiente tabla presenta los escenarios revisados para las funcionalidades de
 | US42. Consulta del historial de alertas | Escenario 2: Sin alertas registradas | La pantalla muestra «Todo en calma» e informa que el adulto mayor no tiene alertas. |
 | SP02. Grabación, almacenamiento y reproducción de audio | Prototipo del flujo completo de audio | Un audio grabado en Android y compartido con el familiar se reproduce en la pestaña Mensajes de Flutter. |
 
-<p align="center"><i>Tabla 353. Escenarios de aceptación revisados en el Sprint 3.</i></p>
+<p align="center"><i>Tabla 354. Escenarios de aceptación revisados en el Sprint 3.</i></p>
 
 Las historias implementadas antes del sprint, en la aplicación Android v2.0.0, en la aplicación Flutter v1.0.0 y en la landing page, se revisaron del mismo modo contra sus criterios de aceptación antes de pasar a la lista `Done (sprint 3)`.
 
 #### 4.2.3.6. Execution Evidence for Sprint Review
 
-Al cierre del Sprint 3, la aplicación Flutter del familiar quedó completa y conectada al backend en todas sus pestañas: Inicio, Alertas, Círculo, Mensajes y Cuenta. Ya no quedan secciones con datos de ejemplo. La aplicación Android del adulto mayor y la landing page se mantienen en la versión publicada en el Sprint 2, en la que ya estaban implementadas las historias del sprint que les corresponden.
+Al cierre del Sprint 3, la aplicación Flutter del familiar quedó completa y conectada al backend en todas sus pestañas: Inicio, Alertas, Círculo, Mensajes y Cuenta. Ya no quedan secciones con datos de ejemplo. La aplicación Android del adulto mayor se mantiene en la versión publicada en el Sprint 2, en la que ya estaban implementadas las historias del sprint que le corresponden, y la landing page incorpora la misión y la visión de VitalCare en la sección Conócenos.
 
 La siguiente tabla resume las vistas de la aplicación Flutter implementadas o completadas durante el sprint.
 
@@ -10951,7 +10964,7 @@ La siguiente tabla resume las vistas de la aplicación Flutter implementadas o c
 | Alertas | Las alertas ordenadas por fecha con su tipo y su estado, y la resolución con la opción «Deshacer». | US38, US39, US42 |
 | Detalle de la alerta de inactividad | La hora de la pregunta, el tiempo de espera y el check-in que no se respondió. | US42 |
 
-<p align="center"><i>Tabla 354. Vistas de la aplicación Flutter implementadas en el Sprint 3.</i></p>
+<p align="center"><i>Tabla 355. Vistas de la aplicación Flutter implementadas en el Sprint 3.</i></p>
 
 <!-- Pendiente: capturas de las vistas de la aplicación Flutter (Inicio, Historial, Detalle del día, Mensajes, Revisión de la fotografía, Alertas) y enlace al video del sprint. -->
 
@@ -10976,7 +10989,7 @@ El trabajo del sprint consistió en consumir desde la aplicación Flutter los en
 | Photo Messages | POST | `/api/v1/care-circles/{careCircleId}/photo-messages/{photoMessageId}/share` | `careCircleId`, `photoMessageId` (path) | Comparte el borrador con el adulto mayor. | US27 |
 | Photo Messages | DELETE | `/api/v1/care-circles/{careCircleId}/photo-messages/{photoMessageId}` | `careCircleId`, `photoMessageId` (path) | Descarta un borrador que no llegó a compartirse. | US27 |
 
-<p align="center"><i>Tabla 355. Endpoints consumidos por la aplicación Flutter en el Sprint 3.</i></p>
+<p align="center"><i>Tabla 356. Endpoints consumidos por la aplicación Flutter en el Sprint 3.</i></p>
 
 ##### Repositorio y commits relacionados con la documentación
 
@@ -11064,7 +11077,7 @@ Ese mismo día se agregó al repositorio un workflow de GitHub Actions para comp
 | Testers invitados | 2 |
 | Backend usado por la aplicación | https://serenia-platform.azurewebsites.net/api/v1 (dirección por defecto de `API_BASE_URL`) |
 
-<p align="center"><i>Tabla 356. Distribución de la aplicación Flutter en el Sprint 3.</i></p>
+<p align="center"><i>Tabla 357. Distribución de la aplicación Flutter en el Sprint 3.</i></p>
 
 <br>
 
@@ -11079,7 +11092,7 @@ El 1 de diciembre de 2026 se comprobó que el backend y la landing page seguían
 | Consultar `/api/v1/alerts` sin token | Responde 401 Unauthorized, lo que confirma que la API exige el token JWT |
 | Abrir https://sereniawebsite.netlify.app | Responde 200 y muestra la landing page |
 
-<p align="center"><i>Tabla 357. Verificación de los servicios desplegados en el Sprint 3.</i></p>
+<p align="center"><i>Tabla 358. Verificación de los servicios desplegados en el Sprint 3.</i></p>
 
 <br>
 
@@ -11092,7 +11105,7 @@ El 1 de diciembre de 2026 se comprobó que el backend y la landing page seguían
 | Aplicación Android (adulto mayor) | `upc-pre-202620-1acc0238-4945-vitalcare/serenia-mobile-android` | Firebase App Distribution, con acceso para los testers invitados |
 | Aplicación Flutter (familiar) | `upc-pre-202620-1acc0238-4945-vitalcare/serenia-mobile-flutter` | Firebase App Distribution, con acceso para los testers invitados |
 
-<p align="center"><i>Tabla 358. Resumen de enlaces de despliegue del Sprint 3.</i></p>
+<p align="center"><i>Tabla 359. Resumen de enlaces de despliegue del Sprint 3.</i></p>
 
 #### 4.2.3.9. Team Collaboration Insights during Sprint
 
@@ -11254,7 +11267,7 @@ Los User Flows propuestos corresponden a las funcionalidades core de la aplicaci
   <tr><td><b>Duración</b></td><td>11 min 03 s</td></tr>
 </table>
 
-<p align="center"><i>Tabla 359. Datos de la entrevista de validación con Yrma Huamán Jiménez.</i></p>
+<p align="center"><i>Tabla 360. Datos de la entrevista de validación con Yrma Huamán Jiménez.</i></p>
 
 </div>
 
@@ -11289,7 +11302,7 @@ Lo más fácil fue identificar los botones por su color llamativo; lo más difí
   <tr><td><b>Duración</b></td><td>07 min 50 s</td></tr>
 </table>
 
-<p align="center"><i>Tabla 360. Datos de la entrevista de validación con Yolanda Bardalez Hernandez.</i></p>
+<p align="center"><i>Tabla 361. Datos de la entrevista de validación con Yolanda Bardalez Hernandez.</i></p>
 
 </div>
 
@@ -11326,7 +11339,7 @@ Finalmente, tras revisar la sección de la cuenta y el flujo completo de la inte
   <tr><td><b>Duración</b></td><td>12 min 03 s</td></tr>
 </table>
 
-<p align="center"><i>Tabla 361. Datos de la entrevista de validación con Eva Martinez Torres.</i></p>
+<p align="center"><i>Tabla 362. Datos de la entrevista de validación con Eva Martinez Torres.</i></p>
 
 </div>
 
@@ -11366,7 +11379,7 @@ Como en las entrevistas de descubrimiento, participan José (20 años) y Enrique
   <tr><td><b>Duración</b></td><td>5 min 04 s</td></tr>
 </table>
 
-<p align="center"><i>Tabla 362. Datos de la entrevista de validación con José Cámara.</i></p>
+<p align="center"><i>Tabla 363. Datos de la entrevista de validación con José Cámara.</i></p>
 
 
 </div>
@@ -11398,7 +11411,7 @@ Durante la sesión de validación, José interactuó con la Landing Page y los f
   <tr><td><b>Duración</b></td><td>6 min 54 s</td></tr>
 </table>
 
-<p align="center"><i>Tabla 363. Datos de la entrevista de validación con Kevin.</i></p>
+<p align="center"><i>Tabla 364. Datos de la entrevista de validación con Kevin.</i></p>
 
 </div>
 
@@ -11432,7 +11445,7 @@ Kevin evaluó el prototipo móvil y la Landing Page enfocándose en la usabilida
   <tr><td><b>Duración</b></td><td>11 min 39 s</td></tr>
 </table>
 
-<p align="center"><i>Tabla 364. Datos de la entrevista de validación con Enrique Isaias Guzmán Miranda.</i></p>
+<p align="center"><i>Tabla 365. Datos de la entrevista de validación con Enrique Isaias Guzmán Miranda.</i></p>
 
 **Resumen:**
 
@@ -11483,7 +11496,7 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 | **3** | **Problema mayor:** ocurre frecuentemente o los usuarios no son capaces de resolverlos. Es importante que sean corregidos y se les debe asignar una prioridad alta. |
 | **4** | **Problema muy grave:** un error de gran impacto que impide al usuario continuar con el uso de la herramienta. Es imperativo que sea corregido antes del lanzamiento. |
 
-<p align="center"><i>Tabla 365. Escala de severidad de la evaluación heurística.</i></p>
+<p align="center"><i>Tabla 366. Escala de severidad de la evaluación heurística.</i></p>
 
 **TABLA RESUMEN DE PROBLEMAS**
 
@@ -11495,7 +11508,7 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 | 4 | La pantalla de turnos de atención carece de confirmación visual al intentar cancelar o liberar un día asignado. | 3 | Usability: Prevención de errores |
 | 5 | El botón de auxilio es susceptible a toques accidentales por falta de un gesto de confirmación (ej. mantener presionado). | 4 | Usability: Prevención de errores |
 
-<p align="center"><i>Tabla 366. Resumen de problemas de la evaluación heurística.</i></p>
+<p align="center"><i>Tabla 367. Resumen de problemas de la evaluación heurística.</i></p>
 
 ---
 
@@ -11591,7 +11604,7 @@ Requerir una interacción intencional para confirmar la emergencia. En lugar de 
 
 **Seguimiento de los hallazgos**
 
-Después de la evaluación, el equipo atendió los cinco hallazgos en las aplicaciones. La Tabla 367 resume, para cada uno, el cambio aplicado, su responsable, la versión en la que se incorporó y la comprobación realizada sobre el código y las pantallas de cada aplicación. La comprensión del gesto de "Pedir ayuda" y de la revisión del audio forma parte de las tareas de las sesiones de validación con adultos mayores.
+Después de la evaluación, el equipo atendió los cinco hallazgos en las aplicaciones. La Tabla 368 resume, para cada uno, el cambio aplicado, su responsable, la versión en la que se incorporó y la comprobación realizada sobre el código y las pantallas de cada aplicación. La comprensión del gesto de "Pedir ayuda" y de la revisión del audio forma parte de las tareas de las sesiones de validación con adultos mayores.
 
 | # | Hallazgo | Corrección aplicada | Responsable | Versión | Comprobación |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -11601,7 +11614,7 @@ Después de la evaluación, el equipo atendió los cinco hallazgos en las aplica
 | 4 | Turnos sin confirmación | Para cambiar un turno, el familiar elige a quién pasarlo en una pantalla propia y lo confirma con el botón "Pasarle el turno a" y el nombre del familiar, con la opción "Cancelar". Quitar el vínculo, que deja libres los turnos futuros, pide la confirmación "Sí, quitar mi vínculo". | Carla Gallardo | Flutter v1.0.0 (13/11/2026) | Pantallas de turnos y de quitar el vínculo (sección 3.1.4.3, Círculo, turnos y notas). |
 | 5 | Activación accidental del botón de auxilio | En la aplicación del adulto mayor, "Pedir ayuda" se activa al mantenerlo presionado durante tres segundos; si se suelta antes, no se envía ningún aviso. | Arturo Contreras | Android v2.0.0 (13/11/2026) | Pantallas del botón de ayuda (sección 3.1.4.3, Pedir ayuda) y demostración en la validación con Yrma Huamán (sección Video App Validation). |
 
-<p align="center"><i>Tabla 367. Seguimiento de los hallazgos de la evaluación heurística.</i></p>
+<p align="center"><i>Tabla 368. Seguimiento de los hallazgos de la evaluación heurística.</i></p>
 
 
 <div style="page-break-after: always;"></div>
@@ -11682,7 +11695,7 @@ Las sesiones de este segmento validan la aplicación Android del adulto mayor. S
   <tr><td><b>URL del video</b></td><td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202012001_upc_edu_pe/IQAD58Zl6XkYTrsH73qTai27AZgOBrQqlpHlBtTX8ehtn3I?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&amp;e=nTYCMB">Ver video en OneDrive</a></td></tr>
 </table>
 
-<p align="center"><i>Tabla 368. Datos de la entrevista de validación de la aplicación con Yrma Huamán Jiménez.</i></p>
+<p align="center"><i>Tabla 369. Datos de la entrevista de validación de la aplicación con Yrma Huamán Jiménez.</i></p>
 
 </div>
 
@@ -11702,7 +11715,7 @@ Yrma completó por su cuenta las seis tareas, sin errores y sin necesitar ayuda;
   <tr><td>6</td><td>Revisar la pestaña Cuenta: datos personales, hora de la pregunta, modo simplificado, alto contraste y cambio de contraseña</td><td>Sí</td><td>Ninguno</td><td>Ninguna</td></tr>
 </table>
 
-<p align="center"><i>Tabla 369. Registro de tareas de Yrma Huamán Jiménez en la validación de la aplicación.</i></p>
+<p align="center"><i>Tabla 370. Registro de tareas de Yrma Huamán Jiménez en la validación de la aplicación.</i></p>
 
 </div>
 
@@ -11741,7 +11754,7 @@ Recomendaría la aplicación a sus familiares y a amigas de su edad. Explicó qu
   <tr><td><b>URL del video</b></td><td></td></tr>
 </table>
 
-<p align="center"><i>Tabla 370. Datos de la entrevista de validación de la aplicación Android.</i></p>
+<p align="center"><i>Tabla 371. Datos de la entrevista de validación de la aplicación Android.</i></p>
 
 </div>
 
@@ -11759,7 +11772,7 @@ Recomendaría la aplicación a sus familiares y a amigas de su edad. Explicó qu
   <tr><td>6</td><td></td><td></td><td></td><td></td></tr>
 </table>
 
-<p align="center"><i>Tabla 371. Registro de tareas de la entrevista de validación de la aplicación Android.</i></p>
+<p align="center"><i>Tabla 372. Registro de tareas de la entrevista de validación de la aplicación Android.</i></p>
 
 </div>
 
@@ -11797,7 +11810,7 @@ Las sesiones de este segmento validan la aplicación Flutter del familiar a dist
   <tr><td><b>URL del video</b></td><td></td></tr>
 </table>
 
-<p align="center"><i>Tabla 372. Datos de la entrevista de validación de la aplicación Flutter.</i></p>
+<p align="center"><i>Tabla 373. Datos de la entrevista de validación de la aplicación Flutter.</i></p>
 
 </div>
 
@@ -11815,7 +11828,7 @@ Las sesiones de este segmento validan la aplicación Flutter del familiar a dist
   <tr><td>6</td><td></td><td></td><td></td><td></td></tr>
 </table>
 
-<p align="center"><i>Tabla 373. Registro de tareas de la entrevista de validación de la aplicación Flutter.</i></p>
+<p align="center"><i>Tabla 374. Registro de tareas de la entrevista de validación de la aplicación Flutter.</i></p>
 
 </div>
 
@@ -11847,7 +11860,7 @@ Las sesiones de este segmento validan la aplicación Flutter del familiar a dist
   <tr><td><b>URL del video</b></td><td></td></tr>
 </table>
 
-<p align="center"><i>Tabla 374. Datos de la entrevista de validación de la aplicación Flutter.</i></p>
+<p align="center"><i>Tabla 375. Datos de la entrevista de validación de la aplicación Flutter.</i></p>
 
 </div>
 
@@ -11865,7 +11878,7 @@ Las sesiones de este segmento validan la aplicación Flutter del familiar a dist
   <tr><td>6</td><td></td><td></td><td></td><td></td></tr>
 </table>
 
-<p align="center"><i>Tabla 375. Registro de tareas de la entrevista de validación de la aplicación Flutter.</i></p>
+<p align="center"><i>Tabla 376. Registro de tareas de la entrevista de validación de la aplicación Flutter.</i></p>
 
 </div>
 
