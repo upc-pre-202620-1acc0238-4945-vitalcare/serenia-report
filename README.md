@@ -10957,6 +10957,34 @@ La siguiente tabla resume las vistas de la aplicación Flutter implementadas o c
 
 #### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
+Durante el Sprint 3 no se agregaron ni modificaron endpoints en **Serenia Platform**. El único cambio del backend reemplazó las preguntas del check-in que se registran al iniciar la aplicación, sin alterar el contrato de la API. Por ello, la documentación OpenAPI/Swagger se mantiene con **57 operaciones agrupadas en 17 recursos**, lo que se comprobó el 1 de diciembre de 2026 en la definición publicada en `/v3/api-docs` del servicio desplegado.
+
+El trabajo del sprint consistió en consumir desde la aplicación Flutter los endpoints ya documentados que daban soporte a las historias del familiar. La siguiente tabla presenta los endpoints que la aplicación Flutter empezó a usar en el sprint, con el enlace a su documentación desplegada: https://serenia-platform.azurewebsites.net/swagger-ui/index.html.
+
+| Recurso | Verbo | Endpoint | Parámetros | Acción y respuesta | Historia |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Check-ins | GET | `/api/v1/check-ins/today` | `olderAdultId` (query) | Devuelve el check-in del día del adulto mayor e indica si las preguntas están en pausa. `200`, o `404` si aún no hay check-in. | US17 |
+| Check-ins | GET | `/api/v1/check-ins` | `olderAdultId`, `from`, `to` (query) | Devuelve los check-ins entre dos fechas, ordenados por fecha. `200`, o `400` si falta un parámetro. | US17 |
+| Small Wins | GET | `/api/v1/small-wins` | `olderAdultId`, `from`, `to` (query) | Devuelve las pequeñas victorias del periodo en la zona horaria del adulto mayor. `200`. | US19 |
+| Wellbeing Suggestions | GET | `/api/v1/wellbeing-suggestions` | `olderAdultId` (query) | Devuelve las sugerencias activas sobre el adulto mayor. `200`. | US37 |
+| Wellbeing Suggestions | POST | `/api/v1/wellbeing-suggestions/{suggestionId}/dismiss` | `suggestionId` (path) | Descarta la sugerencia, que deja de devolverse entre las activas. | US37 |
+| Audio Messages | GET | `/api/v1/care-circles/{careCircleId}/audio-messages` | `careCircleId` (path) | Devuelve los audios compartidos que el familiar puede escuchar, del más reciente al más antiguo. `200`. | SP02 |
+| Audio Messages | GET | `/api/v1/care-circles/{careCircleId}/audio-messages/{audioMessageId}/media` | `careCircleId`, `audioMessageId` (path) | Entrega el archivo de audio. `200`, `206` para un rango de bytes, o `403` si el usuario no es remitente ni destinatario. | SP02 |
+| Audio Messages | POST | `/api/v1/care-circles/{careCircleId}/audio-messages/{audioMessageId}/play` | `careCircleId`, `audioMessageId` (path) | Registra que el familiar reprodujo el audio. | SP02 |
+| Photo Messages | GET | `/api/v1/care-circles/{careCircleId}/photo-messages` | `careCircleId` (path) | Devuelve las fotografías que envió el familiar, de la más reciente a la más antigua. `200`. | US27 |
+| Photo Messages | POST | `/api/v1/care-circles/{careCircleId}/photo-messages` | `careCircleId` (path); archivo JPEG o PNG (`multipart/form-data`) | Guarda la fotografía como borrador. `201`, `413` si supera el tamaño permitido o `415` si no es JPEG ni PNG. | US27 |
+| Photo Messages | POST | `/api/v1/care-circles/{careCircleId}/photo-messages/{photoMessageId}/share` | `careCircleId`, `photoMessageId` (path) | Comparte el borrador con el adulto mayor. | US27 |
+| Photo Messages | DELETE | `/api/v1/care-circles/{careCircleId}/photo-messages/{photoMessageId}` | `careCircleId`, `photoMessageId` (path) | Descarta un borrador que no llegó a compartirse. | US27 |
+
+<p align="center"><i>Tabla 0. Endpoints consumidos por la aplicación Flutter en el Sprint 3.</i></p>
+
+##### Repositorio y commits relacionados con la documentación
+
+- **Repositorio de Web Services:** `upc-pre-202620-1acc0238-4945-vitalcare/serenia-platform`
+- **URL del repositorio:** https://github.com/upc-pre-202620-1acc0238-4945-vitalcare/serenia-platform
+
+En el Sprint 3 no hubo commits de documentación en el repositorio del backend, ya que la API no cambió. Por la misma razón no se agregaron nuevas capturas de la interacción con Swagger UI.
+
 #### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
 #### 4.2.3.9. Team Collaboration Insights during Sprint
