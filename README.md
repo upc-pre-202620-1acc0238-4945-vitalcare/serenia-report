@@ -10914,6 +10914,27 @@ El spike se cerró con el flujo completo funcionando entre las tres piezas de la
 
 #### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
+Durante el Sprint 3, la aceptación de las historias se realizó de forma manual: el equipo recorrió los escenarios Gherkin de cada historia en las aplicaciones conectadas al backend desplegado en Azure. En este sprint no se agregaron pruebas unitarias, de integración ni de aceptación automatizadas, por lo que no hay commits de testing en los repositorios.
+
+La siguiente tabla presenta los escenarios revisados para las funcionalidades desarrolladas en la aplicación Flutter durante el sprint.
+
+| Historia | Escenario de aceptación | Comportamiento comprobado en la aplicación |
+| :--- | :--- | :--- |
+| US19. Registro de pequeñas victorias | Escenario 1: Victorias disponibles | La pestaña Inicio muestra los días buenos de la semana del adulto mayor. |
+| US19. Registro de pequeñas victorias | Escenario 2: Sin victorias registradas | La tarjeta informa que esta semana no hubo días buenos. |
+| US27. Envío de fotografía al adulto mayor | Escenario 1: Fotografía enviada | La fotografía elegida en Mensajes se sube y se comparte con el adulto mayor. |
+| US27. Envío de fotografía al adulto mayor | Escenario 2: Envío cancelado | Si el familiar sale de la pantalla de revisión sin enviarla, la fotografía no se sube ni se comparte con el adulto mayor. |
+| US37. Descarte de sugerencias de bienestar | Escenario 1: Sugerencia descartada | Al descartar la sugerencia, deja de mostrarse en la pestaña Inicio. |
+| US37. Descarte de sugerencias de bienestar | Escenario 2: Registros conservados | El historial de check-ins conserva todas las respuestas después del descarte. |
+| US39. Resolución de alertas | Escenario 1 y 2: Alerta resuelta | La alerta resuelta desde la lista muestra el aviso con «Deshacer» y queda como resuelta al terminar ese plazo. |
+| US42. Consulta del historial de alertas | Escenario 1: Historial disponible | La lista muestra las alertas ordenadas por fecha, con su tipo y su estado. |
+| US42. Consulta del historial de alertas | Escenario 2: Sin alertas registradas | La pantalla muestra «Todo en calma» e informa que el adulto mayor no tiene alertas. |
+| SP02. Grabación, almacenamiento y reproducción de audio | Prototipo del flujo completo de audio | Un audio grabado en Android y compartido con el familiar se reproduce en la pestaña Mensajes de Flutter. |
+
+<p align="center"><i>Tabla 0. Escenarios de aceptación revisados en el Sprint 3.</i></p>
+
+Las historias implementadas antes del sprint, en la aplicación Android v2.0.0, en la aplicación Flutter v1.0.0 y en la landing page, se revisaron del mismo modo contra sus criterios de aceptación antes de pasar a la lista `Done (sprint 3)`.
+
 #### 4.2.3.6. Execution Evidence for Sprint Review
 
 #### 4.2.3.7. Services Documentation Evidence for Sprint Review
