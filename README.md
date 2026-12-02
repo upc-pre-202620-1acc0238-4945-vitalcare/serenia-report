@@ -10987,6 +10987,113 @@ En el Sprint 3 no hubo commits de documentación en el repositorio del backend, 
 
 #### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
+Durante el Sprint 3, la actividad de despliegue se centró en la aplicación Flutter del familiar, que se registró en un nuevo proyecto de Firebase y se distribuyó por primera vez a los testers con Firebase App Distribution. El backend continúa publicado en Microsoft Azure App Service, la landing page en Netlify y la aplicación Android del adulto mayor en su propio proyecto de Firebase App Distribution.
+
+<br>
+
+**1. Aplicación Flutter: distribución con Firebase App Distribution**
+
+Brianna Salinas creó el proyecto de Firebase `Serenia` (ID `app-serenia`, plan Spark) y registró en él la aplicación Android de Flutter con el nombre Serenia Familiar y el paquete `com.vitalcare.serenia.serenia_app`.
+
+<br>
+
+<div align="center">
+  <img src="assets/img/sprint-3/despliegue-flutter/01-firebase-crear-proyecto.jpg" alt="Creación del proyecto de Firebase Serenia, con el ID app-serenia." width="700"/>
+  <br/><i>Imagen 0. Creación del proyecto de Firebase Serenia, con el ID app-serenia.</i>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="assets/img/sprint-3/despliegue-flutter/02-firebase-proyecto.jpg" alt="Panel del proyecto Serenia con la aplicación Serenia Familiar registrada." width="700"/>
+  <br/><i>Imagen 0. Panel del proyecto Serenia con la aplicación Serenia Familiar registrada.</i>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="assets/img/sprint-3/despliegue-flutter/03-firebase-configuracion-app.jpg" alt="Configuración del proyecto con la aplicación Android com.vitalcare.serenia.serenia_app." width="700"/>
+  <br/><i>Imagen 0. Configuración del proyecto con la aplicación Android com.vitalcare.serenia.serenia_app.</i>
+</div>
+
+<br>
+
+Luego se generó el APK de producción desde la rama `main` del repositorio `serenia-mobile-flutter` con el comando `flutter build apk --release`, que produjo el archivo `app-release.apk` de 52,9 MB.
+
+<br>
+
+<div align="center">
+  <img src="assets/img/sprint-3/despliegue-flutter/04-flutter-build-apk.jpg" alt="Generación del APK de producción con flutter build apk --release en la rama main." width="700"/>
+  <br/><i>Imagen 0. Generación del APK de producción con flutter build apk --release en la rama main.</i>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="assets/img/sprint-3/despliegue-flutter/05-apk-generado.jpg" alt="Archivo app-release.apk generado en la carpeta build/app/outputs/flutter-apk." width="600"/>
+  <br/><i>Imagen 0. Archivo app-release.apk generado en la carpeta build/app/outputs/flutter-apk.</i>
+</div>
+
+<br>
+
+Por último, el APK se subió a Firebase App Distribution y quedó publicado como versión 0.1.0 (1) el 1 de diciembre de 2026, a las 6:15 p. m., con dos testers invitados.
+
+<br>
+
+<div align="center">
+  <img src="assets/img/sprint-3/despliegue-flutter/06-app-distribution-subida.jpg" alt="Subida del archivo app-release.apk a Firebase App Distribution." width="700"/>
+  <br/><i>Imagen 0. Subida del archivo app-release.apk a Firebase App Distribution.</i>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="assets/img/sprint-3/despliegue-flutter/07-app-distribution-version.jpg" alt="Versión 0.1.0 (1) publicada en Firebase App Distribution con dos testers invitados." width="700"/>
+  <br/><i>Imagen 0. Versión 0.1.0 (1) publicada en Firebase App Distribution con dos testers invitados.</i>
+</div>
+
+<br>
+
+Ese mismo día se agregó al repositorio un workflow de GitHub Actions para compilar el APK y enviarlo a los testers al integrar cambios en `main` (Pull Request 30). El workflow se retiró antes de cerrar el sprint, por lo que la versión distribuida corresponde a la subida manual.
+
+| Aspecto | Detalle |
+| --- | --- |
+| Proyecto de Firebase | `Serenia` (ID `app-serenia`), plan Spark |
+| Aplicación registrada | `com.vitalcare.serenia.serenia_app` (Serenia Familiar) |
+| Versión distribuida | 0.1.0 (1), subida manualmente el 1 de diciembre de 2026 |
+| Testers invitados | 2 |
+| Backend usado por la aplicación | https://serenia-platform.azurewebsites.net/api/v1 (dirección por defecto de `API_BASE_URL`) |
+
+<p align="center"><i>Tabla 0. Distribución de la aplicación Flutter en el Sprint 3.</i></p>
+
+<br>
+
+**2. Web Services y landing page**
+
+El 1 de diciembre de 2026 se comprobó que el backend y la landing page seguían disponibles en sus direcciones de despliegue.
+
+| Comprobación | Resultado |
+| --- | --- |
+| Abrir https://serenia-platform.azurewebsites.net/swagger-ui/index.html | Responde 200 y muestra la documentación interactiva de la API |
+| Consultar `/v3/api-docs` en el servicio | Devuelve la definición OpenAPI con 57 operaciones en 17 grupos |
+| Consultar `/api/v1/alerts` sin token | Responde 401 Unauthorized, lo que confirma que la API exige el token JWT |
+| Abrir https://sereniawebsite.netlify.app | Responde 200 y muestra la landing page |
+
+<p align="center"><i>Tabla 0. Verificación de los servicios desplegados en el Sprint 3.</i></p>
+
+<br>
+
+**Resumen de enlaces de despliegue**
+
+| Producto | Repositorio | URL |
+| --- | --- | --- |
+| Landing Page | `upc-pre-202620-1acc0238-4945-vitalcare/serenia-website` | https://sereniawebsite.netlify.app |
+| Web Services | `upc-pre-202620-1acc0238-4945-vitalcare/serenia-platform` | https://serenia-platform.azurewebsites.net/swagger-ui/index.html |
+| Aplicación Android (adulto mayor) | `upc-pre-202620-1acc0238-4945-vitalcare/serenia-mobile-android` | Firebase App Distribution, con acceso para los testers invitados |
+| Aplicación Flutter (familiar) | `upc-pre-202620-1acc0238-4945-vitalcare/serenia-mobile-flutter` | Firebase App Distribution, con acceso para los testers invitados |
+
+<p align="center"><i>Tabla 0. Resumen de enlaces de despliegue del Sprint 3.</i></p>
+
 #### 4.2.3.9. Team Collaboration Insights during Sprint
 
 Durante el Sprint 3 el equipo continuó trabajando con la estrategia de control de versiones GitFlow. El desarrollo de la aplicación móvil Flutter, el ajuste del backend y la documentación del informe se trabajaron en ramas independientes (`feature/*` y `fix/*`), cuyos cambios se integraron mediante Pull Requests. Esto permitió mantener la trazabilidad del trabajo de cada integrante.
