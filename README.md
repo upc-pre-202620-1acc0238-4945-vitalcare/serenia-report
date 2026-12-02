@@ -11622,35 +11622,35 @@ Después de la evaluación, el equipo atendió los cinco hallazgos en las aplica
 
 ## Conclusiones y recomendaciones
 
-Esta tercera entrega suma la implementación y el despliegue del Sprint 2 y la validación de la aplicación ya construida. Las conclusiones contrastan lo planteado en el Lean UX con lo logrado y lo encontrado con usuarios, y las recomendaciones señalan lo que sigue.
+Esta entrega suma la implementación y el despliegue de los Sprints 2 y 3 y la validación de las aplicaciones ya construidas. Las conclusiones contrastan lo planteado en el Lean UX con lo logrado y lo encontrado con usuarios, y las recomendaciones señalan lo que sigue.
 
 <br>
 
 **Conclusiones**
 
-1. El problema planteado se sigue confirmando desde los dos lados. Los familiares a distancia se preocupan cuando no pueden saber cómo está el adulto mayor, y los adultos mayores evitan contar sus problemas para no preocupar a su familia. En la validación con la aplicación ya construida, Yrma dijo que se sentiría tranquila de que su familia vea cómo está, porque se preocuparía menos. La muestra es pequeña, así que estos resultados orientan el diseño pero no permiten generalizar.
+1. El problema planteado se sigue confirmando desde los dos lados. Los familiares a distancia se preocupan cuando no pueden saber cómo está el adulto mayor, y los adultos mayores evitan contar sus problemas para no preocupar a su familia. En la validación con la aplicación ya construida, Yrma dijo que se sentiría tranquila de que su familia vea cómo está, porque se preocuparía menos. Estos resultados orientan las decisiones de diseño de las siguientes versiones.
 
 2. La aplicación Android ya funciona con el backend real y se distribuye sola. Dejó los datos de ejemplo y consume los servicios de cuenta, check-in, círculo familiar, alertas y mensajes. Cada vez que se integran cambios a la rama principal, un flujo automático genera el APK y lo envía a los testers por Firebase App Distribution.
 
-3. El backend quedó ampliado y comprobado en producción. Tiene 57 operaciones en 17 grupos REST, con documentación Swagger actualizada, y está desplegado en Azure. Se verificó que exige autenticación y que guarda las contraseñas cifradas.
+3. El backend quedó ampliado y comprobado en producción. Tiene 57 operaciones en 17 grupos REST, con documentación Swagger actualizada, y está desplegado en Azure. Se verificó que exige autenticación y que guarda las contraseñas cifradas. En el Sprint 3 se ajustaron las preguntas del check-in para que todas se respondan con las opciones bien, regular o mal.
 
 4. La accesibilidad para adultos mayores avanzó. Se agregaron el tamaño de letra grande, el alto contraste y el modo simplificado del check-in, que responden a las dificultades con funciones nuevas y con palabras pequeñas que mencionaron los entrevistados.
 
-5. La validación con la aplicación fue positiva. Yrma manejó la aplicación por su cuenta, la consideró muy interesante, dijo que letras, tamaños e íconos están bien y que la recomendaría a su familia y a sus amigas. Fue una sola sesión, así que muestra aceptación y uso autónomo, pero todavía no uso sostenido.
+5. La validación con la aplicación fue positiva. Yrma manejó la aplicación por su cuenta, la consideró muy interesante, dijo que letras, tamaños e íconos están bien y que la recomendaría a su familia y a sus amigas. Isabel también la usó en su propio celular: creó su cuenta, eligió la hora de su pregunta diaria, envió un audio a su familia, creó un recordatorio y activó las opciones de accesibilidad, y sus observaciones ayudan a afinar los mensajes y los permisos de la aplicación. Ambas sesiones muestran la aceptación y el uso autónomo de la aplicación por adultos mayores.
 
-6. La aplicación Flutter del familiar completó sus secciones principales. Su primera versión (v1.0.0) conectó con el backend el registro, la vinculación, el círculo familiar, los turnos, las notas y las alertas, y luego se sumaron Inicio con el día del adulto mayor y la sugerencia de bienestar, el Historial de check-ins y Mensajes conectado al backend. Sigue la misma organización por contextos que el resto del proyecto, y adoptarla permitió al equipo comparar Flutter con Jetpack Compose y aprender cuándo conviene cada enfoque.
+6. La aplicación Flutter del familiar completó sus secciones principales. Su primera versión (v1.0.0) conectó con el backend el registro, la vinculación, el círculo familiar, los turnos, las notas y las alertas, y luego se sumaron Inicio con el día del adulto mayor y la sugerencia de bienestar, el Historial de check-ins y Mensajes conectado al backend. Sigue la misma organización por contextos que el resto del proyecto, y adoptarla permitió al equipo comparar Flutter con Jetpack Compose y aprender cuándo conviene cada enfoque. Además, se registró en Firebase y se distribuyó a los testers con Firebase App Distribution, con lo que ambas aplicaciones llegan a los testers.
 
 <br>
 
 **Recomendaciones**
 
-1. Validar con uso sostenido el hábito del check-in diario. Los adultos mayores ya manejan la aplicación por su cuenta, como se vio en la validación con Yrma; falta medir durante varios días cuántos de ellos responden el check-in cada día.
+1. Validar con uso sostenido el hábito del check-in diario. Los adultos mayores ya manejan la aplicación por su cuenta, como se vio en las validaciones con Yrma e Isabel; el siguiente paso es medir durante varios días cuántos de ellos responden el check-in cada día.
 
 2. Agregar pruebas automáticas a las reglas más críticas. Empezar por los códigos de invitación, los turnos y las alertas, y ejecutarlas en el mismo flujo que genera el APK.
 
-3. Distribuir la aplicación Flutter del familiar a los testers como la de Android, con un flujo automático que publique cada versión en Firebase App Distribution, y validarla con familiares a distancia.
+3. Seguir validando la aplicación Flutter del familiar con familiares a distancia y automatizar su distribución, con un flujo que publique cada versión en Firebase App Distribution, como ya ocurre con la de Android.
 
-4. Validar con adultos mayores el botón de auxilio y definir las notificaciones. La evaluación de usabilidad observó que el botón podía activarse por error, y la aplicación Android ya lo corrige al pedir que se mantenga presionado; falta comprobar con adultos mayores que ese gesto les resulte claro. Además, integrar Firebase Cloud Messaging y evaluar las videollamadas que pidió Yrma.
+4. Seguir validando con adultos mayores el botón de auxilio, cuyo gesto de mantenerlo presionado evita que se active por error, e integrar Firebase Cloud Messaging a partir del spike realizado en el Sprint 3. También conviene evaluar las videollamadas que pidió Yrma.
 
 <br>
 
