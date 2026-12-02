@@ -10748,8 +10748,8 @@ Se mergearon 4 Pull Requests hacia `develop`: `feature/README` (#11), `feature/p
 | Sprint 2 Retrospective summary | Funcionó bien: mantener GitFlow con ramas feature/ y fix/ y Pull Requests, separar el trabajo por bounded context y automatizar la generación y distribución del APK de Android con GitHub Actions. Por mejorar: la validación de los servicios siguió siendo manual con Swagger UI. La aplicación Flutter se desarrolló al final del sprint, ya que su repositorio se creó el 12 de noviembre y su primera versión se publicó el 13, y todavía no se distribuía a los testers. Acuerdos para el Sprint 3:repartir el desarrollo a lo largo del sprint, distribuir la aplicación Flutter a los testers y validar las aplicaciones con usuarios. |
 | **Sprint Goal & User Stories** | |
 | Sprint 3 Goal | Nuestro objetivo es completar la experiencia de Serenia con la gestión de la cuenta y del vínculo familiar, los recordatorios de contacto social, el envío y la visualización de fotografías, las notas compartidas, las pequeñas victorias, la gestión y el historial de alertas, y las secciones pendientes de la landing page. También investigaremos la grabación, el almacenamiento y la reproducción de audio. Creemos que esto brinda al adulto mayor una comunicación más cercana con su familia, y a los familiares mayor autonomía para coordinar y dar seguimiento a su cuidado. Esto se confirmará cuando el familiar administre su cuenta, programe un recordatorio, envíe una fotografía que el adulto mayor pueda ver, y reconozca, resuelva y consulte las alertas desde su aplicación, y cuando el spike de audio cuente con una conclusión técnica documentada. |
-| Sprint 3 Velocity | 60 |
-| Sum of Story Points | 50 |
+| Sprint 3 Velocity | 55 |
+| Sum of Story Points | 55 |
 
 
 #### 4.2.3.2. Aspect Leaders and Collaborators
@@ -10776,7 +10776,7 @@ Arturo Contreras lideró los aspectos de la aplicación Flutter, del backend y d
 
 El objetivo principal del Sprint 3 fue completar la experiencia de Serenia para ambos segmentos. Se priorizó terminar la aplicación Flutter del familiar con la pestaña Inicio, el historial de check-ins, los mensajes de audio y las fotografías, las pequeñas victorias, el descarte de sugerencias y la gestión de alertas. También se incluyeron la gestión de la cuenta y del vínculo familiar, los recordatorios de contacto social, las secciones de la landing page y el spike de grabación, almacenamiento y reproducción de audio.
 
-A continuación, se presenta el Board de Trello utilizado durante el Sprint 3. La lista `Sprint 3` contiene las 23 tarjetas comprometidas y la lista `Done (sprint 3)`, las mismas 23 tarjetas terminadas al cierre del sprint.
+A continuación, se presenta el Board de Trello utilizado durante el Sprint 3. La lista `Sprint 3` contiene las tarjetas comprometidas y la lista `Done (sprint 3)`, las tarjetas terminadas al cierre del sprint.
 
 **URL público del Board:** [https://trello.com/invite/b/6aa8e6d78ed225cd21e9e93c/ATTI46cbaeeceb1072274d9c62399714ddaeF68A89AE/serenia](https://trello.com/invite/b/6aa8e6d78ed225cd21e9e93c/ATTI46cbaeeceb1072274d9c62399714ddaeF68A89AE/serenia)
 
@@ -10815,16 +10815,13 @@ El Sprint Backlog estuvo conformado por las siguientes historias de usuario y el
 | Sprint 3 | US40 | Generación de código de invitación | T3-21 | Código de invitación en Android | Revisar la generación del código de invitación desde el círculo del adulto mayor. | 3 | Arturo Contreras | Done |
 | Sprint 3 | US41 | Visualización de fotografías recibidas | T3-22 | Galería de fotografías en Android | Revisar la galería de fotografías recibidas y su mensaje cuando no hay ninguna. | 2 | Kelber Sandoval | Done |
 | Sprint 3 | US42 | Consulta del historial de alertas | T3-23 | Historial de alertas | Revisar la lista de alertas ordenadas por fecha, con su tipo y su estado. | 2 | Victor García | Done |
+| Sprint 3 | SP01 | Spike: Integración de Firebase Cloud Messaging | T3-24 | Notificaciones push con Firebase Cloud Messaging | Investigar la integración de Firebase Cloud Messaging para las notificaciones push de la plataforma. | 5 | Brianna Salinas | Done |
 
 <p align="center"><i>Tabla 348. Sprint Backlog del Sprint 3.</i></p>
 
-**Total de historias comprometidas:** 23 (22 historias de usuario y el spike SP02).
+**Total de historias comprometidas:** 24 (22 historias de usuario y los spikes SP01 y SP02).
 
-**Total de Story Points:** 50.
-
-La velocity del Sprint 3, de 60 story points, corresponde a la capacidad que el equipo estimó para el sprint. De esa capacidad se comprometieron 50 story points, que son los que se aceptaron al cierre.
-
-El spike SP01, sobre la integración de Firebase Cloud Messaging, se cerró sin desarrollarse, ya que el docente indicó que no era necesario para el proyecto.
+**Total de Story Points:** 55.
 
 #### 4.2.3.4. Development Evidence for Sprint Review
 
