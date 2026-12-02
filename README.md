@@ -10754,6 +10754,24 @@ Se mergearon 4 Pull Requests hacia `develop`: `feature/README` (#11), `feature/p
 
 #### 4.2.3.2. Aspect Leaders and Collaborators
 
+Durante el Sprint 3, el equipo organizó sus responsabilidades en torno a los bounded contexts que la aplicación Flutter del familiar debía completar y a los demás productos de la solución. Los aspectos considerados fueron la cuenta y el vínculo familiar (Identity & Access y Care Circle), los mensajes, las fotografías, los recordatorios y el spike de audio (Social Companionship), el check-in, el bienestar y las alertas (Daily Check-in, Wellbeing Monitoring y Alerts & Safety), el backend, la landing page, la distribución de la aplicación Flutter y la gestión ágil junto con la documentación del informe.
+
+A continuación, se presenta la matriz Leadership-and-Collaboration (LACX), que identifica a los líderes (L) y colaboradores (C) de cada aspecto del sprint.
+
+| Team Member (Last Name, First Name) | GitHub Username | Identity & Care Circle Leader (L) / Collaborator (C) | Social Companionship & Audio Spike Leader (L) / Collaborator (C) | Check-in, Wellbeing & Alerts Leader (L) / Collaborator (C) | Backend & API Leader (L) / Collaborator (C) | Landing Page Leader (L) / Collaborator (C) | App Distribution Leader (L) / Collaborator (C) | Agile & Documentation Leader (L) / Collaborator (C) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Contreras Torres, Arturo Valentino | Arturouu | L | L | L | L | — | C | C |
+| Gallardo Morales, Carla Alejandra | Carlsss28 | C | — | — | — | L | — | C |
+| García Paredes, Victor Manuel | vicmacode | — | — | C | C | C | — | L |
+| Salinas Guzman, Brianna Cristina | brianna-salinas | — | C | — | — | C | L | — |
+| Sandoval Aiquipa, Kelber Yamir | Kyesei | C | C | C | — | — | C | C |
+
+<p align="center"><i>Tabla 0. Matriz Leadership-and-Collaboration (LACX) del Sprint 3.</i></p>
+
+*L: Leader (responsable principal). C: Collaborator (colaborador). —: sin responsabilidad individual registrada en esta distribución.*
+
+Arturo Contreras lideró los aspectos de la aplicación Flutter y del backend, ya que concentró el desarrollo de las pantallas del familiar que quedaban pendientes. Brianna Salinas estuvo a cargo de la distribución de la aplicación Flutter con Firebase App Distribution, Carla Gallardo de la landing page y Victor García del seguimiento del Sprint Backlog y de la documentación del informe. Kelber Sandoval colaboró en la revisión de las historias contra sus criterios de aceptación.
+
 #### 4.2.3.3. Sprint Backlog 3
 
 #### 4.2.3.4. Development Evidence for Sprint Review
