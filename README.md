@@ -11735,20 +11735,22 @@ Recomendaría la aplicación a sus familiares y a amigas de su edad. Explicó qu
 
 **Entrevista 2:**
 
-<p align="center"><i>Imagen 217. Captura de la entrevista de validación de la aplicación Android.</i></p>
+<img src="assets/img/interviews/entrevista_app_validation.png" alt="Screenshot validación maria" width="700"/>
+
+<p align="center"><i>Imagen 203. Captura de la entrevista de validación de la aplicación Android.</i></p>
 
 <br>
 
 <table align="center">
   <tr><th>Campo</th><th>Detalle</th></tr>
-  <tr><td><b>Nombres y apellidos</b></td><td></td></tr>
-  <tr><td><b>Edad</b></td><td></td></tr>
-  <tr><td><b>Distrito</b></td><td></td></tr>
-  <tr><td><b>Entrevistador</b></td><td></td></tr>
-  <tr><td><b>Fecha</b></td><td></td></tr>
-  <tr><td><b>Timing en el video</b></td><td></td></tr>
-  <tr><td><b>Duración</b></td><td></td></tr>
-  <tr><td><b>URL del video</b></td><td></td></tr>
+  <tr><td><b>Nombres y apellidos</b></td><td>Isabel Maria del Carmen Morales Reyna</td></tr>
+  <tr><td><b>Edad</b></td><td>61 años</td></tr>
+  <tr><td><b>Distrito</b></td><td>La Molina</td></tr>
+  <tr><td><b>Entrevistador</b></td><td>Carla Gallardo Morales</td></tr>
+  <tr><td><b>Fecha</b></td><td>01-12-26</td></tr>
+  <tr><td><b>Timing en el video</b></td><td>00:00:02</td></tr>
+  <tr><td><b>Duración</b></td><td>00:09:42</td></tr>
+  <tr><td><b>URL del video</b></td><td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202414970_upc_edu_pe/IQBLcVOnUv-fQJ4atbiTfIgOAVNflGP-6CW_u_hnzqEv0Gc">Ver video </a></td></tr>
 </table>
 
 <p align="center"><i>Tabla 371. Datos de la entrevista de validación de la aplicación Android.</i></p>
@@ -11761,12 +11763,12 @@ Recomendaría la aplicación a sus familiares y a amigas de su edad. Explicó qu
 
 <table align="center">
   <tr><th>#</th><th>Tarea</th><th>¿La completó por su cuenta?</th><th>Errores</th><th>Ayuda requerida</th></tr>
-  <tr><td>1</td><td></td><td></td><td></td><td></td></tr>
-  <tr><td>2</td><td></td><td></td><td></td><td></td></tr>
-  <tr><td>3</td><td></td><td></td><td></td><td></td></tr>
-  <tr><td>4</td><td></td><td></td><td></td><td></td></tr>
-  <tr><td>5</td><td></td><td></td><td></td><td></td></tr>
-  <tr><td>6</td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>1</td><td>Crear una cuenta como adulto mayor (nombre, fecha de nacimiento, celular, correo y contraseña) <i>(0:03 – 1:52)</i></td><td>Sí</td><td>Al ingresar la fecha de nacimiento escribió en un formato distinto a DD/MM/AAAA y la app mostró un mensaje de error; lo corrigió. Corrigió también su nombre mientras lo escribía. Una ventana de Google para guardar la contraseña interrumpió el proceso.</td><td>Cerrar la ventana de google</td></tr>
+  <tr><td>2</td><td>Elegir la hora de la pregunta diaria "¿Cómo amaneciste?" <i>(1:52 – 2:16)</i></td><td>Sí</td><td>Ninguno. Cambió la hora de 10:00 a. m. a 8:00 a. m. con el selector de hora.</td><td>Ninguna</td></tr>
+  <tr><td>3</td><td>Grabar y enviar un audio a la familia desde "Cuéntame algo" <i>(3:22 – 4:28)</i></td><td>Sí</td><td>Antes de grabar tuvo que conceder el permiso de micrófono, un paso que no esperaba. Luego grabó un audio de 20 s y lo envió.</td><td>Ninguna</td></tr>
+  <tr><td>4</td><td>Crear el recordatorio "Tomar pastilla" para mañana a las 8:30 a. m. <i>(4:40 – 5:58)</i></td><td>Sí</td><td>Después de guardarlo tocó por error el recordatorio y apareció "¿Ya no necesitas este recordatorio?"; eligió "No, mantenerlo".</td><td>Ninguna</td></tr>
+  <tr><td>5</td><td>Revisar la sección "Mi familia" y el código para invitar familiares <i>(6:04 – 6:34)</i></td><td>Sí</td><td>Ninguno.</td><td>Ninguna</td></tr>
+  <tr><td>6</td><td>Activar las opciones de accesibilidad en "Mi cuenta" (modo simplificado y alto contraste) <i>(6:40 – 7:40)</i></td><td>Sí</td><td>Activó y desactivó el modo simplificado varias veces antes de dejarlo apagado y activar el alto contraste.</td><td>Ninguna</td></tr>
 </table>
 
 <p align="center"><i>Tabla 372. Registro de tareas de la entrevista de validación de la aplicación Android.</i></p>
@@ -11775,7 +11777,14 @@ Recomendaría la aplicación a sus familiares y a amigas de su edad. Explicó qu
 
 **Resumen:**
 
-<br>
+Se hizo una prueba de usuario de la aplicación Android Serenia con una usuaria adulta mayor, que usó la app en su propio celular. Se grabaron al mismo tiempo la pantalla y su reacción. La sesión duró unos 9 minutos, y en ella completó las seis tareas propuestas sin que nadie más manipulara el dispositivo.
+
+Lo que se observó:
+
+**Registro:** creó su cuenta como adulto mayor sin problemas en unos dos minutos. La única dificultad fue la fecha de nacimiento, porque la escribió en un formato distinto al esperado y la app mostró un error. Lo corrigió por su cuenta.
+**Configuración inicial:** eligió sin dificultad la hora de la pregunta diaria con el selector de hora.
+**Funciones principales:** grabó y envió un audio a su familia desde "Cuéntame algo" y creó el recordatorio "Tomar pastilla". El permiso de micrófono fue un paso inesperado. Además, tocó por error un recordatorio ya creado y le apareció la opción de eliminarlo, pero eligió mantenerlo.
+**Accesibilidad:** encontró sola las opciones de "Mi cuenta" y probó el modo simplificado y el alto contraste.
 
 <br>
 
