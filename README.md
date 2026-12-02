@@ -11798,22 +11798,24 @@ Las sesiones de este segmento validan la aplicación Flutter del familiar a dist
 
 <div align="center">
 
-**Entrevista 1:**
+**Entrevista 1: Claudio Angel Moreno Palacios**
 
-<p align="center"><i>Imagen 218. Captura de la entrevista de validación de la aplicación Flutter.</i></p>
+<img src="assets/img/interviews/entrevista-validacion-kelber.jpg" alt="Captura de la entrevista de validación de Serenia Flutter con Claudio Angel Moreno Palacios" width="700"/>
+
+<p align="center"><i>Imagen 218. Captura de la entrevista de validación de la aplicación Flutter con Claudio Angel Moreno Palacios.</i></p>
 
 <br>
 
 <table align="center">
   <tr><th>Campo</th><th>Detalle</th></tr>
-  <tr><td><b>Nombres y apellidos</b></td><td></td></tr>
-  <tr><td><b>Edad</b></td><td></td></tr>
-  <tr><td><b>Distrito</b></td><td></td></tr>
-  <tr><td><b>Entrevistador</b></td><td></td></tr>
-  <tr><td><b>Fecha</b></td><td></td></tr>
-  <tr><td><b>Timing en el video</b></td><td></td></tr>
-  <tr><td><b>Duración</b></td><td></td></tr>
-  <tr><td><b>URL del video</b></td><td></td></tr>
+  <tr><td><b>Nombres y apellidos</b></td><td>Claudio Angel Moreno Palacios</td></tr>
+  <tr><td><b>Edad</b></td><td>21 años</td></tr>
+  <tr><td><b>Distrito</b></td><td>La Molina</td></tr>
+  <tr><td><b>Entrevistador</b></td><td>Kelber Yamir Sandoval Aiquipa</td></tr>
+  <tr><td><b>Fecha</b></td><td>01/12/2026</td></tr>
+  <tr><td><b>Timing en el video</b></td><td><i>00:00</i></td></tr>
+  <tr><td><b>Duración</b></td><td>09 min 19 s</td></tr>
+  <tr><td><b>URL del video</b></td><td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418645_upc_edu_pe/IQBGpNAz9N_RSKQkuROFw5RnAa0HssNO2yaQYsrBHK2L7H0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=aB7eLJ">Ver video </a></td></tr> 
 </table>
 
 <p align="center"><i>Tabla 373. Datos de la entrevista de validación de la aplicación Flutter.</i></p>
@@ -11826,12 +11828,12 @@ Las sesiones de este segmento validan la aplicación Flutter del familiar a dist
 
 <table align="center">
   <tr><th>#</th><th>Tarea</th><th>¿La completó por su cuenta?</th><th>Errores</th><th>Ayuda requerida</th></tr>
-  <tr><td>1</td><td></td><td></td><td></td><td></td></tr>
-  <tr><td>2</td><td></td><td></td><td></td><td></td></tr>
-  <tr><td>3</td><td></td><td></td><td></td><td></td></tr>
-  <tr><td>4</td><td></td><td></td><td></td><td></td></tr>
-  <tr><td>5</td><td></td><td></td><td></td><td></td></tr>
-  <tr><td>6</td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>1</td><td>Ingresar a la aplicación y explorar Inicio, identificando el check-in diario, las notas y las opciones de comunicación y vinculación familiar.</td><td>Sí</td><td>No se identificaron errores. Destacó el código de vinculación como una opción novedosa.</td><td>No se registró ayuda directa durante la exploración.</td></tr>
+  <tr><td>2</td><td>Buscar el historial de check-ins y consultar los registros anteriores de Mateo.</td><td>Sí</td><td>No había registros disponibles. El participante identificó esta situación y comentó que llamaría directamente a Mateo.</td><td>No se registró ayuda directa.</td></tr>
+  <tr><td>3</td><td>Consultar una alerta de emergencia, revisar su detalle y utilizar la opción para hacerse cargo.</td><td>Sí</td><td>No se identificaron errores. Reconoció la alerta y comprendió la información de seguimiento.</td><td>El entrevistador realizó la simulación de la alerta.</td></tr>
+  <tr><td>4</td><td>Consultar los turnos de atención del círculo familiar e identificar el día asignado.</td><td>Sí</td><td>No se identificaron errores. Reconoció que tenía asignada la atención de Mateo para el miércoles 2 de diciembre.</td><td>No se registró ayuda directa.</td></tr>
+  <tr><td>5</td><td>Consultar las notas compartidas, revisar una existente y crear y guardar una nueva nota.</td><td>Sí</td><td>No se identificaron errores. La aplicación confirmó que la nueva nota se había guardado.</td><td>No se registró ayuda directa.</td></tr>
+  <tr><td>6</td><td>Consultar los mensajes recibidos, reproducir un audio y explorar el envío de fotografías.</td><td>Parcialmente. Se comprobó la reproducción del audio y la exploración de fotografías.</td><td>No se identificaron problemas al escuchar el audio. No se confirmó en la transcripción la recepción de la fotografía en Android.</td><td>No se registró ayuda directa para consultar los mensajes.</td></tr>
 </table>
 
 <p align="center"><i>Tabla 374. Registro de tareas de la entrevista de validación de la aplicación Flutter.</i></p>
@@ -11840,9 +11842,20 @@ Las sesiones de este segmento validan la aplicación Flutter del familiar a dist
 
 **Resumen:**
 
-<br>
+Durante la sesión, Claudio Angel Moreno Palacios probó Serenia desde el rol de familiar, utilizando la aplicación Flutter para conocer el estado de Mateo y revisar las herramientas disponibles para acompañarlo a distancia.
 
-<br>
+Al ingresar, destacó el código de vinculación como una característica interesante que no había visto anteriormente. En la pantalla de Inicio identificó el check-in diario, las notas y las opciones para comunicarse con su familiar. Comentó que la información se entendía con facilidad y que le parecía útil poder consultar cómo se encontraba Mateo sin tener que llamarlo constantemente.
+
+Después buscó el historial de check-ins y encontró que todavía no existían registros de su familiar. Ante esta situación, comentó que lo llamaría directamente para preguntarle cómo estaba. En la simulación de una alerta de emergencia, pudo identificar rápidamente el aviso desde Inicio y revisar los detalles en la sección Alertas. También reconoció la opción "Yo me encargo" y comprendió que permitía informar a los demás familiares que él estaba atendiendo la situación. Consideró que la información presentada era clara y que facilitaba entender lo sucedido.
+
+En la sección Círculo identificó fácilmente los turnos de atención y reconoció que tenía asignado acompañar a Mateo el miércoles 2 de diciembre. Posteriormente ingresó a las notas compartidas, donde encontró una nota previa que indicaba que Mateo estaba con gripe. Reconoció que podía editarla y también crear una nueva para comunicar información al resto de la familia. Después de guardar la nota, confirmó que la operación se había realizado correctamente. Sobre esta funcionalidad, comentó que le parecía útil para organizarse con los demás familiares y evitar que la información importante se perdiera entre tantos mensajes.
+
+Finalmente, revisó la sección Mensajes y reprodujo un audio que había recibido de Mateo. Señaló que se escuchaba bien, sin interferencias y que el contenido era entendible. También identificó el apartado de fotografías y exploró la posibilidad de compartir una imagen relacionada con una salida familiar. Consideró que tanto los audios como las fotografías son alternativas prácticas para mantener la comunicación cuando no es posible hablar por teléfono.
+
+Al finalizar la entrevista, Claudio señaló que Serenia le parecía una propuesta interesante porque permite conocer el bienestar de un familiar, organizarse con otras personas y mantener la comunicación. Como aspecto por mejorar, mencionó que algunos elementos de navegación podrían ser más claros y que ciertas opciones deberían tener mayor visibilidad para facilitar su identificación.
+
+En general, la sesión permitió observar una valoración positiva de las funciones principales de seguimiento, alertas, organización familiar y comunicación. También permitió identificar oportunidades de mejora relacionadas con la navegación y la visibilidad de algunas opciones de la interfaz.
+
 
 **Video 4**
 
