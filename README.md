@@ -10943,7 +10943,7 @@ La siguiente tabla presenta los escenarios revisados para las funcionalidades de
 
 <p align="center"><i>Tabla 354. Escenarios de aceptación revisados en el Sprint 3.</i></p>
 
-Las historias implementadas antes del sprint, en la aplicación Android v2.0.0, en la aplicación Flutter v1.0.0 y en la landing page, se revisaron del mismo modo contra sus criterios de aceptación antes de pasar a la lista `Done (sprint 3)`.
+Las historias implementadas antes del sprint, en la aplicación Android v2.0.0, en la aplicación Flutter v1.0.0 y en la landing page, se revisaron del mismo modo contra sus criterios de aceptación antes de pasar a la lista `Done (sprint3)`.
 
 #### 4.2.3.6. Execution Evidence for Sprint Review
 
