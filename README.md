@@ -10774,6 +10774,56 @@ Arturo Contreras lideró los aspectos de la aplicación Flutter y del backend, y
 
 #### 4.2.3.3. Sprint Backlog 3
 
+El objetivo principal del Sprint 3 fue completar la experiencia de Serenia para ambos segmentos. Se priorizó terminar la aplicación Flutter del familiar con la pestaña Inicio, el historial de check-ins, los mensajes de audio y las fotografías, las pequeñas victorias, el descarte de sugerencias y la gestión de alertas. También se incluyeron la gestión de la cuenta y del vínculo familiar, los recordatorios de contacto social, las secciones de la landing page y el spike de grabación, almacenamiento y reproducción de audio.
+
+A continuación, se presenta el Board de Trello utilizado durante el Sprint 3. La lista `Sprint 3` contiene las 23 tarjetas comprometidas y la lista `Done (sprint 3)`, las mismas 23 tarjetas terminadas al cierre del sprint.
+
+**URL público del Board:** [https://trello.com/invite/b/6aa8e6d78ed225cd21e9e93c/ATTI46cbaeeceb1072274d9c62399714ddaeF68A89AE/serenia](https://trello.com/invite/b/6aa8e6d78ed225cd21e9e93c/ATTI46cbaeeceb1072274d9c62399714ddaeF68A89AE/serenia)
+
+<div align="center">
+
+![Board de Trello del Sprint 3](assets/img/sprint-3/trello-sprint-3.png)
+
+<br/><i>Imagen 0. Board de Trello correspondiente al Sprint 3, con las listas Sprint 3 y Done (sprint 3).</i>
+
+</div>
+
+El Sprint Backlog estuvo conformado por las siguientes historias de usuario y el spike de audio. Cada historia tiene el work-item con el que se trabajó durante el sprint:
+
+| Sprint # | User Story Id | User Story Title | Work-Item / Task Id | Work-Item / Task Title | Description | Estimation (Story Points) | Assigned To | Status (Todo / InProcess / To-Review / Done) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Sprint 3 | US11 | Notificación de recordatorio de contacto social | T3-01 | Recordatorio del día en Android | Revisar que la pantalla de inicio de Android presente el recordatorio a su hora y permita marcarlo como completado. | 3 | Arturo Contreras | Done |
+| Sprint 3 | US22 | Notas compartidas entre familiares | T3-02 | Notas compartidas en Flutter | Revisar la creación y la edición de notas compartidas desde el círculo familiar. | 3 | Carla Gallardo | Done |
+| Sprint 3 | US12 | Postergación de recordatorio de contacto social | T3-03 | Posponer recordatorio en Android | Revisar la opción para posponer un recordatorio dentro del mismo día. | 2 | Brianna Salinas | Done |
+| Sprint 3 | US19 | Registro de pequeñas victorias | T3-04 | Pequeñas victorias en Inicio | Mostrar en la pestaña Inicio los días buenos de la semana, o un mensaje cuando no los hay. | 2 | Arturo Contreras | Done |
+| Sprint 3 | US24 | Presentación del modelo de dos aplicaciones | T3-05 | Secciones Cómo funciona y Para quién | Revisar que la landing page explique el uso conectado de ambas aplicaciones y distinga cada segmento. | 1 | Victor García | Done |
+| Sprint 3 | US26 | Sección institucional de la startup | T3-06 | Sección del producto y del equipo | Revisar la sección de la landing page que presenta al equipo detrás de Serenia. | 1 | Carla Gallardo | Done |
+| Sprint 3 | US27 | Envío de fotografía al adulto mayor | T3-07 | Envío de fotografías en Mensajes | Elegir una fotografía, revisarla y enviarla o descartarla desde la pestaña Mensajes. | 2 | Arturo Contreras | Done |
+| Sprint 3 | SP02 | Spike: Grabación, almacenamiento y reproducción de audio | T3-08 | Reproducción de audios en Flutter | Reproducir en la aplicación del familiar los audios grabados en Android y documentar la conclusión del spike. | 5 | Arturo Contreras | Done |
+| Sprint 3 | US28 | Registro de cuenta del familiar a distancia | T3-09 | Registro del familiar | Revisar el registro del familiar y la validación de sus datos. | 2 | Arturo Contreras | Done |
+| Sprint 3 | US29 | Inicio de sesión | T3-10 | Inicio de sesión | Revisar el inicio de sesión y el mensaje ante credenciales incorrectas. | 2 | Arturo Contreras | Done |
+| Sprint 3 | US30 | Cierre de sesión | T3-11 | Cierre de sesión | Revisar el cierre de sesión desde Mi cuenta y el regreso a la pantalla de bienvenida. | 1 | Arturo Contreras | Done |
+| Sprint 3 | US31 | Edición de datos de perfil y foto | T3-12 | Mis datos | Revisar la edición del nombre, el teléfono y la foto de perfil. | 3 | Arturo Contreras | Done |
+| Sprint 3 | US32 | Cambio de contraseña | T3-13 | Cambiar contraseña | Revisar el cambio de contraseña y el rechazo de una contraseña actual incorrecta. | 2 | Arturo Contreras | Done |
+| Sprint 3 | US33 | Revocación de vínculo familiar | T3-14 | Revocar vínculo familiar | Revocar el vínculo desde el círculo y nombrar al adulto mayor en la confirmación. | 2 | Carla Gallardo | Done |
+| Sprint 3 | US34 | Programación de recordatorio de contacto social | T3-15 | Nuevo recordatorio en Android | Revisar la programación de un recordatorio con descripción, fecha y hora. | 3 | Kelber Sandoval | Done |
+| Sprint 3 | US35 | Cancelación de recordatorio de contacto social | T3-16 | Cancelar recordatorio en Android | Revisar la cancelación de un recordatorio programado o presentado. | 1 | Kelber Sandoval | Done |
+| Sprint 3 | US36 | Reasignación de turnos de atención | T3-17 | Reasignar turno | Revisar la reasignación de un turno a otro familiar y el turno de hoy en Inicio. | 3 | Carla Gallardo | Done |
+| Sprint 3 | US37 | Descarte de sugerencias de bienestar | T3-18 | Sugerencia en Inicio | Mostrar la sugerencia activa en la pestaña Inicio con las acciones de llamar y descartar. | 1 | Arturo Contreras | Done |
+| Sprint 3 | US38 | Reconocimiento de alertas | T3-19 | Reconocer alertas | Revisar el reconocimiento de alertas de emergencia y de inactividad. | 2 | Victor García | Done |
+| Sprint 3 | US39 | Resolución de alertas | T3-20 | Resolver alertas con Deshacer | Resolver alertas desde la lista con la opción de deshacer antes de registrar la resolución. | 2 | Arturo Contreras | Done |
+| Sprint 3 | US40 | Generación de código de invitación | T3-21 | Código de invitación en Android | Revisar la generación del código de invitación desde el círculo del adulto mayor. | 3 | Arturo Contreras | Done |
+| Sprint 3 | US41 | Visualización de fotografías recibidas | T3-22 | Galería de fotografías en Android | Revisar la galería de fotografías recibidas y su mensaje cuando no hay ninguna. | 2 | Kelber Sandoval | Done |
+| Sprint 3 | US42 | Consulta del historial de alertas | T3-23 | Historial de alertas | Revisar la lista de alertas ordenadas por fecha, con su tipo y su estado. | 2 | Victor García | Done |
+
+<p align="center"><i>Tabla 0. Sprint Backlog del Sprint 3.</i></p>
+
+**Total de historias comprometidas:** 23 (22 historias de usuario y el spike SP02).
+
+**Total de Story Points:** 50.
+
+El spike SP01, sobre la integración de Firebase Cloud Messaging, se retiró del sprint y no se desarrolló, por lo que se mantiene en el Product Backlog.
+
 #### 4.2.3.4. Development Evidence for Sprint Review
 
 #### 4.2.3.5. Testing Suite Evidence for Sprint Review
