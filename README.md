@@ -11737,7 +11737,7 @@ Recomendaría la aplicación a sus familiares y a amigas de su edad. Explicó qu
 
 <img src="assets/img/interviews/entrevista_app_validation.png" alt="Screenshot validación maria" width="700"/>
 
-<p align="center"><i>Imagen 203. Captura de la entrevista de validación de la aplicación Android.</i></p>
+<p align="center"><i>Imagen 217. Captura de la entrevista de validación de la aplicación Android.</i></p>
 
 <br>
 
