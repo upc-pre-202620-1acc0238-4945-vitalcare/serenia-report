@@ -10826,6 +10826,92 @@ El spike SP01, sobre la integración de Firebase Cloud Messaging, se retiró del
 
 #### 4.2.3.4. Development Evidence for Sprint Review
 
+Durante el Sprint 3, el desarrollo se concentró en la aplicación Flutter del familiar, que completó las pantallas que quedaban pendientes y conectó con el backend las secciones que todavía mostraban datos de ejemplo. Se implementó la pestaña Inicio con el check-in del día, el turno de hoy, los avisos de emergencia e inactividad, las pequeñas victorias de la semana y la sugerencia de bienestar. También se agregaron el historial de check-ins agrupado por semana con el detalle de cada día, la pestaña Mensajes con la reproducción de los audios del adulto mayor y el envío de fotografías, y la resolución de alertas con la opción de deshacer. En el backend se ajustaron las preguntas del check-in para que todas puedan responderse con bien, regular o mal, y en la aplicación Flutter se configuró su distribución a los testers.
+
+A continuación, se presentan los commits más representativos de la implementación del Sprint 3.
+
+**Repositorio:** `serenia-mobile-flutter`
+
+**URL del repositorio:** https://github.com/upc-pre-202620-1acc0238-4945-vitalcare/serenia-mobile-flutter
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| serenia-mobile-flutter | feature/socialcompanionship | 7476265 | feat(socialcompanionship): add audio messages api with list, file and play requests. | Solicitudes para listar los audios compartidos, descargar su archivo y registrar su reproducción. Autor: Arturouu. PR #21. | 27/11/2026 |
+| serenia-mobile-flutter | feature/socialcompanionship | caec20f | feat(socialcompanionship): add just audio voice message player. | Reproductor de los mensajes de voz con el paquete just_audio. Autor: Arturouu. PR #21. | 27/11/2026 |
+| serenia-mobile-flutter | feature/socialcompanionship | 65428b0 | feat(socialcompanionship): add photo messages api with list, upload, share and discard requests. | Solicitudes para listar, subir, compartir y descartar las fotografías del familiar. Autor: Arturouu. PR #21. | 27/11/2026 |
+| serenia-mobile-flutter | feature/socialcompanionship | a01fa38 | feat(socialcompanionship): show the real audios and photos in the messages tab and send photos. | La pestaña Mensajes deja los datos de ejemplo y muestra los audios y las fotografías del backend, con el envío de fotografías. Autor: Arturouu. PR #21. | 27/11/2026 |
+| serenia-mobile-flutter | feature/dailycheckin | a95ff83 | feat(dailycheckin): add check-ins api with today and history requests. | Solicitudes para obtener el check-in de hoy y el historial por rango de fechas. Autor: Arturouu. PR #22. | 27/11/2026 |
+| serenia-mobile-flutter | feature/dailycheckin | 5f59435 | feat(dailycheckin): add history page grouped by week with an empty state. | Historial de check-ins agrupado por semana, con un mensaje cuando no hay registros. Autor: Arturouu. PR #22. | 27/11/2026 |
+| serenia-mobile-flutter | feature/dailycheckin | f623698 | feat(dailycheckin): add day detail page with the answer and that week's dots. | Detalle de un día con la respuesta del adulto mayor y los indicadores de esa semana. Autor: Arturouu. PR #22. | 27/11/2026 |
+| serenia-mobile-flutter | feature/dailycheckin | 8e5157c | feat(home): show the older adult's day with alerts, check-in and shift on the home tab. | La pestaña Inicio muestra el día del adulto mayor con sus avisos, el check-in y el turno de hoy. Autor: Arturouu. PR #22. | 27/11/2026 |
+| serenia-mobile-flutter | feature/wellbeingmonitoring | ca3fbe1 | feat(wellbeingmonitoring): add small wins api with the period request. | Solicitud de las pequeñas victorias de un periodo. Autor: Arturouu. PR #23. | 30/11/2026 |
+| serenia-mobile-flutter | feature/wellbeingmonitoring | 3f2ee07 | feat(wellbeingmonitoring): add suggestion card with call and dismiss actions. | Tarjeta de la sugerencia de bienestar con las acciones de llamar y descartar. Autor: Arturouu. PR #23. | 30/11/2026 |
+| serenia-mobile-flutter | feature/wellbeingmonitoring | eaff9c8 | feat(home): show the suggestion and the small wins on the home tab. | La pestaña Inicio incorpora la sugerencia activa y las pequeñas victorias de la semana. Autor: Arturouu. PR #23. | 30/11/2026 |
+| serenia-mobile-flutter | fix/alertsandsafety | a20e27b | fix(alertsandsafety): resolve alerts after the undo window and allow undoing. | La resolución se registra cuando termina el plazo para deshacerla. Autor: Arturouu. PR #24. | 30/11/2026 |
+| serenia-mobile-flutter | fix/alertsandsafety | 3d48388 | fix(alertsandsafety): show «Deshacer» on the resolved alert snackbar. | Aviso de alerta resuelta con la opción «Deshacer». Autor: Arturouu. PR #24. | 30/11/2026 |
+| serenia-mobile-flutter | feature/wellbeingmonitoring | 9b677e4 | fix(wellbeingmonitoring): tell when there are no good days this week. | Mensaje para la semana sin días buenos. Autor: Arturouu. PR #26. | 30/11/2026 |
+| serenia-mobile-flutter | fix/carecircle | 157d93f | fix(carecircle): name the older adult instead of assuming their gender when revoking the link. | La confirmación para revocar el vínculo nombra al adulto mayor. Autor: Arturouu. PR #27. | 30/11/2026 |
+| serenia-mobile-flutter | feature/firebase-ci | 4ce4225 | ci: deploy android to firebase app distribution | Workflow de GitHub Actions para distribuir la aplicación Android con Firebase App Distribution. Autor: brianna-salinas. PR #30. | 01/12/2026 |
+
+<p align="center"><i>Tabla 0. Commits de desarrollo del Sprint 3 en la aplicación Flutter.</i></p>
+
+**Repositorio:** `serenia-platform`
+
+**URL del repositorio:** https://github.com/upc-pre-202620-1acc0238-4945-vitalcare/serenia-platform
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| serenia-platform | feature/daily-check-in-questions | cc94ad6 | feat(dailycheckin): ask only questions that can be answered with good, so-so or bad | Las preguntas del check-in se reemplazan por otras que pueden responderse con bien, regular o mal. Autor: Arturouu. PR #16. | 30/11/2026 |
+
+<p align="center"><i>Tabla 0. Commits de desarrollo del Sprint 3 en el backend.</i></p>
+
+**Alcance de las historias del Sprint 3**
+
+Varias historias del Sprint 3 ya contaban con una implementación adelantada al iniciar el sprint: la aplicación Android v2.0.0 y la aplicación Flutter v1.0.0, publicadas el 12 y el 13 de noviembre de 2026, incluían la cuenta, el vínculo familiar, los recordatorios, la galería de fotografías, las notas y la reasignación de turnos. En el Sprint 3 el equipo revisó esas historias contra sus criterios de aceptación y concentró el desarrollo nuevo en la aplicación Flutter. La siguiente tabla indica, para cada historia, dónde quedó implementada y cuándo se desarrolló.
+
+| Historia | Implementación | Desarrollo |
+| :--- | :--- | :--- |
+| US11. Notificación de recordatorio de contacto social | Android: el recordatorio aparece en la pantalla de inicio al llegar su hora y puede marcarse como completado. | Android v2.0.0, 5 y 6 de noviembre de 2026 |
+| US12. Postergación de recordatorio de contacto social | Android: opción para posponer el recordatorio dentro del mismo día. | Android v2.0.0, 6 y 7 de noviembre de 2026 |
+| US19. Registro de pequeñas victorias | Flutter: tarjeta de pequeñas victorias con los días buenos de la semana en la pestaña Inicio, o un mensaje si no los hay. | Sprint 3, 30 de noviembre de 2026 |
+| US22. Notas compartidas entre familiares | Flutter: creación y edición de notas desde el círculo familiar. | Flutter v1.0.0, 13 de noviembre de 2026 |
+| US24. Presentación del modelo de dos aplicaciones | Landing page: secciones «Cómo funciona» y «Para quién», que presentan el uso de cada aplicación por segmento. | Landing page, 8 de octubre de 2026 |
+| US26. Sección institucional de la startup | Landing page: sección «El producto y el equipo detrás de Serenia», con el video sobre el equipo. | Landing page, 13 de noviembre de 2026 |
+| US27. Envío de fotografía al adulto mayor | Flutter: elegir una fotografía en Mensajes, revisarla y enviarla o descartarla. | Sprint 3, 27 de noviembre de 2026 |
+| SP02. Grabación, almacenamiento y reproducción de audio | Android graba y envía el audio, el backend lo almacena y Flutter lo reproduce. | Grabación y almacenamiento en el Sprint 2; reproducción en Flutter en el Sprint 3, 27 de noviembre de 2026 |
+| US28. Registro de cuenta del familiar a distancia | Flutter: registro del familiar con validación de sus datos. | Flutter v1.0.0, 13 de noviembre de 2026 |
+| US29. Inicio de sesión | Flutter y Android: inicio de sesión con mensaje ante credenciales incorrectas. | Flutter v1.0.0 y Android v2.0.0 |
+| US30. Cierre de sesión | Flutter y Android: cierre de sesión con confirmación desde la pantalla de la cuenta. | Flutter v1.0.0 y Android v2.0.0 |
+| US31. Edición de datos de perfil y foto | Flutter y Android: edición del nombre, el teléfono y la foto de perfil. | Flutter v1.0.0 y Android v2.0.0 |
+| US32. Cambio de contraseña | Flutter y Android: cambio de contraseña que valida la contraseña actual. | Flutter v1.0.0 y Android v2.0.0 |
+| US33. Revocación de vínculo familiar | Flutter: revocación del vínculo desde el círculo, con una confirmación que nombra al adulto mayor. | Flutter v1.0.0; confirmación corregida en el Sprint 3, 30 de noviembre de 2026 |
+| US34. Programación de recordatorio de contacto social | Android: nuevo recordatorio con descripción, fecha y hora. | Android v2.0.0, 5 y 6 de noviembre de 2026 |
+| US35. Cancelación de recordatorio de contacto social | Android: cancelación de un recordatorio programado o presentado. | Android v2.0.0 |
+| US36. Reasignación de turnos de atención | Flutter: reasignación del turno a otro familiar; el turno de hoy también aparece en Inicio. | Flutter v1.0.0; turno en Inicio en el Sprint 3, 27 de noviembre de 2026 |
+| US37. Descarte de sugerencias de bienestar | Flutter: la sugerencia activa aparece en Inicio con las acciones de llamar y descartar. | Sprint 3, 30 de noviembre de 2026 |
+| US38. Reconocimiento de alertas | Flutter: reconocimiento de alertas de emergencia y de inactividad, con los familiares avisados. | Flutter v1.0.0, 13 de noviembre de 2026 |
+| US39. Resolución de alertas | Flutter: resolución desde la lista de alertas, con la opción de deshacer antes de registrarla. | Flutter v1.0.0; opción de deshacer en el Sprint 3, 30 de noviembre de 2026 |
+| US40. Generación de código de invitación | Android: generación del código de invitación desde el círculo del adulto mayor. | Android v2.0.0, 5 y 6 de noviembre de 2026 |
+| US41. Visualización de fotografías recibidas | Android: galería de fotografías recibidas, con el mensaje «Aún no hay fotos» cuando no hay ninguna. | Android v2.0.0, 6 de noviembre de 2026 |
+| US42. Consulta del historial de alertas | Flutter: lista de alertas ordenadas por fecha, con su tipo y su estado; el detalle de una alerta de inactividad muestra el check-in no respondido. | Flutter v1.0.0; detalle de inactividad en el Sprint 3, 30 de noviembre de 2026 |
+
+<p align="center"><i>Tabla 0. Implementación de las historias del Sprint 3.</i></p>
+
+**Conclusión técnica del spike SP02: grabación, almacenamiento y reproducción de audio**
+
+El spike se cerró con el flujo completo funcionando entre las tres piezas de la solución: el adulto mayor graba el audio en la aplicación Android, el backend lo almacena y el familiar lo reproduce en la aplicación Flutter. La siguiente tabla resume la decisión tomada en cada punto investigado.
+
+| Aspecto investigado | Conclusión |
+| :--- | :--- |
+| Grabación en Android | `MediaRecorder` con contenedor MPEG-4 y códec AAC, a 44,1 kHz y 64 kbps, con un máximo de 2 minutos por mensaje. A esa tasa, un minuto de audio ocupa cerca de 480 KB. |
+| Permiso de micrófono | El permiso `RECORD_AUDIO` se solicita en tiempo de ejecución. Si el adulto mayor toca el botón para grabar sin haberlo concedido, la aplicación primero le explica para qué se necesita el micrófono y luego lo solicita; si lo deniega, le ofrece abrir los ajustes del teléfono. |
+| Subida al backend | Solicitud `multipart/form-data` a `POST /api/v1/care-circles/{careCircleId}/audio-messages`. El backend acepta archivos de hasta 10 MB, comprueba que el contenido sea realmente AAC en MPEG-4 y responde `415` si no lo es. El audio queda como borrador hasta que el adulto mayor lo comparte. |
+| Almacenamiento | El backend guarda los archivos a través de un puerto de almacenamiento con dos adaptadores: el sistema de archivos local para el desarrollo y un contenedor privado de Azure Blob Storage en producción. Se eligió Blob Storage para producción porque guarda los archivos en un servicio privado e independiente de la instancia del App Service en la que se despliega el backend. |
+| Reproducción en Flutter | Paquete `just_audio`. La aplicación descarga el archivo con el token del familiar desde `GET .../audio-messages/{audioMessageId}/media`, lo guarda en caché y lo reproduce; el endpoint admite solicitudes por rango de bytes (`206`), lo que permite desplazarse dentro del audio. Al escucharlo se registra la reproducción con `POST .../play`. |
+| Seguridad y privacidad | El contenedor de Blob Storage no tiene acceso público. El archivo solo se entrega a quien envió el audio o a sus destinatarios, con un token JWT válido; cualquier otro usuario recibe `403`. |
+
+<p align="center"><i>Tabla 0. Conclusión técnica del spike SP02.</i></p>
+
 #### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
 #### 4.2.3.6. Execution Evidence for Sprint Review
