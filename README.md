@@ -10003,10 +10003,10 @@ equipo.
 
 ![insight](./assets/img/insights/insights3.png)
 
-<p align="center"><i>Imagen 169. Pull requests mergeados en el repositorio serenia-report durante el Sprint 1.</i></p>
+<p align="center"><i>Imagen 169. Pull requests integrados en el repositorio serenia-report durante el Sprint 1.</i></p>
 
-Pull Requests mergeados: Repositorio serenia-report
-Se gestionaron los Pull Requests mergeados durante el Sprint, cubriendo la documentación de todos los capítulos del informe, incluyendo correcciones de
+Pull Requests integrados: Repositorio serenia-report
+Se gestionaron los Pull Requests integrados durante el Sprint, cubriendo la documentación de todos los capítulos del informe, incluyendo correcciones de
 wireflows, actualización de mockups, evidencias de desarrollo y backlog del Sprint 1.
 
 ![insight](./assets/img/insights/insights2.png)
@@ -10820,13 +10820,13 @@ En el repositorio de la aplicación móvil los integrantes registraron las sigui
 
 </div>
 
-Pull Requests mergeados: Repositorio serenia-mobile-android
-Se mergearon 15 Pull Requests hacia `develop` (del #13 al #28), cada uno correspondiente a una funcionalidad de la aplicación: `app-branding`, `base-structure`, `bounded-contexts`, `core-network`, `design-system`, `iam`, `daily-check-in`, `account`, `alerts-and-safety`, `care-circle`, `social-companionship`, `profile-photo`, `README`, `ui-fixes` y `large-font-fixes`.
+Pull Requests integrados: Repositorio serenia-mobile-android
+Se integraron 15 Pull Requests hacia `develop` (del #13 al #28), cada uno correspondiente a una funcionalidad de la aplicación: `app-branding`, `base-structure`, `bounded-contexts`, `core-network`, `design-system`, `iam`, `daily-check-in`, `account`, `alerts-and-safety`, `care-circle`, `social-companionship`, `profile-photo`, `README`, `ui-fixes` y `large-font-fixes`.
 
 <div align="center">
 
 ![insight](./assets/img/insight-sprint2/insights3.png)
-  <br/><i>Imagen 194. Pull request del repositorio de la aplicación android mergeados a develop.</i>
+  <br/><i>Imagen 194. Pull request del repositorio de la aplicación android integrados a develop.</i>
 
 </div>
 
@@ -10842,13 +10842,13 @@ En el backend se registraron 10 commits durante el Sprint 2: Arturouu con 5 comm
 
 </div>
 
-Pull Requests mergeados: Repositorio serenia-platform
-Se mergearon 4 Pull Requests hacia `develop`: `feature/README` (#11), `feature/profile-photo` (#12), `feature/api-documentation` (#13) y `fix/backend-findings` (#14).
+Pull Requests integrados: Repositorio serenia-platform
+Se integraron 4 Pull Requests hacia `develop`: `feature/README` (#11), `feature/profile-photo` (#12), `feature/api-documentation` (#13) y `fix/backend-findings` (#14).
 
 <div align="center">
 
 ![insight](./assets/img/insight-sprint2/insights4.png)
-  <br/><i>Imagen 196. Pull request del repositorio de la plataforma mergeados a develop.</i>
+  <br/><i>Imagen 196. Pull request del repositorio de la plataforma integrados a develop.</i>
 
 </div>
 
@@ -11312,13 +11312,13 @@ En la rama `main` de la aplicación Flutter se registraron 87 commits durante el
 
 </div>
 
-Pull Requests mergeados: Repositorio serenia-mobile-flutter
-Se mergearon 8 Pull Requests. Siete se integraron a `develop`: `feature/socialcompanionship` (#21), `feature/dailycheckin` (#22), `feature/wellbeingmonitoring` (#23 y #26), `fix/alertsandsafety` (#24), `fix/carecircle` (#27) y `fix/readme` (#28). Uno se integró a `main`: `develop` (#29), con los cambios de los siete anteriores.
+Pull Requests integrados: Repositorio serenia-mobile-flutter
+Se integraron 8 Pull Requests. Siete se integraron a `develop`: `feature/socialcompanionship` (#21), `feature/dailycheckin` (#22), `feature/wellbeingmonitoring` (#23 y #26), `fix/alertsandsafety` (#24), `fix/carecircle` (#27) y `fix/readme` (#28). Uno se integró a `main`: `develop` (#29), con los cambios de los siete anteriores.
 
 <div align="center">
 
 ![insight](./assets/img/insight-sprint3/insight3_2.png)
-  <br/><i>Imagen 211. Pull requests mergeados en el repositorio de la aplicación flutter durante el Sprint 3.</i>
+  <br/><i>Imagen 211. Pull requests integrados en el repositorio de la aplicación flutter durante el Sprint 3.</i>
 
 </div>
 
@@ -11334,13 +11334,13 @@ En la rama `main` del backend se registró 1 commit durante el Sprint 3, realiza
 
 </div>
 
-Pull Requests mergeados: Repositorio serenia-platform
-Se mergearon 2 Pull Requests: `feature/daily-check-in-questions` (#16) hacia `develop` y la integración de `develop` a `main` (#17).
+Pull Requests integrados: Repositorio serenia-platform
+Se integraron 2 Pull Requests: `feature/daily-check-in-questions` (#16) hacia `develop` y la integración de `develop` a `main` (#17).
 
 <div align="center">
 
 ![insight](./assets/img/insight-sprint3/insight3_4.png)
-  <br/><i>Imagen 213. Pull requests mergeados en el repositorio de la plataforma durante el Sprint 3.</i>
+  <br/><i>Imagen 213. Pull requests integrados en el repositorio de la plataforma durante el Sprint 3.</i>
 
 </div>
 
@@ -11356,13 +11356,13 @@ En la rama `main` de la landing page se registraron 2 commits durante el Sprint 
 
 </div>
 
-Pull Requests mergeados: Repositorio serenia-website
-Se mergearon 2 Pull Requests: `feature/landing-mission-vision` (#13) hacia `develop` y la integración de `develop` a `main` (#14). Al cierre del sprint se publicó la versión `v3.0.0`.
+Pull Requests integrados: Repositorio serenia-website
+Se integraron 2 Pull Requests: `feature/landing-mission-vision` (#13) hacia `develop` y la integración de `develop` a `main` (#14). Al cierre del sprint se publicó la versión `v3.0.0`.
 
 <div align="center">
 
 ![insight](./assets/img/insight-sprint3/insight3_6.png)
-  <br/><i>Imagen 215. Pull requests mergeados en el repositorio de la landing page durante el Sprint 3.</i>
+  <br/><i>Imagen 215. Pull requests integrados en el repositorio de la landing page durante el Sprint 3.</i>
 
 </div>
 
@@ -11378,13 +11378,13 @@ En el informe se registraron 65 commits durante el Sprint 3, realizados por los 
 
 </div>
 
-Pull Requests mergeados: Repositorio serenia-report
-Se mergearon 37 Pull Requests (del #183 al #219). La mayoría se integró a `develop` desde ramas como `feature/new-tb2`, `feature/sprintplanning3`, `feature/sprint-3-review`, `docs/app-validation` y `docs/sprint-videos`, y desde ramas `fix/` que atendieron las observaciones de la entrega anterior, como `fix/sprint-2-period`, `fix/alert-delivery-meaning`, `fix/heuristic-findings-follow-up` y `fix/acceptance-case-pause`. El Pull Request #215 integró `develop` a la rama principal.
+Pull Requests integrados: Repositorio serenia-report
+Se integraron 37 Pull Requests (del #183 al #219). La mayoría se integró a `develop` desde ramas como `feature/new-tb2`, `feature/sprintplanning3`, `feature/sprint-3-review`, `docs/app-validation` y `docs/sprint-videos`, y desde ramas `fix/` que atendieron las observaciones de la entrega anterior, como `fix/sprint-2-period`, `fix/alert-delivery-meaning`, `fix/heuristic-findings-follow-up` y `fix/acceptance-case-pause`. El Pull Request #215 integró `develop` a la rama principal.
 
 <div align="center">
 
 ![insight](./assets/img/insight-sprint3/insight3_8.png)
-  <br/><i>Imagen 217. Pull requests mergeados en el repositorio serenia-report durante el Sprint 3.</i>
+  <br/><i>Imagen 217. Pull requests integrados en el repositorio serenia-report durante el Sprint 3.</i>
 
 </div>
 
@@ -12062,7 +12062,7 @@ Después buscó el historial de check-ins y encontró que todavía no existían 
 
 En la sección Círculo identificó fácilmente los turnos de atención y reconoció que tenía asignado acompañar a Mateo el miércoles 2 de diciembre. Posteriormente ingresó a las notas compartidas, donde encontró una nota previa que indicaba que Mateo estaba con gripe. Reconoció que podía editarla y también crear una nueva para comunicar información al resto de la familia. Después de guardar la nota, confirmó que la operación se había realizado correctamente. Sobre esta funcionalidad, comentó que le parecía útil para organizarse con los demás familiares y evitar que la información importante se perdiera entre tantos mensajes.
 
-Finalmente, revisó la sección Mensajes y reprodujo un audio que había recibido de Mateo. Señaló que se escuchaba bien, sin interferencias y que el contenido era entendible. También identificó el apartado de fotografías y exploró la posibilidad de compartir una imagen relacionada con una salida familiar. Consideró que tanto los audios como las fotografías son alternativas prácticas para mantener la comunicación cuando no es posible hablar por teléfono.
+Finalmente, revisó la sección Mensajes y reprodujo un audio que había recibido de Mateo. Señaló que se escuchaba bien, sin interferencias y que el contenido era entendible. También identificó la sección de fotografías y exploró la posibilidad de compartir una imagen relacionada con una salida familiar. Consideró que tanto los audios como las fotografías son alternativas prácticas para mantener la comunicación cuando no es posible hablar por teléfono.
 
 Al finalizar la entrevista, Claudio señaló que Serenia le parecía una propuesta interesante porque permite conocer el bienestar de un familiar, organizarse con otras personas y mantener la comunicación. Como aspecto por mejorar, mencionó que algunos elementos de navegación podrían ser más claros y que ciertas opciones deberían tener mayor visibilidad para facilitar su identificación.
 
