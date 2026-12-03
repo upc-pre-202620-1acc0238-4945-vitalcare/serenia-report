@@ -9988,7 +9988,7 @@ Los 5 integrantes del equipo participaron en la implementación de la plataforma
 | Sprint 1 Restrospective summary | Funcionó bien: GitFlow con ramas feature/ y Pull Requests revisados. Separar el código por bounded context permitió que los 5 integrantes trabajaran en paralelo sin conflictos, y el despliegue con Docker se resolvió pronto. Por mejorar: no se integraron pruebas automatizadas, ya que la validación fue solo manual. La mayoría de los commits se concentró en los últimos días del sprint (7 y 8 de octubre). Además, algunos encabezados y secciones del informe tuvieron que corregirse después. Acuerdos para el Sprint 2:  repartir los commits a lo largo de todo el sprint y revisar el formato del informe antes del merge a develop. |
 | **Sprint Goal & User Stories** | 
 | Sprint 2 Goal |  Nuestro objetivo es ampliar el acompañamiento a distancia de Serenia con alertas por inactividad del check-in, sugerencias de acción ante patrones de malestar, la asignación y consulta de turnos de atención entre familiares, el historial de check-ins y un modo simplificado de interfaz para el adulto mayor. Creemos que esto da a los familiares mayor tranquilidad y capacidad de reacción, y que permite al adulto mayor usar la aplicación sin experiencia tecnológica previa. Esto se confirmará cuando el familiar reciba una alerta al no registrarse el check-in del día, consulte el historial y el turno vigente desde el panel de estado, y el adulto mayor complete su check-in en modo simplificado sin ayuda.|
-| Sprint 2 Velocity | 80 |
+| Sprint 2 Velocity | 79 |
 | Sum of Story Points | 79 |
 
 <p align="center"><i>Tabla 334. Sprint Planning del Sprint 2.</i></p>
@@ -10061,7 +10061,7 @@ El Sprint Backlog estuvo conformado por las siguientes historias de usuario y t�
 
 **Total de Story Points:** 79.
 
-*Nota: El tablero compartido muestra una lista `To-do (sprint 2)` con 21 tarjetas. Los identificadores de tareas individuales, responsables y estados finales deben contrastarse con el detalle completo de Trello. Los guiones indican que no se dispone de esos datos en la captura proporcionada.*
+En el Board de Trello, la lista `Sprint 2` contiene las 21 tarjetas comprometidas y la lista `done(sprint 2)`, las mismas 21 tarjetas terminadas al cierre del sprint.
 
 #### 4.2.2.4. Development Evidence for Sprint Review
 
