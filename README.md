@@ -558,6 +558,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             Aprendí Flutter y Dart y los contrasté con Jetpack Compose: agilizan el desarrollo multiplataforma con un solo código, aunque dependen de plugins para acceder a funciones nativas. Además, desplegué el backend de la solución y actualicé los mock-ups de la aplicación.
             <br><br>
             <u>TB2</u><br>
+            Seguí aprendiendo Flutter al completar las pantallas de la aplicación del familiar y conectarlas con el backend, lo que me permitió comparar en la práctica el desarrollo multiplataforma con el nativo. Además, ajusté el backend, agregué la misión y la visión a la landing page y documenté el Sprint 3.
             <br><br>
             <b>Gallardo Morales, Carla Alejandra</b><br>
             <u>AV1</u><br>
@@ -570,6 +571,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             Asimilé Flutter partiendo de lo aprendido en Android: sus widgets facilitan componer pantallas, aunque el anidamiento excesivo complica la lectura del código. Además, participé en el desarrollo del sitio web y planifiqué el Sprint 2 incorporando las lecciones del primer sprint.
             <br><br>
             <u>TB2</u><br>
+            Apliqué la validación con usuarios al realizar el video de validación de la aplicación con una adulta mayor, lo que me mostró dificultades que no se ven durante el desarrollo. Además, planifiqué el Sprint 3 junto al equipo.
             <br><br>
             <b>García Paredes, Victor Manuel</b><br>
             <u>AV1</u><br>
@@ -582,6 +584,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             Aprendí a distribuir la aplicación Android con Firebase App Distribution, que agiliza la entrega a usuarios de prueba aunque genera dependencia del servicio, y desplegué el backend en Azure. Validé la aplicación con una adulta mayor para obtener evidencia de su uso real y apliqué Flutter y Dart en la aplicación del familiar, donde desarrollé la sección de Alertas: la lista y el detalle de las alertas, el aviso de alertas pendientes en la barra de navegación y la acción de llamar al adulto mayor.
             <br><br>
             <u>TB2</u><br>
+            Apliqué prácticas de QA para comprobar que las funcionalidades cumplieran sus criterios de aceptación y desarrollé en Flutter parte de la sección de alertas. Además, revisé el informe para corregir inconsistencias entre sus secciones.
             <br><br>
             <b>Salinas Guzman, Brianna Cristina</b><br>
             <u>AV1</u><br>
@@ -594,6 +597,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             Aprendí Flutter comparándolo con el desarrollo nativo en Android, identificando lo que se gana en reutilización de código y los ajustes que exige cada plataforma. Además, en el video del producto apliqué técnicas de comunicación para explicar su propuesta de valor a usuarios no técnicos.
             <br><br>
             <u>TB2</u><br>
+            Aprendí a desplegar la aplicación Flutter con Firebase App Distribution, que permite compartirla con los testers sin publicarla en una tienda, aunque cada versión se sube de forma manual. Además, realicé el video de validación de la aplicación con un familiar.
             <br><br>
             <b>Sandoval Aiquipa, Kelber Yamir</b><br>
             <u>AV1</u><br>
@@ -606,6 +610,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             Apliqué técnicas de validación con usuarios que revelaron problemas de uso no visibles durante el desarrollo, y aprendí Flutter mientras participaba en el desarrollo del sitio web. Además, planifiqué el Sprint 2 junto al equipo con base en los resultados del primero.
             <br><br>
             <u>TB2</u><br>
+            Apliqué técnicas de validación con usuarios en el video de validación de la aplicación Flutter con un familiar, observando qué tareas podía completar por su cuenta. Además, participé en el Sprint 3 junto al equipo.
             <br><br>
         </td>
         <td>
@@ -616,6 +621,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <u>AV2</u><br>
             En este entregable el equipo adoptó Flutter y lo comparó con el desarrollo nativo en Android, lo que nos permitió reconocer cuándo conviene cada enfoque. Además, aprendimos a desplegar el backend y a distribuir la aplicación con Firebase, y validamos el producto con usuarios reales, combinando el conocimiento técnico con métodos de investigación y con la comunicación del producto mediante videos. <br><br>
             <u>TB2</u><br>
+            En este entregable el equipo terminó la aplicación Flutter del familiar, la desplegó con Firebase y validó las aplicaciones con usuarios reales. Esto nos permitió aplicar lo aprendido en los entregables anteriores sobre desarrollo móvil, despliegue y validación, y revisar la calidad del producto antes de la entrega final.
         </td>
     </tr>
       <tr>
@@ -632,6 +638,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             Desplegar el backend me enseñó que la arquitectura también debe contemplar cómo opera la solución en producción; como siguiente paso de mi plan, aplicaré Clean Architecture en la app Flutter y aprenderé a contenerizar servicios.
             <br><br>
             <u>TB2</u><br>
+            Terminar la aplicación Flutter reforzó mi interés en la arquitectura de software; como siguiente paso de mi plan, aprenderé a escribir pruebas automatizadas para el backend y las aplicaciones.
             <br><br>
             <b>Gallardo Morales, Carla Alejandra</b><br>
             <u>AV1</u><br>
@@ -644,6 +651,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             Conducir el Sprint 2 me acercó al rol de gestión de producto; mi siguiente paso es aprender métricas ágiles, como la velocidad del equipo, para planificar los próximos sprints con más precisión.
             <br><br>
             <u>TB2</u><br>
+            Planificar el Sprint 3 me ayudó a seguir avanzando en la gestión de producto; mi siguiente paso es aprender a priorizar el backlog a partir de lo que dicen los usuarios en las validaciones.
             <br><br>
             <b>García Paredes, Victor Manuel</b><br>
             <u>AV1</u><br>
@@ -656,6 +664,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             Distribuir la app con Firebase fue un avance concreto en mi formación en operación de software; lo siguiente en mi plan es automatizar la compilación y la distribución de la aplicación con integración continua.
             <br><br>
             <u>TB2</u><br>
+            Hacer QA me mostró la importancia de revisar la calidad antes de cada entrega; mi siguiente paso es aprender a automatizar pruebas para incluirlas en la integración continua.
             <br><br>
             <b>Salinas Guzman, Brianna Cristina</b><br>
             <u>AV1</u><br>
@@ -668,6 +677,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             Trabajar con dos tecnologías móviles en paralelo reforzó mi interés en diseñar soluciones multiplataforma; mi siguiente paso es aprender arquitecturas para aplicarlo en Flutter.
             <br><br>
             <u>TB2</u><br>
+            Desplegar la aplicación en Firebase reforzó mi interés en la nube; mi siguiente paso es aprender a automatizar el despliegue de las aplicaciones.
             <br><br>
             <b>Sandoval Aiquipa, Kelber Yamir</b><br>
             <u>AV1</u><br>
@@ -680,6 +690,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             Validar la app con usuarios me mostró el valor de tomar decisiones con evidencia de uso real; por eso, incorporo a mi plan de formación en backend el aprendizaje de pruebas de usabilidad para aplicarlas.
             <br><br>
             <u>TB2</u><br>
+            Validar la aplicación con usuarios reforzó lo que aprendí en el AV2; mi siguiente paso es seguir practicando pruebas de usabilidad para validar con usuarios lo que desarrolle.
             <br><br>
         </td>
         <td>
@@ -690,6 +701,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <u>AV2</u><br>
             El paso de Kotlin a Flutter confirmó que cada etapa del proyecto exige dominar una tecnología nueva en poco tiempo, y que lo aprendido en una etapa sirve de base para la siguiente. Cada integrante avanzó un paso concreto en su plan de crecimiento y definió el siguiente, sosteniendo el aprendizaje permanente como una práctica continua del equipo. <br><br>
             <u>TB2</u><br>
+            Al cerrar el proyecto, cada integrante identificó un siguiente paso en su plan de crecimiento, como automatizar pruebas o despliegues. Como equipo reconocemos que seguir aprendiendo será necesario después del curso, ya que cada proyecto nos exigirá nuevas herramientas.
         </td>
     </tr>
 </table>
@@ -4069,7 +4081,7 @@ Alcanzar 1,000 usuarios activos mensuales en los primeros 6 meses tras el lanzam
 
 ### 2.4.3. Product Backlog
 
-La siguiente tabla ordena las 46 historias del Product Backlog y asigna cada una a un sprint. La Imagen 33 muestra el mismo backlog en Trello, donde el equipo lo gestiona.
+La siguiente tabla ordena los 61 elementos del Product Backlog (42 historias de usuario, 4 requisitos no funcionales, 13 technical stories y 2 spike stories) y asigna cada uno a un sprint. La Imagen 33 muestra el mismo backlog en Trello, donde el equipo lo gestiona.
 
 | Orden | User Story Id | Título | Story Points (1 / 2 / 3 / 5 / 8) | Sprint |
 |---:|---|---|---:|---|
@@ -4117,7 +4129,7 @@ La siguiente tabla ordena las 46 historias del Product Backlog y asigna cada una
 | 42 | US24 | Presentación del modelo de dos aplicaciones | 1 | Sprint 3 |
 | 43 | US26 | Sección institucional de la startup | 1 | Sprint 3 |
 | 44 | US27 | Envío de fotografía al adulto mayor | 2 | Sprint 3 |
-| 45| SP01 | Integración de Firebase Cloud Messaging | 5 | Sprint 3 |
+| 45 | SP01 | Integración de Firebase Cloud Messaging | 5 | Sprint 3 |
 | 46 | SP02 | Grabación, almacenamiento y reproducción de audio | 5 | Sprint 3 |
 | 47 | US28 | Registro de cuenta del familiar a distancia | 2 | Sprint 3 |
 | 48 | US29 | Inicio de sesión | 2 | Sprint 3 |
@@ -11848,7 +11860,7 @@ Esta entrega suma la implementación y el despliegue de los Sprints 2 y 3 y la v
 
 4. La accesibilidad para adultos mayores avanzó. Se agregaron el tamaño de letra grande, el alto contraste y el modo simplificado del check-in, que responden a las dificultades con funciones nuevas y con palabras pequeñas que mencionaron los entrevistados.
 
-5. La validación con la aplicación fue positiva. Yrma manejó la aplicación por su cuenta, la consideró muy interesante, dijo que letras, tamaños e íconos están bien y que la recomendaría a su familia y a sus amigas. Isabel también la usó en su propio celular: creó su cuenta, eligió la hora de su pregunta diaria, envió un audio a su familia, creó un recordatorio y activó las opciones de accesibilidad, y sus observaciones ayudan a afinar los mensajes y los permisos de la aplicación. Ambas sesiones muestran la aceptación y el uso autónomo de la aplicación por adultos mayores.
+5. La validación con la aplicación fue positiva. Yrma manejó la aplicación por su cuenta, la consideró muy interesante, dijo que letras, tamaños e íconos están bien y que la recomendaría a su familia y a sus amigas. Juana también la usó en su propio celular: creó su cuenta, eligió la hora de su pregunta diaria, envió un audio a su familia, creó un recordatorio y activó las opciones de accesibilidad, y sus observaciones ayudan a afinar los mensajes y los permisos de la aplicación. Ambas sesiones muestran la aceptación y el uso autónomo de la aplicación por adultos mayores.
 
 6. La aplicación Flutter del familiar completó sus secciones principales. Su primera versión (v1.0.0) conectó con el backend el registro, la vinculación, el círculo familiar, los turnos, las notas y las alertas, y la versión v2.0.0 sumó Inicio con el día del adulto mayor y la sugerencia de bienestar, el Historial de check-ins y Mensajes conectado al backend. Sigue la misma organización por contextos que el resto del proyecto, y adoptarla permitió al equipo comparar Flutter con Jetpack Compose y aprender cuándo conviene cada enfoque. Además, se registró en Firebase y se distribuyó a los testers con Firebase App Distribution, con lo que ambas aplicaciones llegan a los testers. En la validación con un familiar, el participante completó por su cuenta la exploración de Inicio, el historial de check-ins, las alertas, los turnos y las notas, entendió la información con facilidad y consideró la propuesta interesante porque permite conocer el bienestar de un familiar, organizarse con otras personas y mantener la comunicación.
 
@@ -11856,7 +11868,7 @@ Esta entrega suma la implementación y el despliegue de los Sprints 2 y 3 y la v
 
 **Recomendaciones**
 
-1. Validar con uso sostenido el hábito del check-in diario. Los adultos mayores ya manejan la aplicación por su cuenta, como se vio en las validaciones con Yrma e Isabel; el siguiente paso es medir durante varios días cuántos de ellos responden el check-in cada día.
+1. Validar con uso sostenido el hábito del check-in diario. Los adultos mayores ya manejan la aplicación por su cuenta, como se vio en las validaciones con Yrma y Juana; el siguiente paso es medir durante varios días cuántos de ellos responden el check-in cada día.
 
 2. Agregar pruebas automáticas a las reglas más críticas. Empezar por los códigos de invitación, los turnos y las alertas, y ejecutarlas en el mismo flujo que genera el APK.
 
@@ -11945,19 +11957,19 @@ Recomendaría la aplicación a sus familiares y a amigas de su edad. Explicó qu
 
 <div align="center">
 
-**Entrevista 2:**
+**Entrevista 2: Juana Quispe Paz**
 
-<img src="assets/img/interviews/entrevista_app_validation.png" alt="Screenshot validación maria" width="700"/>
+<img src="assets/img/interviews/entrevista_app_validation.png" alt="Captura de la validación con Juana Quispe Paz" width="700"/>
 
-<p align="center"><i>Imagen 230. Captura de la entrevista de validación de la aplicación Android.</i></p>
+<p align="center"><i>Imagen 230. Captura de la entrevista de validación de la aplicación Android con Juana Quispe Paz.</i></p>
 
 <br>
 
 <table align="center">
   <tr><th>Campo</th><th>Detalle</th></tr>
-  <tr><td><b>Nombres y apellidos</b></td><td>Isabel Maria del Carmen Morales Reyna</td></tr>
-  <tr><td><b>Edad</b></td><td>61 años</td></tr>
-  <tr><td><b>Distrito</b></td><td>La Molina</td></tr>
+  <tr><td><b>Nombres y apellidos</b></td><td>Juana Quispe Paz</td></tr>
+  <tr><td><b>Edad</b></td><td>65 años</td></tr>
+  <tr><td><b>Distrito</b></td><td>San Isidro</td></tr>
   <tr><td><b>Entrevistador</b></td><td>Carla Gallardo Morales</td></tr>
   <tr><td><b>Fecha</b></td><td>01-12-26</td></tr>
   <tr><td><b>Timing en el video</b></td><td>00:00:02</td></tr>
@@ -11965,7 +11977,7 @@ Recomendaría la aplicación a sus familiares y a amigas de su edad. Explicó qu
   <tr><td><b>URL del video</b></td><td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202414970_upc_edu_pe/IQBLcVOnUv-fQJ4atbiTfIgOAVNflGP-6CW_u_hnzqEv0Gc">Ver video </a></td></tr>
 </table>
 
-<p align="center"><i>Tabla 371. Datos de la entrevista de validación de la aplicación Android.</i></p>
+<p align="center"><i>Tabla 371. Datos de la entrevista de validación de la aplicación con Juana Quispe Paz.</i></p>
 
 </div>
 
@@ -11983,7 +11995,7 @@ Recomendaría la aplicación a sus familiares y a amigas de su edad. Explicó qu
   <tr><td>6</td><td>Activar las opciones de accesibilidad en "Mi cuenta" (modo simplificado y alto contraste) <i>(6:40 – 7:40)</i></td><td>Sí</td><td>Activó y desactivó el modo simplificado varias veces antes de dejarlo apagado y activar el alto contraste.</td><td>Ninguna</td></tr>
 </table>
 
-<p align="center"><i>Tabla 372. Registro de tareas de la entrevista de validación de la aplicación Android.</i></p>
+<p align="center"><i>Tabla 372. Registro de tareas de Juana Quispe Paz en la validación de la aplicación.</i></p>
 
 </div>
 
