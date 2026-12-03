@@ -12105,12 +12105,12 @@ En general, la sesión permitió observar una valoración positiva de las funcio
 
 <table align="center">
   <tr><th>#</th><th>Tarea</th><th>¿La completó por su cuenta?</th><th>Errores</th><th>Ayuda requerida</th></tr>
-  <tr><td>1</td><td>Ingresar a la aplicación y explorar Inicio, identificando el check-in diario, las notas y las opciones de comunicación y vinculación familiar.</td><td>Sí</td><td>No se identificaron errores. Destacó el código de vinculación como una opción novedosa.</td><td>No se registró ayuda directa durante la exploración.</td></tr>
-  <tr><td>2</td><td>Buscar el historial de check-ins y consultar los registros anteriores de Mateo.</td><td>Sí</td><td>No había registros disponibles. El participante identificó esta situación y comentó que llamaría directamente a Mateo.</td><td>No se registró ayuda directa.</td></tr>
-  <tr><td>3</td><td>Consultar una alerta de emergencia, revisar su detalle y utilizar la opción para hacerse cargo.</td><td>Sí</td><td>No se identificaron errores. Reconoció la alerta y comprendió la información de seguimiento.</td><td>El entrevistador realizó la simulación de la alerta.</td></tr>
-  <tr><td>4</td><td>Consultar los turnos de atención del círculo familiar e identificar el día asignado.</td><td>Sí</td><td>No se identificaron errores. Reconoció que tenía asignada la atención de Mateo para el miércoles 2 de diciembre.</td><td>No se registró ayuda directa.</td></tr>
-  <tr><td>5</td><td>Consultar las notas compartidas, revisar una existente y crear y guardar una nueva nota.</td><td>Sí</td><td>No se identificaron errores. La aplicación confirmó que la nueva nota se había guardado.</td><td>No se registró ayuda directa.</td></tr>
-  <tr><td>6</td><td>Consultar los mensajes recibidos, reproducir un audio y explorar el envío de fotografías.</td><td>Parcialmente. Se comprobó la reproducción del audio y la exploración de fotografías.</td><td>No se identificaron problemas al escuchar el audio. No se confirmó en la transcripción la recepción de la fotografía en Android.</td><td>No se registró ayuda directa para consultar los mensajes.</td></tr>
+  <tr><td>1</td><td>Crear una cuenta como familiar, elegir el parentesco con el adulto mayor y unirse al círculo con el código de invitación y el código de verificación.</td><td>Sí. Creó la cuenta, eligió su parentesco e ingresó ambos códigos.</td><td>No se registraron errores.</td><td>No se registró ayuda.</td></tr>
+  <tr><td>2</td><td>Explorar el menú inferior (Círculo, Mensajes y Cuenta) y revisar los turnos de atención, las alertas y las notas compartidas.</td><td>Sí</td><td>No se registraron errores.</td><td>No se registró ayuda.</td></tr>
+  <tr><td>3</td><td>Recibir la alerta de ayuda, ver su detalle y marcar que se encarga de la situación hasta resolverla.</td><td>Sí. Recibió el aviso, vio la alerta y la marcó hasta resolverla.</td><td>No se registraron errores.</td><td>Dani generó la alerta desde su aplicación. No se registró otra ayuda.</td></tr>
+  <tr><td>4</td><td>Consultar el check-in de Dani para conocer cómo se sentía.</td><td>Sí</td><td>No se registraron errores.</td><td>No se registró ayuda.</td></tr>
+  <tr><td>5</td><td>Revisar los audios y las imágenes enviados por Dani.</td><td>Sí</td><td>No se registraron errores.</td><td>No se registró ayuda.</td></tr>
+  <tr><td>6</td><td>Revisar los datos del círculo, la opción de cambiar la contraseña y la opción de salir del círculo.</td><td>Sí</td><td>No se registraron errores.</td><td>No se registró ayuda.</td></tr>
 </table>
 
 <p align="center"><i>Tabla 376. Registro de tareas de la entrevista de validación de la aplicación Flutter.</i></p>
