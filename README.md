@@ -11166,14 +11166,14 @@ El 1 de diciembre de 2026 se comprobó que el backend y la landing page seguían
 
 #### 4.2.3.9. Team Collaboration Insights during Sprint
 
-Durante el Sprint 3 el equipo continuó trabajando con la estrategia de control de versiones GitFlow. El desarrollo de la aplicación móvil Flutter, el ajuste del backend y la documentación del informe se trabajaron en ramas independientes (`feature/*` y `fix/*`), cuyos cambios se integraron mediante Pull Requests. Esto permitió mantener la trazabilidad del trabajo de cada integrante.
+Durante el Sprint 3 el equipo continuó trabajando con la estrategia de control de versiones GitFlow. El desarrollo de la aplicación móvil Flutter, el ajuste del backend, la misión y la visión de la landing page y la documentación del informe se trabajaron en ramas independientes (`feature/*` y `fix/*`), cuyos cambios se integraron mediante Pull Requests. Esto permitió mantener la trazabilidad del trabajo de cada integrante.
 
-A continuación se presentan los analíticos de colaboración extraídos de GitHub Insights para los repositorios de la aplicación Flutter, del backend y del informe. Estos analíticos cubren del 14 de noviembre al 1 de diciembre de 2026 y no consideran los merge commits. Los datos de la aplicación Flutter y del backend corresponden a la rama `main`, y los del informe a la rama `develop`. Los repositorios serenia-mobile-android y serenia-website no registraron cambios en este periodo y se mantienen en la versión `v2.0.0` publicada en el Sprint 2.
+A continuación se presentan los analíticos de colaboración extraídos de GitHub Insights para los repositorios de la aplicación Flutter, del backend, de la landing page y del informe. Estos analíticos cubren del 14 de noviembre al 1 de diciembre de 2026 y no consideran los merge commits. Los datos de la aplicación Flutter, del backend y de la landing page corresponden a la rama `main`, y los del informe a la rama `develop`. El repositorio serenia-mobile-android no registró cambios de código en este periodo, por lo que su versión `v3.0.0` conserva el código de la `v2.0.0` publicada en el Sprint 2.
 
 **Resumen de actividad: Repositorio serenia-mobile-flutter (aplicación móvil)**
 
 Top Committers: Repositorio serenia-mobile-flutter
-En la rama `main` de la aplicación Flutter se registraron 88 commits durante el Sprint 3: Arturouu con 87 commits y brianna-salinas con 1 commit. Arturouu implementó la pestaña Inicio del familiar con el check-in del día, el turno y los avisos de emergencia e inactividad, el historial de check-ins con el detalle por día, la reproducción de audios y el envío de fotografías en la pestaña Mensajes, y las pequeñas victorias y sugerencias de Wellbeing Monitoring. También corrigió el detalle de las alertas de inactividad, agregó la opción de deshacer al resolver una alerta y actualizó el README. brianna-salinas configuró el workflow de GitHub Actions para distribuir la aplicación en Android con Firebase App Distribution.
+En la rama `main` de la aplicación Flutter se registraron 87 commits durante el Sprint 3, todos realizados por Arturouu. Arturouu implementó la pestaña Inicio del familiar con el check-in del día, el turno y los avisos de emergencia e inactividad, el historial de check-ins con el detalle por día, la reproducción de audios y el envío de fotografías en la pestaña Mensajes, y las pequeñas victorias y sugerencias de Wellbeing Monitoring. También corrigió el detalle de las alertas de inactividad, agregó la opción de deshacer al resolver una alerta y actualizó el README.
 
 <div align="center">
 
@@ -11213,6 +11213,14 @@ Se mergearon 2 Pull Requests: `feature/daily-check-in-questions` (#16) hacia `de
   <br/><i>Imagen 206. Pull requests mergeados en el repositorio de la plataforma durante el Sprint 3.</i>
 
 </div>
+
+**Resumen de actividad: Repositorio serenia-website (landing page)**
+
+Top Committers: Repositorio serenia-website
+En la rama `main` de la landing page se registraron 2 commits durante el Sprint 3, realizados por Arturouu. El primero agregó las tarjetas de la misión y la visión de VitalCare a la sección Conócenos y el segundo incorporó sus textos en inglés.
+
+Pull Requests mergeados: Repositorio serenia-website
+Se mergearon 2 Pull Requests: `feature/landing-mission-vision` (#13) hacia `develop` y la integración de `develop` a `main` (#14). Al cierre del sprint se publicó la versión `v3.0.0`.
 
 **Resumen de actividad: Repositorio serenia-report (informe)**
 
