@@ -10529,6 +10529,23 @@ Los siguientes casos se ejecutaron el 2 de diciembre de 2026 contra el backend d
 }
 ```
 
+**Caso 3. Preguntas pausadas sin alerta de inactividad (US16, Escenario 3)**
+
+- **Criterio:** dado que el adulto mayor vinculado activó la pausa de preguntas para el día en curso, cuando finaliza el día sin un check-in registrado, entonces el sistema no genera una alerta de inactividad. Como contraste, el Escenario 1 indica que, si no hay pausa y el check-in no se responde dentro del tiempo límite, sí se genera la alerta.
+- **Preparación:** los adultos mayores de prueba Rosa Quispe y Julio Vega tienen su pregunta diaria a las 20:00, con un plazo de 180 minutos, y están vinculados al familiar Marco Rojas. Para observar el fin del día dentro de la misma sesión de pruebas, ambos se configuraron con la zona horaria `America/Argentina/Buenos_Aires` (UTC-3). Rosa activó la pausa del día con `POST /api/v1/check-in-preferences/{preferencesId}/daily-pause`, que respondió `200` con `pausedToday: true`. Julio no la activó.
+- **Pasos:** el check-in de cada uno se consultó con `GET /api/v1/check-ins?olderAdultId={olderAdultId}&from=2026-12-02&to=2026-12-02`, y las alertas con `GET /api/v1/alerts?olderAdultId={olderAdultId}`, después de vencer el plazo (23:00 de Buenos Aires) y después de terminar el día (00:00 de Buenos Aires).
+- **Resultado esperado:** Julio queda con el check-in `MISSED` y una alerta `INACTIVITY`. Rosa no recibe ninguna alerta: su check-in sigue `PENDING` tras el plazo y queda `SKIPPED` al terminar el día.
+- **Resultado obtenido:** al vencer el plazo, el check-in de Julio pasó a `MISSED` y se generó una alerta `INACTIVITY` a las `2026-12-03T02:00:14.975453Z`. En el mismo momento, el check-in de Rosa seguía `PENDING` y no tenía ninguna alerta. Al terminar el día, el check-in de Rosa pasó a `SKIPPED` y su lista de alertas siguió vacía.
+
+```json
+{
+  "checkDate": "2026-12-02",
+  "scheduledFor": "2026-12-02T23:00:00Z",
+  "deadlineAt": "2026-12-03T02:00:00Z",
+  "status": "SKIPPED"
+}
+```
+
 ---
 
 ###### Imágenes de interacción utilizando datos de prueba
