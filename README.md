@@ -11809,7 +11809,7 @@ Las sesiones de este segmento validan la aplicación Flutter del familiar a dist
 <table align="center">
   <tr><th>Campo</th><th>Detalle</th></tr>
   <tr><td><b>Nombres y apellidos</b></td><td>Claudio Angel Moreno Palacios</td></tr>
-  <tr><td><b>Edad</b></td><td>21 años</td></tr>
+  <tr><td><b>Edad</b></td><td>25 años</td></tr>
   <tr><td><b>Distrito</b></td><td>La Molina</td></tr>
   <tr><td><b>Entrevistador</b></td><td>Kelber Yamir Sandoval Aiquipa</td></tr>
   <tr><td><b>Fecha</b></td><td>01/12/2026</td></tr>
