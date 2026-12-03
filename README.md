@@ -10046,7 +10046,6 @@ Los 5 integrantes del equipo participaron en la implementación de la plataforma
 | **Sprint Goal & User Stories** | 
 | Sprint 2 Goal |  Nuestro objetivo es ampliar el acompañamiento a distancia de Serenia con alertas por inactividad del check-in, sugerencias de acción ante patrones de malestar, la asignación y consulta de turnos de atención entre familiares, el historial de check-ins y un modo simplificado de interfaz para el adulto mayor. Creemos que esto da a los familiares mayor tranquilidad y capacidad de reacción, y que permite al adulto mayor usar la aplicación sin experiencia tecnológica previa. Esto se confirmará cuando el familiar reciba una alerta al no registrarse el check-in del día, consulte el historial y el turno vigente desde el panel de estado, y el adulto mayor complete su check-in en modo simplificado sin ayuda.|
 | Sprint 2 Velocity | 79 |
-| Sprint 2 Velocity | 79 |
 | Sum of Story Points | 79 |
 
 <p align="center"><i>Tabla 334. Sprint Planning del Sprint 2.</i></p>
@@ -10064,15 +10063,9 @@ A continuación, se presenta la matriz Leadership-and-Collaboration (LACX), que 
 | García Paredes, Victor Manuel | vicmacode | C | C | C | - | C |
 | Salinas Guzman, Brianna Cristina | brianna-salinas | - | C | C | - | - |
 | Sandoval Aiquipa, Kelber Yamir | Kyesei | - | - | C | L | - |
-| Contreras Torres, Arturo Valentino | Arturouu | L | L | L | - | C |
-| Gallardo Morales, Carla Alejandra | Carlsss28 | C | - | C | C | L |
-| García Paredes, Victor Manuel | vicmacode | C | C | C | - | C |
-| Salinas Guzman, Brianna Cristina | brianna-salinas | - | C | C | - | - |
-| Sandoval Aiquipa, Kelber Yamir | Kyesei | - | - | C | L | - |
 
 <p align="center"><i>Tabla 335. Matriz Leadership-and-Collaboration (LACX) del Sprint 2.</i></p>
 
-*L: Leader (responsable principal). C: Collaborator (colaborador). -: sin responsabilidad individual registrada en esta distribución.*
 *L: Leader (responsable principal). C: Collaborator (colaborador). -: sin responsabilidad individual registrada en esta distribución.*
 
 La distribución considera las contribuciones registradas en los repositorios, especialmente las actividades de desarrollo Android y Flutter, correcciones del backend, mejoras de accesibilidad y documentación técnica. En particular, Kelber Sandoval estuvo a cargo del seguimiento del Sprint Backlog, la recopilación de evidencias de validación y ejecución, y la documentación del repositorio de la aplicación Flutter.
@@ -10118,27 +10111,6 @@ El Sprint Backlog estuvo conformado por las siguientes historias de usuario y t�
 | Sprint 2 | US05 | Configuración del horario del check-in | T2-19 | Configuración de la hora del check-in | Permitir configurar el horario de presentación del check-in diario. | 2 | Brianna Salinas | Done |
 | Sprint 2 | US07 | Pausa diaria de preguntas | T2-20 | Pausa diaria de las preguntas | Permitir pausar temporalmente las preguntas del check-in durante el día. | 2 | Kelber Sandoval | Done |
 | Sprint 2 | US21 | Consulta del turno de atención vigente | T2-21 | Consulta del turno vigente por rango de fechas | Permitir consultar el turno de atención asignado a los familiares. | 2 | Victor García | Done |
-| Sprint 2 | US16 | Alerta por inactividad del check-in | T2-01 | Reconocimiento y resolución de alertas de inactividad | Notificar a los familiares cuando el adulto mayor no registre su check-in dentro del plazo establecido. | 5 | Arturo Contreras | Done |
-| Sprint 2 | US18 | Sugerencia de acción por patrón de malestar | T2-02 | Sugerencias de bienestar y pequeñas victorias | Proporcionar sugerencias a los familiares cuando se detecten patrones de ánimo bajo. | 5 | Arturo Contreras | Done |
-| Sprint 2 | US20 | Asignación de turnos de atención | T2-03 | Registro de turnos de atención del círculo | Permitir que los familiares organicen y asignen turnos de atención. | 5 | Arturo Contreras | Done |
-| Sprint 2 | NF03 | Control de acceso a los datos de bienestar | T2-04 | Protección de los endpoints con autenticación y vínculo activo | Restringir el acceso a la información de bienestar según los permisos del usuario. | 5 | Victor García | Done |
-| Sprint 2 | TS06 | Gestión de mensajes de audio | T2-05 | Servicio de mensajes de audio del círculo | Gestionar la creación, almacenamiento, publicación y consulta de mensajes de audio. | 5 | Carla Gallardo | Done |
-| Sprint 2 | TS08 | Gestión de alertas de emergencia | T2-06 | Servicio de alertas de emergencia | Gestionar la generación, reconocimiento y resolución de alertas de emergencia. | 5 | Victor García | Done |
-| Sprint 2 | TS09 | Gestión del panel de estado | T2-07 | Consulta de check-ins para el panel de estado | Gestionar la información presentada en el panel de seguimiento del adulto mayor. | 5 | Victor García | Done |
-| Sprint 2 | TS10 | Gestión de alertas de inactividad | T2-08 | Servicio de alertas de inactividad | Gestionar las alertas generadas por la falta de respuesta a los check-ins. | 5 | Kelber Sandoval | Done |
-| Sprint 2 | TS11 | Gestión de turnos de atención | T2-09 | Servicio de turnos: registro, consulta y reasignación | Gestionar el registro, consulta y reasignación de turnos familiares. | 5 | Carla Gallardo | Done |
-| Sprint 2 | TS13 | Gestión de indicadores de bienestar | T2-10 | Indicadores de bienestar para las sugerencias | Gestionar los indicadores utilizados para identificar patrones de bienestar. | 5 | Kelber Sandoval | Done |
-| Sprint 2 | US06 | Rotación de preguntas del check-in | T2-11 | Rotación de las preguntas diarias | Variar las preguntas presentadas al adulto mayor durante los check-ins diarios. | 3 | Arturo Contreras | Done |
-| Sprint 2 | US08 | Modo simplificado de interfaz | T2-12 | Modo simplificado en las preferencias del check-in | Ofrecer una interfaz simplificada que facilite la interacción del adulto mayor. | 3 | Kelber Sandoval | Done |
-| Sprint 2 | US17 | Historial de check-ins del adulto mayor | T2-13 | Historial de check-ins con filtro por fechas | Permitir consultar los registros históricos de los check-ins realizados. | 3 | Carla Gallardo | Done |
-| Sprint 2 | NF04 | Usabilidad sin experiencia tecnológica previa | T2-14 | Ajustes de usabilidad de la aplicación del adulto mayor | Facilitar la utilización de la solución por personas con poca experiencia tecnológica. | 3 | Brianna Salinas | Done |
-| Sprint 2 | TS07 | Gestión de recordatorios de contacto social | T2-15 | Servicio de recordatorios de contacto social | Gestionar la programación y seguimiento de recordatorios de contacto social. | 3 | Brianna Salinas | Done |
-| Sprint 2 | TS12 | Gestión de notas compartidas | T2-16 | Servicio de notas compartidas | Gestionar la creación, consulta y modificación de notas compartidas entre familiares. | 3 | Kelber Sandoval | Done |
-| Sprint 2 | US25 | Navegación y diseño responsive del sitio | T2-17 | Navegación responsive de la página web | Mejorar la navegación y adaptación de la página web a distintos tamaños de pantalla. | 3 | Victor García | Done |
-| Sprint 2 | US03 | Registro de respuesta del check-in diario | T2-18 | Registro de la respuesta del check-in | Permitir registrar la respuesta y el estado de ánimo del adulto mayor. | 2 | Kelber Sandoval | Done |
-| Sprint 2 | US05 | Configuración del horario del check-in | T2-19 | Configuración de la hora del check-in | Permitir configurar el horario de presentación del check-in diario. | 2 | Brianna Salinas | Done |
-| Sprint 2 | US07 | Pausa diaria de preguntas | T2-20 | Pausa diaria de las preguntas | Permitir pausar temporalmente las preguntas del check-in durante el día. | 2 | Kelber Sandoval | Done |
-| Sprint 2 | US21 | Consulta del turno de atención vigente | T2-21 | Consulta del turno vigente por rango de fechas | Permitir consultar el turno de atención asignado a los familiares. | 2 | Victor García | Done |
 
 <p align="center"><i>Tabla 336. Sprint Backlog del Sprint 2.</i></p>
 
@@ -10146,7 +10118,6 @@ El Sprint Backlog estuvo conformado por las siguientes historias de usuario y t�
 
 **Total de Story Points:** 79.
 
-En el Board de Trello, la lista `Sprint 2` contiene las 21 tarjetas comprometidas y la lista `done(sprint 2)`, las mismas 21 tarjetas terminadas al cierre del sprint.
 En el Board de Trello, la lista `Sprint 2` contiene las 21 tarjetas comprometidas y la lista `done(sprint 2)`, las mismas 21 tarjetas terminadas al cierre del sprint.
 
 #### 4.2.2.4. Development Evidence for Sprint Review
@@ -10890,7 +10861,6 @@ Se mergearon 4 Pull Requests hacia `develop`: `feature/README` (#11), `feature/p
 | Date | 2026-11-14 |
 | Sprint Period | 2026-11-14 al 2026-12-01 |
 | Evidence Cut-off | 2026-12-01. Versiones evaluadas: backend v3.0.0, aplicación Flutter v2.0.0, aplicación Android v3.0.0 y landing page v3.0.0 (2026-12-01). |
-| Evidence Cut-off | 2026-12-01. Versiones evaluadas: backend v3.0.0, aplicación Flutter v2.0.0, aplicación Android v3.0.0 y landing page v3.0.0 (2026-12-01). |
 | Time | 16:45 pm |
 | Location | Universidad Peruana de Ciencias Aplicadas |
 | Prepared By | Gallardo Morales, Carla Alejandra |
@@ -11100,7 +11070,6 @@ Las historias implementadas antes del sprint, en la aplicación Android v2.0.0, 
 
 #### 4.2.3.6. Execution Evidence for Sprint Review
 
-Al cierre del Sprint 3, la aplicación Flutter del familiar, en su versión v2.0.0, quedó completa y conectada al backend en todas sus pestañas: Inicio, Alertas, Círculo, Mensajes y Cuenta. Ya no quedan secciones con datos de ejemplo. La aplicación Android del adulto mayor no tuvo cambios de código, ya que las historias del sprint que le corresponden estaban implementadas desde el Sprint 2, y se publicó como v3.0.0 junto con el resto de los productos. La landing page, también en su versión v3.0.0, incorpora la misión y la visión de VitalCare en la sección Conócenos, y el backend v3.0.0 ajustó las preguntas del check-in.
 Al cierre del Sprint 3, la aplicación Flutter del familiar, en su versión v2.0.0, quedó completa y conectada al backend en todas sus pestañas: Inicio, Alertas, Círculo, Mensajes y Cuenta. Ya no quedan secciones con datos de ejemplo. La aplicación Android del adulto mayor no tuvo cambios de código, ya que las historias del sprint que le corresponden estaban implementadas desde el Sprint 2, y se publicó como v3.0.0 junto con el resto de los productos. La landing page, también en su versión v3.0.0, incorpora la misión y la visión de VitalCare en la sección Conócenos, y el backend v3.0.0 ajustó las preguntas del check-in.
 
 La siguiente tabla resume las vistas de la aplicación Flutter implementadas o completadas durante el sprint.
@@ -11328,15 +11297,12 @@ El 1 de diciembre de 2026 se comprobó que el backend y la landing page seguían
 #### 4.2.3.9. Team Collaboration Insights during Sprint
 
 Durante el Sprint 3 el equipo continuó trabajando con la estrategia de control de versiones GitFlow. El desarrollo de la aplicación móvil Flutter, el ajuste del backend, la misión y la visión de la landing page y la documentación del informe se trabajaron en ramas independientes (`feature/*` y `fix/*`), cuyos cambios se integraron mediante Pull Requests. Esto permitió mantener la trazabilidad del trabajo de cada integrante.
-Durante el Sprint 3 el equipo continuó trabajando con la estrategia de control de versiones GitFlow. El desarrollo de la aplicación móvil Flutter, el ajuste del backend, la misión y la visión de la landing page y la documentación del informe se trabajaron en ramas independientes (`feature/*` y `fix/*`), cuyos cambios se integraron mediante Pull Requests. Esto permitió mantener la trazabilidad del trabajo de cada integrante.
 
-A continuación se presentan los analíticos de colaboración extraídos de GitHub Insights para los repositorios de la aplicación Flutter, del backend, de la landing page y del informe. Estos analíticos cubren del 14 de noviembre al 1 de diciembre de 2026 y no consideran los merge commits. Los datos de la aplicación Flutter, del backend y de la landing page corresponden a la rama `main`, y los del informe a la rama `develop`. El repositorio serenia-mobile-android no registró cambios de código en este periodo, por lo que su versión `v3.0.0` conserva el código de la `v2.0.0` publicada en el Sprint 2.
 A continuación se presentan los analíticos de colaboración extraídos de GitHub Insights para los repositorios de la aplicación Flutter, del backend, de la landing page y del informe. Estos analíticos cubren del 14 de noviembre al 1 de diciembre de 2026 y no consideran los merge commits. Los datos de la aplicación Flutter, del backend y de la landing page corresponden a la rama `main`, y los del informe a la rama `develop`. El repositorio serenia-mobile-android no registró cambios de código en este periodo, por lo que su versión `v3.0.0` conserva el código de la `v2.0.0` publicada en el Sprint 2.
 
 **Resumen de actividad: Repositorio serenia-mobile-flutter (aplicación móvil)**
 
 Top Committers: Repositorio serenia-mobile-flutter
-En la rama `main` de la aplicación Flutter se registraron 87 commits durante el Sprint 3, realizados por el equipo. El equipo implementó la pestaña Inicio del familiar con el check-in del día, el turno y los avisos de emergencia e inactividad, el historial de check-ins con el detalle por día, la reproducción de audios y el envío de fotografías en la pestaña Mensajes, y las pequeñas victorias y sugerencias de Wellbeing Monitoring. También corrigió el detalle de las alertas de inactividad, agregó la opción de deshacer al resolver una alerta y actualizó el README.
 En la rama `main` de la aplicación Flutter se registraron 87 commits durante el Sprint 3, realizados por el equipo. El equipo implementó la pestaña Inicio del familiar con el check-in del día, el turno y los avisos de emergencia e inactividad, el historial de check-ins con el detalle por día, la reproducción de audios y el envío de fotografías en la pestaña Mensajes, y las pequeñas victorias y sugerencias de Wellbeing Monitoring. También corrigió el detalle de las alertas de inactividad, agregó la opción de deshacer al resolver una alerta y actualizó el README.
 
 <div align="center">
@@ -11347,7 +11313,6 @@ En la rama `main` de la aplicación Flutter se registraron 87 commits durante el
 </div>
 
 Pull Requests mergeados: Repositorio serenia-mobile-flutter
-Se mergearon 8 Pull Requests. Siete se integraron a `develop`: `feature/socialcompanionship` (#21), `feature/dailycheckin` (#22), `feature/wellbeingmonitoring` (#23 y #26), `fix/alertsandsafety` (#24), `fix/carecircle` (#27) y `fix/readme` (#28). Uno se integró a `main`: `develop` (#29), con los cambios de los siete anteriores.
 Se mergearon 8 Pull Requests. Siete se integraron a `develop`: `feature/socialcompanionship` (#21), `feature/dailycheckin` (#22), `feature/wellbeingmonitoring` (#23 y #26), `fix/alertsandsafety` (#24), `fix/carecircle` (#27) y `fix/readme` (#28). Uno se integró a `main`: `develop` (#29), con los cambios de los siete anteriores.
 
 <div align="center">
@@ -11870,26 +11835,21 @@ Después de la evaluación, el equipo atendió los cinco hallazgos en las aplica
 ## Conclusiones y recomendaciones
 
 Esta entrega suma la implementación y el despliegue de los Sprints 2 y 3 y la validación de las aplicaciones ya construidas. Las conclusiones contrastan lo planteado en el Lean UX con lo logrado y lo encontrado con usuarios, y las recomendaciones señalan lo que sigue.
-Esta entrega suma la implementación y el despliegue de los Sprints 2 y 3 y la validación de las aplicaciones ya construidas. Las conclusiones contrastan lo planteado en el Lean UX con lo logrado y lo encontrado con usuarios, y las recomendaciones señalan lo que sigue.
 
 <br>
 
 **Conclusiones**
 
 1. El problema planteado se sigue confirmando desde los dos lados. Los familiares a distancia se preocupan cuando no pueden saber cómo está el adulto mayor, y los adultos mayores evitan contar sus problemas para no preocupar a su familia. En la validación con la aplicación ya construida, Yrma dijo que se sentiría tranquila de que su familia vea cómo está, porque se preocuparía menos. Estos resultados orientan las decisiones de diseño de las siguientes versiones.
-1. El problema planteado se sigue confirmando desde los dos lados. Los familiares a distancia se preocupan cuando no pueden saber cómo está el adulto mayor, y los adultos mayores evitan contar sus problemas para no preocupar a su familia. En la validación con la aplicación ya construida, Yrma dijo que se sentiría tranquila de que su familia vea cómo está, porque se preocuparía menos. Estos resultados orientan las decisiones de diseño de las siguientes versiones.
 
 2. La aplicación Android ya funciona con el backend real y se distribuye sola. Dejó los datos de ejemplo y consume los servicios de cuenta, check-in, círculo familiar, alertas y mensajes. Cada vez que se integran cambios a la rama principal, un flujo automático genera el APK y lo envía a los testers por Firebase App Distribution.
 
-3. El backend quedó ampliado y comprobado en producción. Tiene 57 operaciones en 17 grupos REST, con documentación Swagger actualizada, y está desplegado en Azure. Se verificó que exige autenticación y que guarda las contraseñas cifradas. En el Sprint 3 se ajustaron las preguntas del check-in para que todas se respondan con las opciones bien, regular o mal.
 3. El backend quedó ampliado y comprobado en producción. Tiene 57 operaciones en 17 grupos REST, con documentación Swagger actualizada, y está desplegado en Azure. Se verificó que exige autenticación y que guarda las contraseñas cifradas. En el Sprint 3 se ajustaron las preguntas del check-in para que todas se respondan con las opciones bien, regular o mal.
 
 4. La accesibilidad para adultos mayores avanzó. Se agregaron el tamaño de letra grande, el alto contraste y el modo simplificado del check-in, que responden a las dificultades con funciones nuevas y con palabras pequeñas que mencionaron los entrevistados.
 
 5. La validación con la aplicación fue positiva. Yrma manejó la aplicación por su cuenta, la consideró muy interesante, dijo que letras, tamaños e íconos están bien y que la recomendaría a su familia y a sus amigas. Isabel también la usó en su propio celular: creó su cuenta, eligió la hora de su pregunta diaria, envió un audio a su familia, creó un recordatorio y activó las opciones de accesibilidad, y sus observaciones ayudan a afinar los mensajes y los permisos de la aplicación. Ambas sesiones muestran la aceptación y el uso autónomo de la aplicación por adultos mayores.
-5. La validación con la aplicación fue positiva. Yrma manejó la aplicación por su cuenta, la consideró muy interesante, dijo que letras, tamaños e íconos están bien y que la recomendaría a su familia y a sus amigas. Isabel también la usó en su propio celular: creó su cuenta, eligió la hora de su pregunta diaria, envió un audio a su familia, creó un recordatorio y activó las opciones de accesibilidad, y sus observaciones ayudan a afinar los mensajes y los permisos de la aplicación. Ambas sesiones muestran la aceptación y el uso autónomo de la aplicación por adultos mayores.
 
-6. La aplicación Flutter del familiar completó sus secciones principales. Su primera versión (v1.0.0) conectó con el backend el registro, la vinculación, el círculo familiar, los turnos, las notas y las alertas, y la versión v2.0.0 sumó Inicio con el día del adulto mayor y la sugerencia de bienestar, el Historial de check-ins y Mensajes conectado al backend. Sigue la misma organización por contextos que el resto del proyecto, y adoptarla permitió al equipo comparar Flutter con Jetpack Compose y aprender cuándo conviene cada enfoque. Además, se registró en Firebase y se distribuyó a los testers con Firebase App Distribution, con lo que ambas aplicaciones llegan a los testers. En la validación con un familiar, el participante completó por su cuenta la exploración de Inicio, el historial de check-ins, las alertas, los turnos y las notas, entendió la información con facilidad y consideró la propuesta interesante porque permite conocer el bienestar de un familiar, organizarse con otras personas y mantener la comunicación.
 6. La aplicación Flutter del familiar completó sus secciones principales. Su primera versión (v1.0.0) conectó con el backend el registro, la vinculación, el círculo familiar, los turnos, las notas y las alertas, y la versión v2.0.0 sumó Inicio con el día del adulto mayor y la sugerencia de bienestar, el Historial de check-ins y Mensajes conectado al backend. Sigue la misma organización por contextos que el resto del proyecto, y adoptarla permitió al equipo comparar Flutter con Jetpack Compose y aprender cuándo conviene cada enfoque. Además, se registró en Firebase y se distribuyó a los testers con Firebase App Distribution, con lo que ambas aplicaciones llegan a los testers. En la validación con un familiar, el participante completó por su cuenta la exploración de Inicio, el historial de check-ins, las alertas, los turnos y las notas, entendió la información con facilidad y consideró la propuesta interesante porque permite conocer el bienestar de un familiar, organizarse con otras personas y mantener la comunicación.
 
 <br>
@@ -11897,14 +11857,11 @@ Esta entrega suma la implementación y el despliegue de los Sprints 2 y 3 y la v
 **Recomendaciones**
 
 1. Validar con uso sostenido el hábito del check-in diario. Los adultos mayores ya manejan la aplicación por su cuenta, como se vio en las validaciones con Yrma e Isabel; el siguiente paso es medir durante varios días cuántos de ellos responden el check-in cada día.
-1. Validar con uso sostenido el hábito del check-in diario. Los adultos mayores ya manejan la aplicación por su cuenta, como se vio en las validaciones con Yrma e Isabel; el siguiente paso es medir durante varios días cuántos de ellos responden el check-in cada día.
 
 2. Agregar pruebas automáticas a las reglas más críticas. Empezar por los códigos de invitación, los turnos y las alertas, y ejecutarlas en el mismo flujo que genera el APK.
 
 3. Seguir validando la aplicación Flutter del familiar con familiares a distancia y automatizar su distribución, con un flujo que publique cada versión en Firebase App Distribution, como ya ocurre con la de Android.
-3. Seguir validando la aplicación Flutter del familiar con familiares a distancia y automatizar su distribución, con un flujo que publique cada versión en Firebase App Distribution, como ya ocurre con la de Android.
 
-4. Seguir validando con adultos mayores el botón de auxilio, cuyo gesto de mantenerlo presionado evita que se active por error, e integrar Firebase Cloud Messaging a partir del spike realizado en el Sprint 3. También conviene evaluar las videollamadas que pidió Yrma.
 4. Seguir validando con adultos mayores el botón de auxilio, cuyo gesto de mantenerlo presionado evita que se active por error, e integrar Firebase Cloud Messaging a partir del spike realizado en el Sprint 3. También conviene evaluar las videollamadas que pidió Yrma.
 
 <br>
@@ -12071,14 +12028,6 @@ Las sesiones de este segmento validan la aplicación Flutter del familiar a dist
   <tr><td><b>Timing en el video</b></td><td><i>00:00</i></td></tr>
   <tr><td><b>Duración</b></td><td>09 min 19 s</td></tr>
   <tr><td><b>URL del video</b></td><td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418645_upc_edu_pe/IQBGpNAz9N_RSKQkuROFw5RnAa0HssNO2yaQYsrBHK2L7H0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=aB7eLJ">Ver video </a></td></tr> 
-  <tr><td><b>Nombres y apellidos</b></td><td>Claudio Angel Moreno Palacios</td></tr>
-  <tr><td><b>Edad</b></td><td>25 años</td></tr>
-  <tr><td><b>Distrito</b></td><td>La Molina</td></tr>
-  <tr><td><b>Entrevistador</b></td><td>Kelber Yamir Sandoval Aiquipa</td></tr>
-  <tr><td><b>Fecha</b></td><td>01/12/2026</td></tr>
-  <tr><td><b>Timing en el video</b></td><td><i>00:00</i></td></tr>
-  <tr><td><b>Duración</b></td><td>09 min 19 s</td></tr>
-  <tr><td><b>URL del video</b></td><td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418645_upc_edu_pe/IQBGpNAz9N_RSKQkuROFw5RnAa0HssNO2yaQYsrBHK2L7H0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=aB7eLJ">Ver video </a></td></tr> 
 </table>
 
 <p align="center"><i>Tabla 373. Datos de la entrevista de validación de la aplicación Flutter.</i></p>
@@ -12091,12 +12040,6 @@ Las sesiones de este segmento validan la aplicación Flutter del familiar a dist
 
 <table align="center">
   <tr><th>#</th><th>Tarea</th><th>¿La completó por su cuenta?</th><th>Errores</th><th>Ayuda requerida</th></tr>
-  <tr><td>1</td><td>Ingresar a la aplicación y explorar Inicio, identificando el check-in diario, las notas y las opciones de comunicación y vinculación familiar.</td><td>Sí</td><td>No se identificaron errores. Destacó el código de vinculación como una opción novedosa.</td><td>No se registró ayuda directa durante la exploración.</td></tr>
-  <tr><td>2</td><td>Buscar el historial de check-ins y consultar los registros anteriores de Mateo.</td><td>Sí</td><td>No había registros disponibles. El participante identificó esta situación y comentó que llamaría directamente a Mateo.</td><td>No se registró ayuda directa.</td></tr>
-  <tr><td>3</td><td>Consultar una alerta de emergencia, revisar su detalle y utilizar la opción para hacerse cargo.</td><td>Sí</td><td>No se identificaron errores. Reconoció la alerta y comprendió la información de seguimiento.</td><td>El entrevistador realizó la simulación de la alerta.</td></tr>
-  <tr><td>4</td><td>Consultar los turnos de atención del círculo familiar e identificar el día asignado.</td><td>Sí</td><td>No se identificaron errores. Reconoció que tenía asignada la atención de Mateo para el miércoles 2 de diciembre.</td><td>No se registró ayuda directa.</td></tr>
-  <tr><td>5</td><td>Consultar las notas compartidas, revisar una existente y crear y guardar una nueva nota.</td><td>Sí</td><td>No se identificaron errores. La aplicación confirmó que la nueva nota se había guardado.</td><td>No se registró ayuda directa.</td></tr>
-  <tr><td>6</td><td>Consultar los mensajes recibidos, reproducir un audio y explorar el envío de fotografías.</td><td>Parcialmente. Se comprobó la reproducción del audio y la exploración de fotografías.</td><td>No se identificaron problemas al escuchar el audio. No se confirmó en la transcripción la recepción de la fotografía en Android.</td><td>No se registró ayuda directa para consultar los mensajes.</td></tr>
   <tr><td>1</td><td>Ingresar a la aplicación y explorar Inicio, identificando el check-in diario, las notas y las opciones de comunicación y vinculación familiar.</td><td>Sí</td><td>No se identificaron errores. Destacó el código de vinculación como una opción novedosa.</td><td>No se registró ayuda directa durante la exploración.</td></tr>
   <tr><td>2</td><td>Buscar el historial de check-ins y consultar los registros anteriores de Mateo.</td><td>Sí</td><td>No había registros disponibles. El participante identificó esta situación y comentó que llamaría directamente a Mateo.</td><td>No se registró ayuda directa.</td></tr>
   <tr><td>3</td><td>Consultar una alerta de emergencia, revisar su detalle y utilizar la opción para hacerse cargo.</td><td>Sí</td><td>No se identificaron errores. Reconoció la alerta y comprendió la información de seguimiento.</td><td>El entrevistador realizó la simulación de la alerta.</td></tr>
