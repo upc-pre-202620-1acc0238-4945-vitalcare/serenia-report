@@ -12120,7 +12120,7 @@ En general, la sesión permitió observar una valoración positiva de las funcio
 
 **Resumen:**
 
-Durante la sesión, Enrique Guzmán Miranda probó Serenia desde el rol de familiar, utilizando la aplicación Flutter para unirse al círculo de Dani y conocer las herramientas disponibles para acompañarlo a distancia.
+Durante la sesión, Enrique Guzmán Miranda probó Serenia desde el rol de familiar, utilizando la aplicación Flutter para unirse al círculo de Danny Herrera (DH) y conocer las herramientas disponibles para acompañarlo a distancia.
 
 La entrevista comenzó en la pantalla de inicio, donde se presentan las opciones "Crear mi cuenta" y "Ya tengo mi cuenta". El participante creó una cuenta nueva, ingresó sus nombres y su correo, y eligió su parentesco con el adulto mayor entre las opciones disponibles (hijo, hija, nieto, nieta u otro). Luego ingresó el código de invitación y el código de verificación, con lo cual accedió al círculo familiar de Dani.
 
