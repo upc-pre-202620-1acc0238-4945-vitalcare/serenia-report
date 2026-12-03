@@ -10484,6 +10484,44 @@ Al llamar `GET /api/v1/check-ins?olderAdultId=3f2b8c9e-6a1d-4f0e-9b7a-2c5d8e1f4a
 
 ---
 
+***Casos de aceptación ejecutados en Swagger***
+
+Los siguientes casos se ejecutaron el 2 de diciembre de 2026 contra el backend desplegado en Azure, con cuentas de prueba, y cada uno se asocia a la historia y al escenario de aceptación definidos en la sección 2.4.1.
+
+**Caso 1. Familiar sin vínculo (NF03, Escenario 1: acceso no autorizado denegado)**
+
+- **Criterio:** dado un familiar que intenta acceder a la información de un adulto mayor, cuando el sistema verifica que no existe un vínculo con esa cuenta, entonces deniega el acceso.
+- **Preparación:** el familiar de prueba Pedro Quispe Lara no tiene vínculo con el círculo de la adulta mayor de prueba Elena Rojas; el familiar Marco Rojas sí lo tiene.
+- **Pasos:** con el token de cada familiar, se consultan `GET /api/v1/alerts?olderAdultId={olderAdultId}`, `GET /api/v1/check-ins/today?olderAdultId={olderAdultId}` y `GET /api/v1/care-circles/{careCircleId}/care-shifts?from=2026-12-01&to=2026-12-31`.
+- **Resultado esperado:** `403` para el familiar sin vínculo y `200` para el familiar vinculado.
+- **Resultado obtenido:** Pedro Quispe recibió `403` en las tres consultas, con los detalles `alert.access.denied`, `check.in.access.denied` y `care.circle.access.denied`. Marco Rojas recibió `200` en las tres.
+
+```json
+{
+  "code": "FORBIDDEN",
+  "message": "Operación no permitida: alert.access.denied",
+  "details": "alert.access.denied"
+}
+```
+
+**Caso 2. Turno de atención en una fecha ya cubierta (US20, Escenarios 1 y 2)**
+
+- **Criterio:** dado que existen varios familiares vinculados al mismo adulto mayor, cuando uno se asigna un turno para una fecha, el sistema lo registra y lo hace visible para todos; cuando otro familiar intenta asignarse una fecha que ya cuenta con turno, el sistema rechaza la asignación e informa que la fecha ya está cubierta.
+- **Preparación:** el círculo de la adulta mayor de prueba Elena Rojas tiene dos familiares vinculados, Marco Rojas y Ines Rojas.
+- **Pasos:** Marco envía `POST /api/v1/care-circles/{careCircleId}/care-shifts` con `{ "shiftDate": "2026-12-20" }`. Luego Ines envía la misma fecha, después envía `{ "shiftDate": "2026-12-21" }`, y Marco consulta `GET /api/v1/care-circles/{careCircleId}/care-shifts?from=2026-12-19&to=2026-12-22`.
+- **Resultado esperado:** `201` para el primer turno, `409` para la misma fecha de otro familiar, `201` para una fecha libre, y una lista con los turnos de ambos familiares.
+- **Resultado obtenido:** el turno del 20 de diciembre de Marco respondió `201`. El intento de Ines para esa misma fecha respondió `409` con el código `CARE_SHIFT_CONFLICT` y el detalle `care.shift.date.already.covered`. El turno del 21 de diciembre de Ines respondió `201`, y la consulta devolvió los dos turnos con el `relativeId` de cada familiar.
+
+```json
+{
+  "code": "CARE_SHIFT_CONFLICT",
+  "message": "Conflict with care_shift",
+  "details": "care.shift.date.already.covered"
+}
+```
+
+---
+
 ###### Imágenes de interacción utilizando datos de prueba
 
 Las siguientes capturas muestran la interacción con la documentación OpenAPI desplegada en Azure, usando datos de prueba (la adulta mayor *Rosa Quispe Mamani* y su hija como familiar vinculada). Las peticiones se ejecutaron desde Swagger UI con la opción *Try it out*, después de autorizarse con el token Bearer.
