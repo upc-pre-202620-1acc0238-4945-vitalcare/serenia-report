@@ -113,7 +113,37 @@
         Capítulo IV: Product Implementation & Validation (Sprint 2) <br>
       </td>
     </tr>
+    </tr>
+      <tr>
+      <td><b>Cuarta Entrega (TB2)</b></td>
+      <td>1/12/2026</td>
+      <td>
+        Contreras Torres, Arturo Valentino <br>
+        <p></p>
+        Gallardo Morales, Carla Alejandra <br>
+        <p></p>
+        García Paredes, Victor Manuel <br>
+        <p></p>
+        Salinas Guzman, Brianna Cristina <br>
+        <p></p>
+        Sandoval Aiquipa, Kelber Yamir <br>
+      </td>
+      <td>
+        Corrección del reporte <br>
+        Mejora de artefactos <br>
+        Versión final de Landing Page <br>
+        Versión final de Web Services <br>
+        Versión final de Android Application <br>
+        Versión final de Flutter Application <br>
+        Versión final del video con la validación de la aplicación <br>
+        Versión final del video About-the-Product <br>
+        Versión final del video About-the-Team <br>
+        Capítulo IV: Product Implementation & Validation (Sprint 3) <br>
+      </td>
+    </tr>
   </table>
+
+<p align="center"><i>Tabla 1. Registro de versiones del informe.</i></p>
 
 <br>
 
@@ -255,6 +285,8 @@ La Imagen 10 muestra el resumen de actividad (Pulse) del repositorio durante el 
     <br/><i>Imagen 10. Insights de la Tercera Entrega (AV2) - serenia-mobile-flutter</i>
 </p>
 
+**Cuarta Entrega (TB2)**
+
 <br>
 
 <div style="page-break-after: always;"></div>
@@ -315,7 +347,7 @@ La Imagen 10 muestra el resumen de actividad (Pulse) del repositorio durante el 
       - [2.6.1.1. Domain Layer](#2611-domain-layer)
       - [2.6.1.2. Interface Layer](#2612-interface-layer)
       - [2.6.1.3. Application Layer](#2613-application-layer)
-      - [2.6.1.4 Infrastructure Layer](#2614-infrastructure-layer)
+      - [2.6.1.4. Infrastructure Layer](#2614-infrastructure-layer)
       - [2.6.1.5. Bounded Context Software Architecture Component Level Diagrams](#2615-bounded-context-software-architecture-component-level-diagrams)
       - [2.6.1.6. Bounded Context Software Architecture Code Level Diagrams](#2616-bounded-context-software-architecture-code-level-diagrams)
         - [2.6.1.6.1. Bounded Context Domain Layer Class Diagrams](#26161-bounded-context-domain-layer-class-diagrams)
@@ -324,7 +356,7 @@ La Imagen 10 muestra el resumen de actividad (Pulse) del repositorio durante el 
       - [2.6.2.1. Domain Layer](#2621-domain-layer)
       - [2.6.2.2. Interface Layer](#2622-interface-layer)
       - [2.6.2.3. Application Layer](#2623-application-layer)
-      - [2.6.2.4 Infrastructure Layer](#2624-infrastructure-layer)
+      - [2.6.2.4. Infrastructure Layer](#2624-infrastructure-layer)
       - [2.6.2.5. Bounded Context Software Architecture Component Level Diagrams](#2625-bounded-context-software-architecture-component-level-diagrams)
       - [2.6.2.6. Bounded Context Software Architecture Code Level Diagrams](#2626-bounded-context-software-architecture-code-level-diagrams)
         - [2.6.2.6.1. Bounded Context Domain Layer Class Diagrams](#26261-bounded-context-domain-layer-class-diagrams)
@@ -333,7 +365,7 @@ La Imagen 10 muestra el resumen de actividad (Pulse) del repositorio durante el 
       - [2.6.3.1. Domain Layer](#2631-domain-layer)
       - [2.6.3.2. Interface Layer](#2632-interface-layer)
       - [2.6.3.3. Application Layer](#2633-application-layer)
-      - [2.6.3.4 Infrastructure Layer](#2634-infrastructure-layer)
+      - [2.6.3.4. Infrastructure Layer](#2634-infrastructure-layer)
       - [2.6.3.5. Bounded Context Software Architecture Component Level Diagrams](#2635-bounded-context-software-architecture-component-level-diagrams)
       - [2.6.3.6. Bounded Context Software Architecture Code Level Diagrams](#2636-bounded-context-software-architecture-code-level-diagrams)
         - [2.6.3.6.1. Bounded Context Domain Layer Class Diagrams](#26361-bounded-context-domain-layer-class-diagrams)
@@ -342,7 +374,7 @@ La Imagen 10 muestra el resumen de actividad (Pulse) del repositorio durante el 
       - [2.6.4.1. Domain Layer](#2641-domain-layer)
       - [2.6.4.2. Interface Layer](#2642-interface-layer)
       - [2.6.4.3. Application Layer](#2643-application-layer)
-      - [2.6.4.4 Infrastructure Layer](#2644-infrastructure-layer)
+      - [2.6.4.4. Infrastructure Layer](#2644-infrastructure-layer)
       - [2.6.4.5. Bounded Context Software Architecture Component Level Diagrams](#2645-bounded-context-software-architecture-component-level-diagrams)
       - [2.6.4.6. Bounded Context Software Architecture Code Level Diagrams](#2646-bounded-context-software-architecture-code-level-diagrams)
         - [2.6.4.6.1. Bounded Context Domain Layer Class Diagrams](#26461-bounded-context-domain-layer-class-diagrams)
@@ -351,7 +383,7 @@ La Imagen 10 muestra el resumen de actividad (Pulse) del repositorio durante el 
       - [2.6.5.1. Domain Layer](#2651-domain-layer)
       - [2.6.5.2. Interface Layer](#2652-interface-layer)
       - [2.6.5.3. Application Layer](#2653-application-layer)
-      - [2.6.5.4 Infrastructure Layer](#2654-infrastructure-layer)
+      - [2.6.5.4. Infrastructure Layer](#2654-infrastructure-layer)
       - [2.6.5.5. Bounded Context Software Architecture Component Level Diagrams](#2655-bounded-context-software-architecture-component-level-diagrams)
       - [2.6.5.6. Bounded Context Software Architecture Code Level Diagrams](#2656-bounded-context-software-architecture-code-level-diagrams)
         - [2.6.5.6.1. Bounded Context Domain Layer Class Diagrams](#26561-bounded-context-domain-layer-class-diagrams)
@@ -360,7 +392,7 @@ La Imagen 10 muestra el resumen de actividad (Pulse) del repositorio durante el 
       - [2.6.6.1. Domain Layer](#2661-domain-layer)
       - [2.6.6.2. Interface Layer](#2662-interface-layer)
       - [2.6.6.3. Application Layer](#2663-application-layer)
-      - [2.6.6.4 Infrastructure Layer](#2664-infrastructure-layer)
+      - [2.6.6.4. Infrastructure Layer](#2664-infrastructure-layer)
       - [2.6.6.5. Bounded Context Software Architecture Component Level Diagrams](#2665-bounded-context-software-architecture-component-level-diagrams)
       - [2.6.6.6. Bounded Context Software Architecture Code Level Diagrams](#2666-bounded-context-software-architecture-code-level-diagrams)
         - [2.6.6.6.1. Bounded Context Domain Layer Class Diagrams](#26661-bounded-context-domain-layer-class-diagrams)
@@ -412,15 +444,25 @@ La Imagen 10 muestra el resumen de actividad (Pulse) del repositorio durante el 
       - [4.2.2.7. Services Documentation Evidence for Sprint Review](#4227-services-documentation-evidence-for-sprint-review)
       - [4.2.2.8. Software Deployment Evidence for Sprint Review](#4228-software-deployment-evidence-for-sprint-review)
       - [4.2.2.9. Team Collaboration Insights during Sprint](#4229-team-collaboration-insights-during-sprint)
+    - [4.2.3. Sprint 3](#423-sprint-3)
+      - [4.2.3.1. Sprint Planning 3](#4231-sprint-planning-3)
+      - [4.2.3.2. Aspect Leaders and Collaborators](#4232-aspect-leaders-and-collaborators)
+      - [4.2.3.3. Sprint Backlog 3](#4233-sprint-backlog-3)
+      - [4.2.3.4. Development Evidence for Sprint Review](#4234-development-evidence-for-sprint-review)
+      - [4.2.3.5. Testing Suite Evidence for Sprint Review](#4235-testing-suite-evidence-for-sprint-review)
+      - [4.2.3.6. Execution Evidence for Sprint Review](#4236-execution-evidence-for-sprint-review)
+      - [4.2.3.7. Services Documentation Evidence for Sprint Review](#4237-services-documentation-evidence-for-sprint-review)
+      - [4.2.3.8. Software Deployment Evidence for Sprint Review](#4238-software-deployment-evidence-for-sprint-review)
+      - [4.2.3.9. Team Collaboration Insights during Sprint](#4239-team-collaboration-insights-during-sprint)
   - [4.3. Validation Interviews](#43-validation-interviews)
     - [4.3.1. Diseño de Entrevistas](#431-diseño-de-entrevistas)
     - [4.3.2. Registro de Entrevistas](#432-registro-de-entrevistas)
     - [4.3.3. Evaluaciones según heurísticas](#433-evaluaciones-según-heurísticas)
 - [Conclusiones](#conclusiones)
-  - [Conclusiones y Recomendaciones](#conclusiones-y-recomendaciones)
+  - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
   - [Video App Validation](#video-app-validation)
-  - [Video About The Product](#video-about-the-product)
-  - [Video About The Team](#video-about-the-team)
+  - [Video About the product](#video-about-the-product)
+  - [Video About the team](#video-about-the-team)
 - [Glosario](#glosario)
 - [Bibliografía](#bibliografía)
 - [Anexos](#anexos)
@@ -458,6 +500,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <u>AV2</u><br>
             Aprendí Flutter y Dart y los contrasté con Jetpack Compose: agilizan el desarrollo multiplataforma con un solo código, aunque dependen de plugins para acceder a funciones nativas. Además, desplegué el backend de la solución y actualicé los mock-ups de la aplicación.
             <br><br>
+            <u>TB2</u><br>
+            <br><br>
             <b>Gallardo Morales, Carla Alejandra</b><br>
             <u>AV1</u><br>
             Aprendí y apliqué técnicas de UX Research (User Personas y User Journey Mapping) a partir del análisis de entrevistas, e incorporé prácticas ágiles al estructurar el Product Backlog priorizado.
@@ -467,6 +511,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <br><br>
             <u>AV2</u><br>
             Asimilé Flutter partiendo de lo aprendido en Android: sus widgets facilitan componer pantallas, aunque el anidamiento excesivo complica la lectura del código. Además, participé en el desarrollo del sitio web y planifiqué el Sprint 2 incorporando las lecciones del primer sprint.
+            <br><br>
+            <u>TB2</u><br>
             <br><br>
             <b>García Paredes, Victor Manuel</b><br>
             <u>AV1</u><br>
@@ -478,6 +524,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <u>AV2</u><br>
             Aprendí a distribuir la aplicación Android con Firebase App Distribution, que agiliza la entrega a usuarios de prueba aunque genera dependencia del servicio, y desplegué el backend en Azure. Validé la aplicación con una adulta mayor para obtener evidencia de su uso real y apliqué Flutter y Dart en la aplicación del familiar, donde desarrollé la sección de Alertas: la lista y el detalle de las alertas, el aviso de alertas pendientes en la barra de navegación y la acción de llamar al adulto mayor.
             <br><br>
+            <u>TB2</u><br>
+            <br><br>
             <b>Salinas Guzman, Brianna Cristina</b><br>
             <u>AV1</u><br>
             Incorporé el modelo C4 para documentar la arquitectura por niveles de abstracción, y apliqué técnicas de investigación en el análisis competitivo y en la problemática sustentada con fuentes.
@@ -487,6 +535,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <br><br>
             <u>AV2</u><br>
             Aprendí Flutter comparándolo con el desarrollo nativo en Android, identificando lo que se gana en reutilización de código y los ajustes que exige cada plataforma. Además, en el video del producto apliqué técnicas de comunicación para explicar su propuesta de valor a usuarios no técnicos.
+            <br><br>
+            <u>TB2</u><br>
             <br><br>
             <b>Sandoval Aiquipa, Kelber Yamir</b><br>
             <u>AV1</u><br>
@@ -498,6 +548,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <u>AV2</u><br>
             Apliqué técnicas de validación con usuarios que revelaron problemas de uso no visibles durante el desarrollo, y aprendí Flutter mientras participaba en el desarrollo del sitio web. Además, planifiqué el Sprint 2 junto al equipo con base en los resultados del primero.
             <br><br>
+            <u>TB2</u><br>
+            <br><br>
         </td>
         <td>
             <u>AV1</u><br>
@@ -505,7 +557,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <u>TB1</u><br>
             En este entregable el equipo pasó de la documentación a la implementación: aprendimos Kotlin y Jetpack Compose para la aplicación Android, desarrollamos la plataforma y el sitio web, y adoptamos prácticas de ingeniería como GitFlow, guías de estilo, configuración de despliegue y Scrum. Las entrevistas de validación y la implementación nos permitieron corregir los artefactos de diseño del AV1 con base en lo aprendido. <br><br>
             <u>AV2</u><br>
-            En este entregable el equipo adoptó Flutter y lo comparó con el desarrollo nativo en Android, lo que nos permitió reconocer cuándo conviene cada enfoque. Además, aprendimos a desplegar el backend y a distribuir la aplicación con Firebase, y validamos el producto con usuarios reales, combinando el conocimiento técnico con métodos de investigación y con la comunicación del producto mediante videos.
+            En este entregable el equipo adoptó Flutter y lo comparó con el desarrollo nativo en Android, lo que nos permitió reconocer cuándo conviene cada enfoque. Además, aprendimos a desplegar el backend y a distribuir la aplicación con Firebase, y validamos el producto con usuarios reales, combinando el conocimiento técnico con métodos de investigación y con la comunicación del producto mediante videos. <br><br>
+            <u>TB2</u><br>
         </td>
     </tr>
       <tr>
@@ -521,6 +574,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <u>AV2</u><br>
             Desplegar el backend me enseñó que la arquitectura también debe contemplar cómo opera la solución en producción; como siguiente paso de mi plan, aplicaré Clean Architecture en la app Flutter y aprenderé a contenerizar servicios.
             <br><br>
+            <u>TB2</u><br>
+            <br><br>
             <b>Gallardo Morales, Carla Alejandra</b><br>
             <u>AV1</u><br>
             Reconozco que necesito fortalecer la investigación de usuarios y la gestión de producto; mi plan es seguir formándome en UX Research y validar mis supuestos con usuarios reales en cada entregable.
@@ -530,6 +585,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <br><br>
             <u>AV2</u><br>
             Conducir el Sprint 2 me acercó al rol de gestión de producto; mi siguiente paso es aprender métricas ágiles, como la velocidad del equipo, para planificar los próximos sprints con más precisión.
+            <br><br>
+            <u>TB2</u><br>
             <br><br>
             <b>García Paredes, Victor Manuel</b><br>
             <u>AV1</u><br>
@@ -541,6 +598,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <u>AV2</u><br>
             Distribuir la app con Firebase fue un avance concreto en mi formación en operación de software; lo siguiente en mi plan es automatizar la compilación y la distribución de la aplicación con integración continua.
             <br><br>
+            <u>TB2</u><br>
+            <br><br>
             <b>Salinas Guzman, Brianna Cristina</b><br>
             <u>AV1</u><br>
             Identifico la arquitectura de software y la infraestructura en la nube como mi área de crecimiento; mi plan es formarme en servicios cloud y documentación arquitectónica.
@@ -550,6 +609,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <br><br>
             <u>AV2</u><br>
             Trabajar con dos tecnologías móviles en paralelo reforzó mi interés en diseñar soluciones multiplataforma; mi siguiente paso es aprender arquitecturas para aplicarlo en Flutter.
+            <br><br>
+            <u>TB2</u><br>
             <br><br>
             <b>Sandoval Aiquipa, Kelber Yamir</b><br>
             <u>AV1</u><br>
@@ -561,6 +622,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <u>AV2</u><br>
             Validar la app con usuarios me mostró el valor de tomar decisiones con evidencia de uso real; por eso, incorporo a mi plan de formación en backend el aprendizaje de pruebas de usabilidad para aplicarlas.
             <br><br>
+            <u>TB2</u><br>
+            <br><br>
         </td>
         <td>
             <u>AV1</u><br>
@@ -568,10 +631,13 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <u>TB1</u><br>
             El paso al desarrollo reveló necesidades que no eran visibles en el AV1, como dominar un nuevo lenguaje y las prácticas de despliegue. Cada integrante ajustó su plan de crecimiento según lo que este entregable le exigió, y como equipo reconocemos que la tecnología del curso cambiará en cada etapa, por lo que seguir aprendiendo de forma continua será indispensable para los siguientes entregables. <br><br>
             <u>AV2</u><br>
-            El paso de Kotlin a Flutter confirmó que cada etapa del proyecto exige dominar una tecnología nueva en poco tiempo, y que lo aprendido en una etapa sirve de base para la siguiente. Cada integrante avanzó un paso concreto en su plan de crecimiento y definió el siguiente, sosteniendo el aprendizaje permanente como una práctica continua del equipo.
+            El paso de Kotlin a Flutter confirmó que cada etapa del proyecto exige dominar una tecnología nueva en poco tiempo, y que lo aprendido en una etapa sirve de base para la siguiente. Cada integrante avanzó un paso concreto en su plan de crecimiento y definió el siguiente, sosteniendo el aprendizaje permanente como una práctica continua del equipo. <br><br>
+            <u>TB2</u><br>
         </td>
     </tr>
 </table>
+
+<p align="center"><i>Tabla 2. Acciones realizadas y enunciados de conclusión del Student Outcome.</i></p>
 
 <div style="page-break-after: always;"></div>
 
@@ -639,15 +705,15 @@ VitalCare nace para sanar esta desconexión apostando por tecnología que acompa
 
 El corazón de Serenia es que cada interacción se sienta como una charla genuina y no como un chequeo médico. Incluye preguntas ligeras, un espacio para grabar anécdotas y alertas familiares que solo suenan cuando de verdad hacen falta. Queremos devolver la naturalidad al cuidado a distancia: dándole tranquilidad a la familia y respetando siempre la autonomía del adulto mayor.
 
-## Misión
+#### Misión
 
 Dar a los adultos mayores que viven solos una forma simple y natural de comunicar su día a día, y a sus familias, la tranquilidad de saber cómo están. Reducimos la ansiedad de la distancia conectándolos desde el afecto, sin caer en el monitoreo invasivo.
 
-## Visión
+#### Visión
 
 Ser la plataforma de compañía digital que transforme cómo las familias de Latinoamérica se cuidan a distancia. Queremos fortalecer el vínculo emocional por encima del reporte clínico, logrando que ningún adulto mayor enfrente la soledad en silencio.
 
-## Valores
+#### Valores
 
 - **Cercanía:** <br>
   Diseñamos cada interacción con un lenguaje cálido y humano. Cuidar no debe sentirse como una obligación ni leerse como un historial médico.
@@ -753,6 +819,8 @@ Ser la plataforma de compañía digital que transforme cómo las familias de Lat
   </tr>
 </table>
 
+<p align="center"><i>Tabla 3. Perfiles de los integrantes del equipo.</i></p>
+
 <br>
 
 ## 1.2. Solution Profile
@@ -767,27 +835,27 @@ El diferenciador central de Serenia frente a otras soluciones de monitoreo es su
 
 ### 1.2.1. Antecedentes y problemática
 
-## The 5W's y 2H's
+#### The 5W's y 2H's
 
-### Who (¿Quién?)
+**Who (¿Quién?)**
 
 Los afectados son, por un lado, los adultos mayores que viven solos (sin convivir con hijos o familiares) y, por otro, sus familiares directos que residen en otra vivienda o ciudad y que ejercen un rol de cuidado a distancia.
 
-### What (¿Qué?)
+**What (¿Qué?)**
 
 Existe una desconexión de cuidado entre ambas partes: los familiares viven en un estado constante de incertidumbre sobre el bienestar del adulto mayor, mientras que el adulto mayor tiende a ocultar cuando tuvo un mal día, un malestar o un momento de soledad, para no "molestar" a la familia. El resultado es que ambas partes terminan cuidándose a medias, sin un canal simple y natural para comunicar y monitorear el bienestar diario.
 
-### Where (¿Dónde?)
+**Where (¿Dónde?)**
 
 El problema se ubica principalmente en hogares peruanos donde el adulto mayor vive de manera unipersonal (solo), mientras que los familiares a cargo residen en otro hogar, distrito o ciudad, lo que impide la supervisión presencial cotidiana.
 
-### When (¿Cuándo?)
+**When (¿Cuándo?)**
 
 Es un problema de naturaleza diaria y recurrente, no puntual: la incertidumbre y las llamadas por ansiedad ocurren todos los días, y se agrava progresivamente a medida que crece la proporción de adultos mayores que viven solos.
 
-### Why (¿Por qué?)
+**Why (¿Por qué?)**
 
-Según la Agencia Andina (2025), citando datos del Instituto Nacional de Estadística e Informática (INEI), en Lima Metropolitana el 25,3% de los hogares jefaturados por adultos mayores (60 años a más) son unipersonales (es decir, compuestos únicamente por la persona mayor), cifra que aumentó 2,3 puntos porcentuales respecto al mismo periodo del año anterior (Andina, 2025). Esta tendencia se ha mantenido creciente: según cifras más recientes del INEI correspondientes al tercer trimestre de 2025, reportadas por Infobae (2025), a nivel nacional el 26,9% de los hogares con jefatura de una persona adulta mayor ya son unipersonales, frente al 24,5% registrado dos años antes (Infobae, 2025). Esta creciente proporción de adultos mayores que viven solos explica por qué los familiares terminan llamando todos los días por ansiedad (no porque haya pasado algo puntual) y por qué el adulto mayor evita reportar molestias por no sentirse una carga. No existe hoy un canal intermedio entre "no comunicarse" y "llamar todos los días" que permita transmitir bienestar de forma ligera, sin fricción y sin depender de una llamada telefónica. La literatura reciente coincide con este diagnóstico: quienes viven solos tienen menos acceso inmediato a cuidadores informales y pueden depender más del apoyo tecnológico para mantener su seguridad, su independencia y su conexión social (Xu et al., 2026). La Imagen 11 muestra la distribución de estos hogares según su área de residencia y el sexo de la persona que los encabeza.
+Según la Agencia Andina (2025), citando datos del Instituto Nacional de Estadística e Informática (INEI), en Lima Metropolitana el 25,3% de los hogares jefaturados por adultos mayores (60 años a más) son unipersonales (es decir, compuestos únicamente por la persona mayor), cifra que aumentó 2,3 puntos porcentuales respecto al mismo periodo del año anterior (Agencia Andina, 2025). Esta tendencia se ha mantenido creciente: según cifras más recientes del INEI correspondientes al tercer trimestre de 2025, reportadas por Infobae (2025), a nivel nacional el 26,9% de los hogares con jefatura de una persona adulta mayor ya son unipersonales, frente al 24,5% registrado dos años antes (Infobae, 2025). Esta creciente proporción de adultos mayores que viven solos explica por qué los familiares terminan llamando todos los días por ansiedad (no porque haya pasado algo puntual) y por qué el adulto mayor evita reportar molestias por no sentirse una carga. No existe hoy un canal intermedio entre "no comunicarse" y "llamar todos los días" que permita transmitir bienestar de forma ligera, sin fricción y sin depender de una llamada telefónica. La literatura reciente coincide con este diagnóstico: quienes viven solos tienen menos acceso inmediato a cuidadores informales y pueden depender más del apoyo tecnológico para mantener su seguridad, su independencia y su conexión social (Xu et al., 2026). La Imagen 11 muestra la distribución de estos hogares según su área de residencia y el sexo de la persona que los encabeza.
 
 <br>
 <p align="center">
@@ -795,14 +863,14 @@ Según la Agencia Andina (2025), citando datos del Instituto Nacional de Estadí
 </p>
 <p align="center"><i>Imagen 11. Hogares jefaturados por adultos mayores, según área de residencia y sexo. Tomado de <em>Informe Técnico: Situación de la Población Adulta Mayor</em>, por Instituto Nacional de Estadística e Informática [INEI], 2025, p. 3 (https://m.inei.gob.pe/media/MenuRecursivo/boletines/informe-tecnico_adultomayor.pdf).</i></p>
 
-### How (¿Cómo?)
+**How (¿Cómo?)**
 
 Se propone Serenia, una solución compuesta por dos aplicaciones móviles conectadas: una dirigida al adulto mayor y otra dirigida al familiar a distancia. La app del adulto mayor inicia proactivamente un check-in diario de un solo toque con preguntas variables y ligeras (no solo "¿cómo estás?"), ofrece un espacio opcional de "cuéntame algo" (mensajes de audio cortos), recordatorios de contacto social, control sobre su propia sensibilidad, un modo simplificado y un botón de auxilio siempre visible. La app del familiar ofrece un panel de estado diario, alertas solo ante señales fuera de lo habitual, sugerencias suaves de acción, registro de pequeñas victorias, coordinación entre varios familiares y notas compartidas. El diferenciador central es que la propuesta busca sentirse como compañía con respaldo y no como una herramienta de vigilancia o monitoreo clínico.
 
 
-### How much (¿Cuánto?)
+**How much (¿Cuánto?)**
 
-El costo de no resolver este problema no es solo emocional, sino también económico y de salud mental para quienes ejercen el rol de cuidado a distancia: el Banco Interamericano de Desarrollo (BID, 2024), en una encuesta aplicada en 25 países de América Latina y el Caribe, encontró que el 31% de los cuidadores no remunerados de personas mayores reporta síntomas de depresión y que el 44% ha tenido que dejar su empleo para poder cuidar (Banco Interamericano de Desarrollo [BID], 2024). Esto evidencia que, sin una herramienta que aligere la carga de supervisión constante, el desgaste recae de forma directa sobre la salud mental y la estabilidad laboral del familiar cuidador. Para el AV1, el alcance se limita al análisis del problema, la propuesta de valor y el diseño de la solución (sin desarrollo de código todavía), enfocado en las dos aplicaciones descritas: la app nativa para el adulto mayor y la app cross-platform para el familiar.
+El costo de no resolver este problema no es solo emocional, sino también económico y de salud mental para quienes ejercen el rol de cuidado a distancia: el Banco Interamericano de Desarrollo (BID, 2024), en una encuesta aplicada en 25 países de América Latina y el Caribe, encontró que el 31% de los cuidadores no remunerados de personas mayores reporta síntomas de depresión y que el 44% ha tenido que dejar su empleo para poder cuidar (BID, 2024). Esto evidencia que, sin una herramienta que aligere la carga de supervisión constante, el desgaste recae de forma directa sobre la salud mental y la estabilidad laboral del familiar cuidador. Para el AV1, el alcance se limita al análisis del problema, la propuesta de valor y el diseño de la solución (sin desarrollo de código todavía), enfocado en las dos aplicaciones descritas: la app nativa para el adulto mayor y la app cross-platform para el familiar.
 
 ### 1.2.2. Lean UX Process
 
@@ -876,17 +944,17 @@ URL del archivo en Figma: https://www.figma.com/design/MtWwz8GxmrY0eR7eyc2UC0/Le
 
 Serenia conecta a dos perfiles de usuarios clave, definidos a partir del problema que resolvemos y respaldados por la realidad demográfica peruana.
 
-#### Segmento 1: Adultos mayores que viven solos
+### Segmento 1: Adultos mayores que viven solos
 
 - **Perfil:** Personas de 60 años a más, residentes en zonas urbanas del Perú, que viven solas y cuentan con un teléfono celular.
 
 - **Sustento:** Aunque se suele pensar que la tecnología es una barrera, las cifras dicen lo contrario. En este grupo etario, el uso de celular llega al 97,7%, y la penetración de internet en áreas urbanas alcanza el 56,8% (INEI, 2025b). Además, el 25,3% de los hogares limeños con jefatura adulta mayor son unipersonales (INEI, 2025a). Esto confirma un escenario claro: existe un grupo numeroso de adultos mayores viviendo sin compañía permanente, pero que ya tienen en sus manos el dispositivo necesario para aprovechar una interacción sencilla, de un solo toque, como la que propone Serenia.
 
-#### Segmento 2: Familiares a distancia
+### Segmento 2: Familiares a distancia
 
 - **Perfil:** Hijos, hijas o parientes cercanos de 25 a 59 años que no conviven con el adulto mayor (ya sea por migración a otra ciudad o por vivir en distritos distintos) y buscan saber de ellos sin recurrir a llamadas constantes.
 
-- **Sustento:** Lima concentra el 45,4% de los migrantes internos del país por motivos laborales o educativos (Carrasco Freitas, 2026), evidenciando una alta proporción de familias separadas geográficamente. Para acortar esta distancia, la tecnología es el puente ideal: el 95,4% de hogares peruanos ya cuenta con un smartphone (OSIPTEL, 2026), con una adopción que bordea el 95% en los adultos jóvenes y de mediana edad. Así, este segmento combina perfectamente la necesidad emocional de estar presentes con la fluidez tecnológica para integrar la app en su rutina diaria.
+- **Sustento:** Lima concentra el 45,4% de los migrantes internos del país por motivos laborales o educativos (Carrasco Freitas, 2026), evidenciando una alta proporción de familias separadas geográficamente. Para acortar esta distancia, la tecnología es el puente ideal: el 95,4% de hogares peruanos ya cuenta con un smartphone (Organismo Supervisor de Inversión Privada en Telecomunicaciones [OSIPTEL], 2026), con una adopción que bordea el 95% en los adultos jóvenes y de mediana edad. Así, este segmento combina perfectamente la necesidad emocional de estar presentes con la fluidez tecnológica para integrar la app en su rutina diaria.
 
 <br>
 
@@ -1006,7 +1074,7 @@ Esta sección tiene como objetivo profundizar en el conocimiento de los competid
   </tr>
   <tr>
     <td><b>Oportunidades</b></td>
-    <td>Mercado peruano/latinoamericano de cuidado de adultos mayores aún sin un jugador digital dominante enfocado en el vínculo emocional; posibles alianzas con clínicas geriátricas o EPS locales; creciente proporción de adultos mayores viviendo solos (Andina, 2025) amplía el mercado objetivo.</td>
+    <td>Mercado peruano/latinoamericano de cuidado de adultos mayores aún sin un jugador digital dominante enfocado en el vínculo emocional; posibles alianzas con clínicas geriátricas o EPS locales; creciente proporción de adultos mayores viviendo solos (Agencia Andina, 2025) amplía el mercado objetivo.</td>
     <td>Creciente población de adultos mayores viviendo solos en EE. UU. que busca alternativas económicas a sistemas de monitoreo costosos; posible expansión internacional de su modelo freemium.</td>
     <td>Creciente número de cuidadores a distancia que necesitan centralizar información dispersa entre correos y documentos; posible expansión a mercados donde no existe una app equivalente.</td>
     <td>Expansión de coberturas de seguros de salud (Medicare Advantage y similares) que incluyan beneficios de compañía; crecimiento general de la tendencia de "aging in place".</td>
@@ -1019,6 +1087,8 @@ Esta sección tiene como objetivo profundizar en el conocimiento de los competid
     <td>Dependencia total de contratos B2B con aseguradoras y empleadores (si se cancelan, se pierde el canal de acceso); competencia de otras plataformas de cuidado tipo gig.</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 4. Análisis competitivo de Serenia frente a sus competidores.</i></p>
 
 <br>
 
@@ -1034,7 +1104,7 @@ A partir del análisis competitivo y el FODA desarrollado, se plantean las sigui
   <tr>
     <td width="25%"><b>Fortalezas + Oportunidades (FO)</b><br/>Usar las fortalezas propias para capitalizar oportunidades del entorno</td>
     <td>
-      Aprovechar el lenguaje cercano y no clínico de Serenia, junto con su bajo costo de entrada (no requiere comprar hardware ni pagar planes B2B), para capturar el mercado peruano y latinoamericano que Snug Safety, Caring Village y Papa aún no atienden, ya que las tres soluciones están diseñadas y comercializadas principalmente para EE. UU. Esta ventana se refuerza con la creciente proporción de adultos mayores que viven solos en Lima Metropolitana (Andina, 2025), lo que amplía el mercado objetivo antes de que un jugador extranjero localice su oferta.
+      Aprovechar el lenguaje cercano y no clínico de Serenia, junto con su bajo costo de entrada (no requiere comprar hardware ni pagar planes B2B), para capturar el mercado peruano y latinoamericano que Snug Safety, Caring Village y Papa aún no atienden, ya que las tres soluciones están diseñadas y comercializadas principalmente para EE. UU. Esta ventana se refuerza con la creciente proporción de adultos mayores que viven solos en Lima Metropolitana (Agencia Andina, 2025), lo que amplía el mercado objetivo antes de que un jugador extranjero localice su oferta.
     </td>
   </tr>
   <tr>
@@ -1056,6 +1126,8 @@ A partir del análisis competitivo y el FODA desarrollado, se plantean las sigui
     </td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 5. Estrategias y tácticas frente a competidores.</i></p>
 
 <br>
 
@@ -1134,6 +1206,8 @@ Para cada segmento se registraron entre 3 y 5 entrevistas. Todas las entrevistas
   <tr><td><b>URL del video</b></td><td><i> <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202414970_upc_edu_pe/IQCGnQ62jYHXR64Bx3zDMu5VAS2WHslQx9PQog9g6PNzP0o?e=xnrkLf&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Enlace de entrevistas</a></i></td></tr>
 </table>
 
+<p align="center"><i>Tabla 6. Datos de la entrevista de descubrimiento con Yrma Huamán Jiménez.</i></p>
+
 **Resumen:**
 
 </div>
@@ -1160,6 +1234,8 @@ Yrma vive sola hace 6 años en Tarapoto, desde que sus dos hijas (abogada y admi
   <tr><td><b>Timing en el video</b></td><td><i>08:34</i></td></tr>
   <tr><td><b>URL del video</b></td><td><i> <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202414970_upc_edu_pe/IQCGnQ62jYHXR64Bx3zDMu5VAS2WHslQx9PQog9g6PNzP0o?e=xnrkLf&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Enlace de entrevistas</a></i></td></tr>
 </table>
+
+<p align="center"><i>Tabla 7. Datos de la entrevista de descubrimiento con Yolanda Bardalez Hernandez vda. de Gallardo.</i></p>
 
 **Resumen:**
 
@@ -1192,6 +1268,8 @@ Además, menciona que en muchas ocasiones prefiere no comunicar ciertos problema
   <tr><td><b>URL del video</b></td><td><i> <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202414970_upc_edu_pe/IQCGnQ62jYHXR64Bx3zDMu5VAS2WHslQx9PQog9g6PNzP0o?e=xnrkLf&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Enlace de entrevistas</a></i></td></tr>
 </table>
 
+<p align="center"><i>Tabla 8. Datos de la entrevista de descubrimiento con Eva Martinez Torres.</i></p>
+
 **Resumen:**
 
 </div>
@@ -1221,6 +1299,8 @@ Eva Martínez Torres tiene 67 años y reside en el distrito de Chanchamayo, prov
   <tr><td><b>Timing en el video</b></td><td><i>20:22</i></td></tr>
   <tr><td><b>URL del video</b></td><td><i> <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202414970_upc_edu_pe/IQCGnQ62jYHXR64Bx3zDMu5VAS2WHslQx9PQog9g6PNzP0o?e=xnrkLf&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Enlace de entrevistas</a></i></td></tr>
 </table>
+
+<p align="center"><i>Tabla 9. Datos de la entrevista de descubrimiento con Isabel Maria del Carmen Morales Reyna.</i></p>
 
 **Resumen:**
 
@@ -1252,6 +1332,8 @@ Isabel nos comentó que nunca ha utilizado una aplicación enfocada en salud o b
   <tr><td><b>URL del video</b></td><td><i> <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202414970_upc_edu_pe/IQCGnQ62jYHXR64Bx3zDMu5VAS2WHslQx9PQog9g6PNzP0o?e=xnrkLf&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Enlace de entrevistas</a></i></td></tr>
 </table>
 
+<p align="center"><i>Tabla 10. Datos de la entrevista de descubrimiento con Enrique Isaias Guzmán Miranda.</i></p>
+
 **Resumen:**
 
 </div>
@@ -1278,6 +1360,8 @@ Enrique Guzmán Miranda es un adulto mayor jubilado que actualmente continúa re
   <tr><td><b>Timing en el video</b></td><td><i>42:33</i></td></tr>
   <tr><td><b>URL del video</b></td><td><i> <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202414970_upc_edu_pe/IQCGnQ62jYHXR64Bx3zDMu5VAS2WHslQx9PQog9g6PNzP0o?e=xnrkLf&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Enlace de entrevistas</a></i></td></tr>
 </table>
+
+<p align="center"><i>Tabla 11. Datos de la entrevista de descubrimiento con José Cámara.</i></p>
 
 **Resumen:**
 
@@ -1307,6 +1391,8 @@ José es un joven soltero que reside con su padre y dos hermanos menores. Su rut
   <tr><td><b>URL del video</b></td><td><i> <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202414970_upc_edu_pe/IQCGnQ62jYHXR64Bx3zDMu5VAS2WHslQx9PQog9g6PNzP0o?e=xnrkLf&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Enlace de entrevistas</a></i></td></tr>
 </table>
 
+<p align="center"><i>Tabla 12. Datos de la entrevista de descubrimiento con Kevin.</i></p>
+
 **Resumen:**
 
 </div>
@@ -1321,7 +1407,7 @@ Kevin está comprometido y vive con su novia y su hijo recién nacido. Trabaja c
 
 A partir de las tres entrevistas realizadas a adultos mayores que viven solos, se identificaron características comunes relacionadas con su situación familiar, rutina diaria, comunicación con sus familiares y uso de tecnología. Estos aspectos permiten reconocer patrones importantes para la construcción del arquetipo del segmento.
 
-#### Características objetivas
+**Características objetivas**
 
 | Característica | Resultado | Porcentaje |
 |---|---:|---:|
@@ -1333,13 +1419,15 @@ A partir de las tres entrevistas realizadas a adultos mayores que viven solos, s
 | Realizan actividades del hogar | 3 de 3 entrevistadas | 100 % |
 | Presentan dificultades ocasionales con el uso del celular | 3 de 3 entrevistadas | 100 % |
 
+<p align="center"><i>Tabla 13. Características objetivas de los entrevistados del segmento 1 (adultos mayores que viven solos).</i></p>
+
 Las tres entrevistadas viven solas, aunque mantienen algún nivel de contacto con sus familiares. Yrma vive sola desde hace 6 años, Yolanda desde hace 13 años y Eva desde hace 16 años. A pesar de esta situación, las tres mantienen comunicación con sus hijos o familiares mediante llamadas, WhatsApp o mensajes.
 
 En cuanto a su rutina, las entrevistadas realizan principalmente actividades relacionadas con el hogar, como cocinar, limpiar y realizar compras. Eva, además, realiza ocasionalmente trabajos de costura y sale para reunirse con sus amigas, mientras que Yolanda suele recibir la visita de sus nietos y salir cuando sus familiares la invitan.
 
 Respecto al uso de tecnología, las tres cuentan con un celular táctil y utilizan WhatsApp como uno de sus principales medios de comunicación. También utilizan otras aplicaciones como Facebook, Messenger, YouTube y TikTok. Sin embargo, las tres mencionan dificultades cuando se enfrentan a funciones nuevas, problemas de rendimiento o situaciones que no saben resolver por sí mismas.
 
-#### Características subjetivas
+**Características subjetivas**
 
 Uno de los patrones más importantes encontrados es el temor a molestar o preocupar a sus familiares. En las tres entrevistas aparece, aunque con diferentes matices, la tendencia a intentar resolver los problemas por cuenta propia antes de comunicarlos.
 
@@ -1351,7 +1439,7 @@ Otro aspecto común es la necesidad de sentirse acompañadas y mantener el vínc
 
 Finalmente, existe una dificultad tecnológica recurrente. Las entrevistadas utilizan el celular para comunicarse y entretenerse, pero no siempre se sienten seguras utilizando nuevas funciones. Yrma menciona que el celular puede trabarse y que evita llamar para no interrumpir a sus hijas, Yolanda necesita pedir ayuda cuando no sabe utilizar alguna función, y Eva señala como molestia la lentitud ocasional de algunas aplicaciones.
 
-#### Principales patrones identificados
+**Principales patrones identificados**
 
 | Patrón identificado | Entrevistas relacionadas | Porcentaje |
 |---|---|---:|
@@ -1362,11 +1450,15 @@ Finalmente, existe una dificultad tecnológica recurrente. Las entrevistadas uti
 | Evita comunicar algunos problemas para no molestar | Yrma, Yolanda, Eva | 100 % |
 | Busca mantener una relación cercana con su familia | Yrma, Yolanda, Eva | 100 % |
 
+<p align="center"><i>Tabla 14. Principales patrones identificados en las entrevistas del segmento 1.</i></p>
+
 #### Segmento 2: Familiares a distancia
 
 A partir de las cuatro entrevistas realizadas a familiares de adultos mayores que viven separados de ellos, se identificaron características comunes relacionadas con la distancia, la preocupación por el bienestar del adulto mayor, la comunicación familiar y la necesidad de contar con información sobre su estado sin invadir su privacidad. Estos aspectos permiten reconocer patrones relevantes para la construcción del arquetipo del segmento.
 
-#### Características objetivas
+El segmento se definió para familiares de 25 a 59 años. Tres de los cuatro entrevistados están fuera de ese rango: Isabel (60 años) y Enrique (74 años), que acompañan a un padre de 89 y a una madre de 96 años, y José (20 años), que acompaña a su abuela. Se incluyeron porque cumplen el mismo rol de acompañamiento a distancia que define al segmento, y sus respuestas coinciden con las de Kevin (27 años) en los patrones principales del análisis. Además, representan dos casos que Serenia también atiende: el hijo que también es adulto mayor y cuida a un padre de edad avanzada, y el nieto joven que asume parte del cuidado.
+
+**Características objetivas**
 
 | Característica | Resultado | Porcentaje |
 |---|---:|---:|
@@ -1378,13 +1470,15 @@ A partir de las cuatro entrevistas realizadas a familiares de adultos mayores qu
 | Consideran útil recibir información sobre el estado del adulto mayor a distancia | 4 de 4 entrevistados | 100 % |
 | Presentan preocupación por la privacidad o sensación de vigilancia | 2 de 4 entrevistados | 50 % |
 
+<p align="center"><i>Tabla 15. Características objetivas de los entrevistados del segmento 2 (familiares a distancia).</i></p>
+
 Los cuatro entrevistados tienen un familiar adulto mayor que vive separado de ellos. Isabel tiene un padre de 89 años que vive solo, Enrique tiene una madre de 96 años, José tiene una abuela con quien dejó de convivir hace aproximadamente cuatro años y Kevin tiene un padre que vive solo en otra provincia desde hace casi diez años.
 
 A pesar de la distancia, todos mantienen algún tipo de comunicación con el adulto mayor. WhatsApp y las llamadas telefónicas son los principales medios utilizados. Sin embargo, la frecuencia y facilidad de comunicación varían según la situación de cada familia. Por ejemplo, José intenta llamar diariamente a su abuela antes de entrar a trabajar, mientras que Kevin se comunica con su padre principalmente mediante WhatsApp y realiza llamadas durante los fines de semana.
 
 Un aspecto común es que la distancia dificulta conocer directamente cómo se encuentra el adulto mayor. Los cuatro entrevistados expresaron preocupación ante la posibilidad de que ocurra una emergencia, una caída o algún problema de salud cuando ellos no se encuentran cerca.
 
-#### Características subjetivas
+**Características subjetivas**
 
 La principal característica identificada en este segmento es la preocupación constante por el bienestar del adulto mayor. Los familiares quieren saber que la persona se encuentra bien, pero no siempre pueden visitarla o comunicarse con ella durante el día.
 
@@ -1398,7 +1492,7 @@ Asimismo, se identifica una preocupación por no invadir la privacidad del adult
 
 Finalmente, también aparece la necesidad de contar con una solución simple y accesible. Isabel señala que la aplicación debería ser fácil de utilizar y considerar la condición visual de su padre. José y Kevin también consideran importante que la interfaz no sea complicada para el adulto mayor, ya que esto podría generar rechazo o estrés.
 
-#### Principales patrones identificados
+**Principales patrones identificados**
 
 | Patrón identificado | Entrevistas relacionadas | Porcentaje |
 |---|---|---:|
@@ -1411,6 +1505,8 @@ Finalmente, también aparece la necesidad de contar con una solución simple y a
 | Considera importante una interfaz sencilla | Isabel, José, Kevin | 75 % |
 | Presenta problemas de coordinación con otros familiares | José, Kevin | 50 % |
 
+<p align="center"><i>Tabla 16. Principales patrones identificados en las entrevistas del segmento 2.</i></p>
+
 <br>
 
 ## 2.3. Needfinding
@@ -1418,14 +1514,14 @@ Finalmente, también aparece la necesidad de contar con una solución simple y a
 
 En esta sección se presentan los user personas construidos a partir del análisis de las entrevistas de los adultos mayores y sus familiares a distancia. Estos artefactos sintetizan patrones de comportamiento, necesidades, motivaciones y frustraciones identificadas durante la investigación, permitiendo representar de manera clara a los segmentos clave de nuestro proyecto. La Imagen 20 presenta el user persona del primer segmento y la Imagen 21, el del segundo.
 
-### Segmento 1 - Adultos mayores que viven solos
+#### Segmento 1 - Adultos mayores que viven solos
 
 <div align="center">
   <img src="assets/img/user-persona/jorge-lopez-seg1.png" alt="User persona - Adultos mayores que viven solos" width="700"/>
   <br/><i>Imagen 20. User Persona - Primer Segmento.</i>
 </div>
 
-### Segmento 2 - Familiares a distancia
+#### Segmento 2 - Familiares a distancia
 
 <div align="center">
   <img src="assets/img/user-persona/daniel-torres-seg2.png" alt="User persona- Familiares a distancia" width="700"/>
@@ -1451,6 +1547,8 @@ En esta sección se concentran las tareas principales que los User Personas debe
 | Ajustar su nivel de interacción (modo simplificado / sin preguntas hoy) | Occasionally | High |
 | Revisar recordatorios ligeros sobre rutinas (comidas, salidas) | Often | Medium |
 
+<p align="center"><i>Tabla 17. User Task Matrix del segmento 1: adultos mayores que viven solos.</i></p>
+
 <br>
 
 #### Segmento 2: Familiares a distancia
@@ -1463,6 +1561,8 @@ En esta sección se concentran las tareas principales que los User Personas debe
 | Coordinar turnos de llamadas o atención con otros familiares | Sometimes | Medium |
 | Registrar notas compartidas de contexto (ej. próximas citas médicas) | Occasionally | Medium |
 | Recibir sugerencias de acción o ver los refuerzos positivos del día | Often | Medium |
+
+<p align="center"><i>Tabla 18. User Task Matrix del segmento 2: familiares a distancia.</i></p>
 
 <br>
 
@@ -1480,7 +1580,7 @@ En esta sección se detallan los User Journey Maps en su versión "As-Is", uno p
 
 A continuación, se presentan los diagramas que resumen la situación actual de los usuarios: la Imagen 22 corresponde al primer segmento y la Imagen 23, al segundo.
 
-### Segmento 1 - Adultos mayores que viven solos
+#### Segmento 1 - Adultos mayores que viven solos
 
 <div align="center">
 
@@ -1490,7 +1590,7 @@ A continuación, se presentan los diagramas que resumen la situación actual de 
 </div>
 
 
-### Segmento 2 - Familiares a distancia
+#### Segmento 2 - Familiares a distancia
 
 <div align="center">
 
@@ -1507,7 +1607,7 @@ En esta sección, el equipo resume el proceso de elaboración de los *Empathy Ma
 
 A continuación, se presentan las capturas de los mapas resultantes elaborados en la herramienta indicada: la Imagen 24 corresponde al primer segmento y la Imagen 25, al segundo.
 
-### Segmento 1 - Adultos mayores que viven solos
+#### Segmento 1 - Adultos mayores que viven solos
 
 <div align="center">
 
@@ -1517,7 +1617,7 @@ A continuación, se presentan las capturas de los mapas resultantes elaborados e
 </div>
 
 
-### Segmento 2 - Familiares a distancia
+#### Segmento 2 - Familiares a distancia
 
 <div align="center">
 
@@ -1596,6 +1696,8 @@ A continuación, se presenta el glosario de términos del dominio del negocio ma
 | **Wellbeing Trend** (Tendencia de Bienestar) | Lectura de la evolución del estado de bienestar del adulto mayor a lo largo del tiempo, construida a partir del historial de check-ins, que permite al familiar identificar mejoras o retrocesos sostenidos. |
 | **Action Suggestion** (Sugerencia de Acción) | Recomendación que la aplicación entrega al familiar a partir de los patrones de bienestar detectados, orientada a motivarlo a tomar una acción concreta de acompañamiento hacia el adulto mayor. |
 
+<p align="center"><i>Tabla 19. Glosario de términos del Ubiquitous Language.</i></p>
+
 </div>
 
 <br>
@@ -1653,6 +1755,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
   </tr>
 </table>
 
+<p align="center"><i>Tabla 20. Epics de Serenia.</i></p>
+
 <br>
 
 <table>
@@ -1685,6 +1789,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
     <td colspan="4"><strong>Escenario 1: Registro exitoso</strong><br>- <strong>Dado que</strong> el usuario ingresa a la aplicación por primera vez<br>- <strong>Cuando</strong> completa el formulario de registro con datos válidos y lo confirma<br>- <strong>Entonces</strong> el sistema crea la cuenta<br>- <strong>Y</strong> habilita el acceso a la pantalla principal<br><br><strong>Escenario 2: Datos incompletos o inválidos</strong><br>- <strong>Dado que</strong> el usuario completa el formulario de registro<br>- <strong>Cuando</strong> intenta confirmarlo con campos obligatorios vacíos o con formato incorrecto<br>- <strong>Entonces</strong> el sistema rechaza el registro<br>- <strong>Y</strong> indica los campos que requieren corrección</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 21. User Story US01: Registro de cuenta de usuario.</i></p>
 
 <br>
 
@@ -1719,6 +1825,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
   </tr>
 </table>
 
+<p align="center"><i>Tabla 22. User Story US02: Vinculación familiar por código de invitación.</i></p>
+
 <br>
 
 <table>
@@ -1751,6 +1859,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
     <td colspan="4"><strong>Escenario 1: Check-in respondido</strong><br>- <strong>Dado que</strong> el sistema presenta la pregunta del check-in del día<br>- <strong>Cuando</strong> el usuario selecciona una de las respuestas disponibles<br>- <strong>Entonces</strong> el sistema registra la respuesta con su fecha y hora<br>- <strong>Y</strong> la pone a disposición de los familiares vinculados<br><br><strong>Escenario 2: Check-in no respondido</strong><br>- <strong>Dado que</strong> el sistema presentó la pregunta del check-in del día<br>- <strong>Cuando</strong> transcurre el tiempo límite a partir del horario configurado sin recibir respuesta<br>- <strong>Entonces</strong> el sistema marca el check-in del día como no respondido</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 23. User Story US03: Registro de respuesta del check-in diario.</i></p>
 
 <br>
 
@@ -1785,6 +1895,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
   </tr>
 </table>
 
+<p align="center"><i>Tabla 24. User Story US04: Notificación programada del check-in diario.</i></p>
+
 <br>
 
 <table>
@@ -1817,6 +1929,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
     <td colspan="4"><strong>Escenario 1: Horario actualizado</strong><br>- <strong>Dado que</strong> el usuario accede a la configuración de su check-in<br>- <strong>Cuando</strong> selecciona un nuevo horario dentro del rango permitido y lo confirma<br>- <strong>Entonces</strong> el sistema guarda el horario<br>- <strong>Y</strong> lo aplica a partir del siguiente check-in<br><br><strong>Escenario 2: Horario fuera del rango permitido</strong><br>- <strong>Dado que</strong> el usuario selecciona un horario fuera del rango permitido por la aplicación<br>- <strong>Cuando</strong> confirma el cambio<br>- <strong>Entonces</strong> el sistema rechaza la configuración<br>- <strong>Y</strong> informa el rango de horarios válido</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 25. User Story US05: Configuración del horario del check-in.</i></p>
 
 <br>
 
@@ -1851,6 +1965,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
   </tr>
 </table>
 
+<p align="center"><i>Tabla 26. User Story US06: Rotación de preguntas del check-in.</i></p>
+
 <br>
 
 <table>
@@ -1883,6 +1999,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
     <td colspan="4"><strong>Escenario 1: Pausa activada</strong><br>- <strong>Dado que</strong> el usuario decide no recibir preguntas durante el día en curso<br>- <strong>Cuando</strong> activa la opción de pausar las preguntas<br>- <strong>Entonces</strong> el sistema omite el check-in del día<br>- <strong>Y</strong> informa a los familiares vinculados que el usuario optó por no participar hoy<br><br><strong>Escenario 2: Reanudación automática</strong><br>- <strong>Dado que</strong> el usuario activó la pausa de preguntas para el día en curso<br>- <strong>Cuando</strong> inicia un nuevo día<br>- <strong>Entonces</strong> el sistema reanuda el envío del check-in diario</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 27. User Story US07: Pausa diaria de preguntas.</i></p>
 
 <br>
 
@@ -1917,6 +2035,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
   </tr>
 </table>
 
+<p align="center"><i>Tabla 28. User Story US08: Modo simplificado de interfaz.</i></p>
+
 <br>
 
 <table>
@@ -1949,6 +2069,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
     <td colspan="4"><strong>Escenario 1: Audio enviado</strong><br>- <strong>Dado que</strong> el usuario graba un audio en el espacio de mensajes personales<br>- <strong>Cuando</strong> confirma el envío<br>- <strong>Entonces</strong> el sistema almacena el audio<br>- <strong>Y</strong> lo pone a disposición de los familiares vinculados<br><br><strong>Escenario 2: Grabación cancelada</strong><br>- <strong>Dado que</strong> el usuario se encuentra grabando un audio<br>- <strong>Cuando</strong> cancela la grabación antes de confirmarla<br>- <strong>Entonces</strong> el sistema descarta el audio<br>- <strong>Y</strong> no lo comparte con los familiares vinculados</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 29. User Story US09: Grabación y envío de mensaje de audio.</i></p>
 
 <br>
 
@@ -1983,6 +2105,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
   </tr>
 </table>
 
+<p align="center"><i>Tabla 30. User Story US10: Reproducción de mensajes de audio recibidos.</i></p>
+
 <br>
 
 <table>
@@ -2015,6 +2139,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
     <td colspan="4"><strong>Escenario 1: Recordatorio presentado</strong><br>- <strong>Dado que</strong> existe un recordatorio de contacto social programado para el día en curso<br>- <strong>Cuando</strong> se alcanza la hora programada<br>- <strong>Entonces</strong> el sistema presenta el recordatorio al usuario<br><br><strong>Escenario 2: Recordatorio completado</strong><br>- <strong>Dado que</strong> el sistema presentó un recordatorio de contacto social<br>- <strong>Cuando</strong> el usuario indica que ya lo realizó<br>- <strong>Entonces</strong> el sistema marca el recordatorio como completado<br>- <strong>Y</strong> no vuelve a presentarlo durante el día</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 31. User Story US11: Notificación de recordatorio de contacto social.</i></p>
 
 <br>
 
@@ -2049,6 +2175,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
   </tr>
 </table>
 
+<p align="center"><i>Tabla 32. User Story US12: Postergación de recordatorio de contacto social.</i></p>
+
 <br>
 
 <table>
@@ -2081,6 +2209,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
     <td colspan="4"><strong>Escenario 1: Auxilio activado</strong><br>- <strong>Dado que</strong> el usuario se encuentra en una situación de emergencia<br>- <strong>Cuando</strong> activa el botón de auxilio<br>- <strong>Entonces</strong> el sistema registra la activación<br>- <strong>Y</strong> notifica de inmediato a los familiares vinculados<br><br><strong>Escenario 2: Confirmación al usuario</strong><br>- <strong>Dado que</strong> el usuario activó el botón de auxilio<br>- <strong>Cuando</strong> el sistema completa el envío de la alerta<br>- <strong>Entonces</strong> el sistema confirma al usuario que su familia fue notificada<br><br><strong>Escenario 3: Sin familiares vinculados</strong><br>- <strong>Dado que</strong> el usuario activó el botón de auxilio<br>- <strong>Cuando</strong> el sistema verifica que no tiene familiares vinculados<br>- <strong>Entonces</strong> el sistema no puede entregar la alerta<br>- <strong>Y</strong> informa al usuario que su alerta no pudo ser enviada</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 33. User Story US13: Activación del botón de auxilio.</i></p>
 
 <br>
 
@@ -2115,6 +2245,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
   </tr>
 </table>
 
+<p align="center"><i>Tabla 34. User Story US14: Recepción de alerta de emergencia.</i></p>
+
 <br>
 
 <table>
@@ -2147,6 +2279,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
     <td colspan="4"><strong>Escenario 1: Check-in disponible</strong><br>- <strong>Dado que</strong> el adulto mayor vinculado respondió su check-in del día<br>- <strong>Cuando</strong> el familiar accede al panel de estado<br>- <strong>Entonces</strong> el sistema muestra la respuesta registrada junto con su fecha y hora<br><br><strong>Escenario 2: Check-in pendiente</strong><br>- <strong>Dado que</strong> el adulto mayor vinculado no ha respondido su check-in del día<br>- <strong>Cuando</strong> el familiar accede al panel de estado<br>- <strong>Entonces</strong> el sistema indica que el check-in del día se encuentra pendiente</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 35. User Story US15: Consulta del panel de estado diario.</i></p>
 
 <br>
 
@@ -2181,6 +2315,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
   </tr>
 </table>
 
+<p align="center"><i>Tabla 36. User Story US16: Alerta por inactividad del check-in.</i></p>
+
 <br>
 
 <table>
@@ -2213,6 +2349,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
     <td colspan="4"><strong>Escenario 1: Historial disponible</strong><br>- <strong>Dado que</strong> el adulto mayor vinculado cuenta con check-ins registrados en días anteriores<br>- <strong>Cuando</strong> el familiar accede al historial<br>- <strong>Entonces</strong> el sistema muestra las respuestas ordenadas por fecha<br><br><strong>Escenario 2: Sin registros previos</strong><br>- <strong>Dado que</strong> el adulto mayor vinculado no cuenta con check-ins previos<br>- <strong>Cuando</strong> el familiar accede al historial<br>- <strong>Entonces</strong> el sistema informa que aún no existen registros disponibles</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 37. User Story US17: Historial de check-ins del adulto mayor.</i></p>
 
 <br>
 
@@ -2247,6 +2385,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
   </tr>
 </table>
 
+<p align="center"><i>Tabla 38. User Story US18: Sugerencia de acción por patrón de malestar.</i></p>
+
 <br>
 
 <table>
@@ -2279,6 +2419,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
     <td colspan="4"><strong>Escenario 1: Victorias disponibles</strong><br>- <strong>Dado que</strong> el adulto mayor vinculado reportó actividades positivas en sus check-ins recientes<br>- <strong>Cuando</strong> el familiar accede al registro de pequeñas victorias<br>- <strong>Entonces</strong> el sistema muestra dichas actividades junto con su fecha<br><br><strong>Escenario 2: Sin victorias registradas</strong><br>- <strong>Dado que</strong> no existen actividades positivas registradas en el período reciente<br>- <strong>Cuando</strong> el familiar accede al registro de pequeñas victorias<br>- <strong>Entonces</strong> el sistema informa que no hay registros en el período</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 39. User Story US19: Registro de pequeñas victorias.</i></p>
 
 <br>
 
@@ -2313,6 +2455,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
   </tr>
 </table>
 
+<p align="center"><i>Tabla 40. User Story US20: Asignación de turnos de atención.</i></p>
+
 <br>
 
 <table>
@@ -2345,6 +2489,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
     <td colspan="4"><strong>Escenario 1: Turno vigente asignado</strong><br>- <strong>Dado que</strong> existe un turno de atención asignado para el día en curso<br>- <strong>Cuando</strong> el familiar consulta la coordinación de turnos<br>- <strong>Entonces</strong> el sistema muestra al familiar responsable de esa fecha<br><br><strong>Escenario 2: Día sin asignar</strong><br>- <strong>Dado que</strong> no existe un turno de atención asignado para el día en curso<br>- <strong>Cuando</strong> el familiar consulta la coordinación de turnos<br>- <strong>Entonces</strong> el sistema indica que la fecha se encuentra sin asignar</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 41. User Story US21: Consulta del turno de atención vigente.</i></p>
 
 <br>
 
@@ -2379,6 +2525,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
   </tr>
 </table>
 
+<p align="center"><i>Tabla 42. User Story US22: Notas compartidas entre familiares.</i></p>
+
 <br>
 
 <table>
@@ -2411,6 +2559,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
     <td colspan="4"><strong>Escenario 1: Propuesta de valor presentada</strong><br>- <strong>Dado que</strong> el visitante accede a la landing page<br>- <strong>Cuando</strong> el sistema carga el contenido<br>- <strong>Entonces</strong> el sistema presenta la propuesta de valor principal junto con las funcionalidades de check-in diario, panel de estado familiar y botón de auxilio<br><br><strong>Escenario 2: Diferenciador comunicado</strong><br>- <strong>Dado que</strong> el visitante recorre la landing page<br>- <strong>Cuando</strong> consulta la sección de propuesta de valor<br>- <strong>Entonces</strong> el sistema comunica el enfoque de acompañamiento y vínculo emocional por encima del monitoreo clínico</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 43. User Story US23: Propuesta de valor en la landing page.</i></p>
 
 <br>
 
@@ -2445,6 +2595,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
   </tr>
 </table>
 
+<p align="center"><i>Tabla 44. User Story US24: Presentación del modelo de dos aplicaciones.</i></p>
+
 <br>
 
 <table>
@@ -2477,6 +2629,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
     <td colspan="4"><strong>Escenario 1: Navegación entre secciones</strong><br>- <strong>Dado que</strong> el visitante accede a la landing page<br>- <strong>Cuando</strong> selecciona una sección del menú de navegación<br>- <strong>Entonces</strong> el sistema desplaza la vista hacia la sección correspondiente<br><br><strong>Escenario 2: Visualización en dispositivos móviles</strong><br>- <strong>Dado que</strong> el visitante accede a la landing page desde un dispositivo móvil<br>- <strong>Cuando</strong> el sistema carga el contenido<br>- <strong>Entonces</strong> el sistema adapta la disposición del contenido y del menú al tamaño de la pantalla</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 45. User Story US25: Navegación y diseño responsive del sitio.</i></p>
 
 <br>
 
@@ -2511,6 +2665,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
   </tr>
 </table>
 
+<p align="center"><i>Tabla 46. User Story US26: Sección institucional de la startup.</i></p>
+
 <br>
 
 <table>
@@ -2543,6 +2699,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
     <td colspan="4"><strong>Escenario 1: Fotografía enviada</strong><br>- <strong>Dado que</strong> el familiar selecciona una fotografía para compartir con su adulto mayor vinculado<br>- <strong>Cuando</strong> confirma el envío<br>- <strong>Entonces</strong> el sistema almacena la fotografía<br>- <strong>Y</strong> la pone a disposición del adulto mayor<br><br><strong>Escenario 2: Envío cancelado</strong><br>- <strong>Dado que</strong> el familiar seleccionó una fotografía para compartir<br>- <strong>Cuando</strong> cancela el envío antes de confirmarlo<br>- <strong>Entonces</strong> el sistema descarta la fotografía<br>- <strong>Y</strong> no la comparte con el adulto mayor</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 47. User Story US27: Envío de fotografía al adulto mayor.</i></p>
 
 <br>
 
@@ -2577,6 +2735,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
   </tr>
 </table>
 
+<p align="center"><i>Tabla 48. User Story US28: Registro de cuenta del familiar a distancia.</i></p>
+
 <br>
 
 <table>
@@ -2609,6 +2769,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
     <td colspan="4"><strong>Escenario 1: Inicio de sesión exitoso</strong><br>- <strong>Dado que</strong> el usuario cuenta con una cuenta registrada<br>- <strong>Cuando</strong> ingresa sus credenciales válidas y confirma<br>- <strong>Entonces</strong> el sistema inicia la sesión<br>- <strong>Y</strong> habilita el acceso a la pantalla principal<br><br><strong>Escenario 2: Credenciales incorrectas</strong><br>- <strong>Dado que</strong> el usuario ingresa sus credenciales en el formulario de inicio de sesión<br>- <strong>Cuando</strong> las credenciales no corresponden a ninguna cuenta registrada<br>- <strong>Entonces</strong> el sistema rechaza el inicio de sesión<br>- <strong>Y</strong> informa que las credenciales no son correctas</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 49. User Story US29: Inicio de sesión.</i></p>
 
 <br>
 
@@ -2643,6 +2805,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
   </tr>
 </table>
 
+<p align="center"><i>Tabla 50. User Story US30: Cierre de sesión.</i></p>
+
 <br>
 
 <table>
@@ -2675,6 +2839,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
     <td colspan="4"><strong>Escenario 1: Datos de perfil actualizados</strong><br>- <strong>Dado que</strong> el usuario accede a la pantalla de su perfil<br>- <strong>Cuando</strong> modifica sus datos con valores válidos y confirma<br>- <strong>Entonces</strong> el sistema guarda los cambios<br>- <strong>Y</strong> muestra la información actualizada<br><br><strong>Escenario 2: Datos de perfil inválidos</strong><br>- <strong>Dado que</strong> el usuario modifica sus datos de perfil<br>- <strong>Cuando</strong> intenta confirmar con campos obligatorios vacíos o con formato incorrecto<br>- <strong>Entonces</strong> el sistema rechaza la actualización<br>- <strong>Y</strong> indica los campos que requieren corrección<br><br><strong>Escenario 3: Foto de perfil actualizada</strong><br>- <strong>Dado que</strong> el usuario selecciona una nueva foto de perfil<br>- <strong>Cuando</strong> confirma el cambio<br>- <strong>Entonces</strong> el sistema reemplaza la foto anterior<br>- <strong>Y</strong> la muestra en el perfil del usuario</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 51. User Story US31: Edición de datos de perfil y foto.</i></p>
 
 <br>
 
@@ -2709,6 +2875,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
   </tr>
 </table>
 
+<p align="center"><i>Tabla 52. User Story US32: Cambio de contraseña.</i></p>
+
 <br>
 
 <table>
@@ -2741,6 +2909,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
     <td colspan="4"><strong>Escenario 1: Vínculo revocado</strong><br>- <strong>Dado que</strong> existe un vínculo familiar activo entre un adulto mayor y un familiar<br>- <strong>Cuando</strong> el usuario selecciona revocarlo desde la lista de familiares vinculados y confirma<br>- <strong>Entonces</strong> el sistema elimina el vínculo<br>- <strong>Y</strong> el familiar deja de recibir alertas del adulto mayor<br><br><strong>Escenario 2: Acceso tras la revocación</strong><br>- <strong>Dado que</strong> el vínculo familiar fue revocado<br>- <strong>Cuando</strong> el familiar intenta acceder al panel de estado del adulto mayor<br>- <strong>Entonces</strong> el sistema deniega el acceso a la información solicitada</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 53. User Story US33: Revocación de vínculo familiar.</i></p>
 
 <br>
 
@@ -2775,6 +2945,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
   </tr>
 </table>
 
+<p align="center"><i>Tabla 54. User Story US34: Programación de recordatorio de contacto social.</i></p>
+
 <br>
 
 <table>
@@ -2807,6 +2979,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
     <td colspan="4"><strong>Escenario 1: Recordatorio programado cancelado</strong><br>- <strong>Dado que</strong> existe un recordatorio de contacto social programado<br>- <strong>Cuando</strong> el usuario selecciona cancelarlo<br>- <strong>Entonces</strong> el sistema marca el recordatorio como cancelado<br>- <strong>Y</strong> no lo presenta al alcanzarse la hora programada<br><br><strong>Escenario 2: Recordatorio presentado cancelado</strong><br>- <strong>Dado que</strong> el sistema presentó un recordatorio de contacto social<br>- <strong>Cuando</strong> el usuario selecciona cancelarlo<br>- <strong>Entonces</strong> el sistema marca el recordatorio como cancelado<br>- <strong>Y</strong> no vuelve a presentarlo durante el día</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 55. User Story US35: Cancelación de recordatorio de contacto social.</i></p>
 
 <br>
 
@@ -2841,6 +3015,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
   </tr>
 </table>
 
+<p align="center"><i>Tabla 56. User Story US36: Reasignación de turnos de atención.</i></p>
+
 <br>
 
 <table>
@@ -2873,6 +3049,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
     <td colspan="4"><strong>Escenario 1: Sugerencia descartada</strong><br>- <strong>Dado que</strong> existe una sugerencia de acción activa para el familiar<br>- <strong>Cuando</strong> el familiar selecciona descartarla<br>- <strong>Entonces</strong> el sistema marca la sugerencia como descartada<br>- <strong>Y</strong> deja de mostrarla entre las sugerencias activas<br><br><strong>Escenario 2: Registros conservados</strong><br>- <strong>Dado que</strong> el familiar descartó una sugerencia de acción<br>- <strong>Cuando</strong> consulta el historial de check-ins del adulto mayor<br>- <strong>Entonces</strong> el sistema conserva todas las respuestas registradas sin modificación</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 57. User Story US37: Descarte de sugerencias de bienestar.</i></p>
 
 <br>
 
@@ -2907,6 +3085,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
   </tr>
 </table>
 
+<p align="center"><i>Tabla 58. User Story US38: Reconocimiento de alertas.</i></p>
+
 <br>
 
 <table>
@@ -2939,6 +3119,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
     <td colspan="4"><strong>Escenario 1: Alerta de emergencia resuelta</strong><br>- <strong>Dado que</strong> existe una alerta de emergencia reconocida por un familiar<br>- <strong>Cuando</strong> el familiar la marca como resuelta<br>- <strong>Entonces</strong> el sistema registra la resolución con su fecha y hora<br>- <strong>Y</strong> la muestra como resuelta a todos los familiares vinculados<br><br><strong>Escenario 2: Alerta de inactividad resuelta</strong><br>- <strong>Dado que</strong> existe una alerta de inactividad reconocida por un familiar<br>- <strong>Cuando</strong> el familiar la marca como resuelta<br>- <strong>Entonces</strong> el sistema registra la resolución con su fecha y hora<br>- <strong>Y</strong> la muestra como resuelta a todos los familiares vinculados</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 59. User Story US39: Resolución de alertas.</i></p>
 
 <br>
 
@@ -2973,6 +3155,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
   </tr>
 </table>
 
+<p align="center"><i>Tabla 60. User Story US40: Generación de código de invitación.</i></p>
+
 <br>
 
 <table>
@@ -3005,6 +3189,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
     <td colspan="4"><strong>Escenario 1: Visualización exitosa</strong><br>- <strong>Dado que</strong> un familiar vinculado compartió una fotografía<br>- <strong>Cuando</strong> el usuario accede a la galería de fotografías y selecciona una<br>- <strong>Entonces</strong> el sistema muestra la fotografía seleccionada<br><br><strong>Escenario 2: Sin fotografías disponibles</strong><br>- <strong>Dado que</strong> ningún familiar vinculado ha compartido fotografías<br>- <strong>Cuando</strong> el usuario accede a la galería de fotografías<br>- <strong>Entonces</strong> el sistema informa que aún no hay fotografías disponibles</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 61. User Story US41: Visualización de fotografías recibidas.</i></p>
 
 <br>
 
@@ -3039,6 +3225,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
   </tr>
 </table>
 
+<p align="center"><i>Tabla 62. User Story US42: Consulta del historial de alertas.</i></p>
+
 <br>
 
 <table>
@@ -3071,6 +3259,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
     <td colspan="4"><strong>Escenario 1: Legibilidad del contenido</strong><br>- <strong>Dado que</strong> el usuario accede a cualquier pantalla de la aplicación<br>- <strong>Cuando</strong> el sistema presenta el contenido<br>- <strong>Entonces</strong> el texto y los controles resultan suficientemente amplios y claros para leerse y accionarse sin esfuerzo<br><br><strong>Escenario 2: Contraste adecuado</strong><br>- <strong>Dado que</strong> el usuario visualiza cualquier pantalla de la aplicación<br>- <strong>Cuando</strong> el sistema aplica su estilo visual<br>- <strong>Entonces</strong> los colores mantienen un contraste que permite distinguir el contenido con facilidad</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 63. Requisito no funcional NF01: Accesibilidad visual y táctil de la interfaz.</i></p>
 
 <br>
 
@@ -3105,6 +3295,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
   </tr>
 </table>
 
+<p align="center"><i>Tabla 64. Requisito no funcional NF02: Latencia de entrega de alertas de emergencia.</i></p>
+
 <br>
 
 <table>
@@ -3137,6 +3329,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
     <td colspan="4"><strong>Escenario 1: Acceso no autorizado denegado</strong><br>- <strong>Dado que</strong> un familiar intenta acceder al panel de estado de un adulto mayor<br>- <strong>Cuando</strong> el sistema verifica que no existe un vínculo con esa cuenta<br>- <strong>Entonces</strong> el sistema deniega el acceso a la información solicitada</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 65. Requisito no funcional NF03: Control de acceso a los datos de bienestar.</i></p>
 
 <br>
 
@@ -3171,6 +3365,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
   </tr>
 </table>
 
+<p align="center"><i>Tabla 66. Requisito no funcional NF04: Usabilidad sin experiencia tecnológica previa.</i></p>
+
 <br>
 
 <table>
@@ -3203,6 +3399,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
     <td colspan="4"><strong>Escenario 1: Registro de usuario exitoso</strong><br>- <strong>Dado que</strong> el developer envía una solicitud POST a /users con los datos requeridos válidos<br>- <strong>Cuando</strong> el servidor procesa la solicitud<br>- <strong>Entonces</strong> retorna 201 Created con el objeto del usuario creado<br><br><strong>Escenario 2: Datos inválidos en el registro</strong><br>- <strong>Dado que</strong> el developer envía una solicitud POST a /users con campos requeridos faltantes o mal formateados<br>- <strong>Cuando</strong> el servidor valida la solicitud<br>- <strong>Entonces</strong> retorna 400 Bad Request con el detalle de validación<br><br><strong>Escenario 3: Obtener usuario por ID exitoso</strong><br>- <strong>Dado que</strong> el developer envía una solicitud GET a /users/{id} con un ID existente<br>- <strong>Cuando</strong> el servidor busca el recurso<br>- <strong>Entonces</strong> retorna 200 OK con el objeto del usuario correspondiente<br><br><strong>Escenario 4: Usuario no encontrado</strong><br>- <strong>Dado que</strong> el developer envía una solicitud GET a /users/{id} con un ID inexistente<br>- <strong>Cuando</strong> el servidor busca el recurso<br>- <strong>Entonces</strong> retorna 404 Not Found</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 67. Technical Story TS01: Gestión de usuarios del sistema.</i></p>
 
 <br>
 
@@ -3237,6 +3435,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
   </tr>
 </table>
 
+<p align="center"><i>Tabla 68. Technical Story TS02: Gestión de sesiones de autenticación.</i></p>
+
 <br>
 
 <table>
@@ -3269,6 +3469,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
     <td colspan="4"><strong>Escenario 1: Vinculación exitosa</strong><br>- <strong>Dado que</strong> el developer envía una solicitud POST a /family_links con un código de invitación válido<br>- <strong>Cuando</strong> el servidor procesa la solicitud<br>- <strong>Entonces</strong> retorna 201 Created con el vínculo familiar creado<br><br><strong>Escenario 2: Código de invitación inexistente</strong><br>- <strong>Dado que</strong> el developer envía una solicitud POST a /family_links con un código que no corresponde a ningún adulto mayor<br>- <strong>Cuando</strong> el servidor valida el código<br>- <strong>Entonces</strong> retorna 404 Not Found<br><br><strong>Escenario 3: Código utilizado o expirado</strong><br>- <strong>Dado que</strong> el developer envía una solicitud POST a /family_links con un código ya utilizado o expirado<br>- <strong>Cuando</strong> el servidor valida el código<br>- <strong>Entonces</strong> retorna 409 Conflict<br><br><strong>Escenario 4: Obtener vínculos de un usuario exitoso</strong><br>- <strong>Dado que</strong> el developer envía una solicitud GET a /family_links con un ID de usuario válido<br>- <strong>Cuando</strong> el servidor busca los registros<br>- <strong>Entonces</strong> retorna 200 OK con la lista de vínculos familiares del usuario</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 69. Technical Story TS03: Gestión de vínculos familiares.</i></p>
 
 <br>
 
@@ -3303,6 +3505,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
   </tr>
 </table>
 
+<p align="center"><i>Tabla 70. Technical Story TS04: Gestión de check-ins diarios.</i></p>
+
 <br>
 
 <table>
@@ -3335,6 +3539,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
     <td colspan="4"><strong>Escenario 1: Actualización de preferencias exitosa</strong><br>- <strong>Dado que</strong> el developer envía una solicitud PUT a /user_preferences/{id} con los datos actualizados<br>- <strong>Cuando</strong> el servidor procesa la actualización<br>- <strong>Entonces</strong> retorna 200 OK con las preferencias actualizadas<br><br><strong>Escenario 2: Obtener preferencias exitoso</strong><br>- <strong>Dado que</strong> el developer envía una solicitud GET a /user_preferences con un ID de usuario válido<br>- <strong>Cuando</strong> el servidor busca el registro<br>- <strong>Entonces</strong> retorna 200 OK con las preferencias configuradas<br><br><strong>Escenario 3: Horario fuera del rango permitido</strong><br>- <strong>Dado que</strong> el developer envía una solicitud PUT a /user_preferences/{id} con un horario fuera del rango permitido<br>- <strong>Cuando</strong> el servidor valida la solicitud<br>- <strong>Entonces</strong> retorna 400 Bad Request con el detalle de validación</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 71. Technical Story TS05: Gestión de preferencias del usuario.</i></p>
 
 <br>
 
@@ -3369,6 +3575,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
   </tr>
 </table>
 
+<p align="center"><i>Tabla 72. Technical Story TS06: Gestión de mensajes de audio.</i></p>
+
 <br>
 
 <table>
@@ -3401,6 +3609,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
     <td colspan="4"><strong>Escenario 1: Registro de recordatorio exitoso</strong><br>- <strong>Dado que</strong> el developer envía una solicitud POST a /social_reminders con los datos requeridos válidos<br>- <strong>Cuando</strong> el servidor procesa la solicitud<br>- <strong>Entonces</strong> retorna 201 Created con el recordatorio registrado<br><br><strong>Escenario 2: Obtener recordatorios exitoso</strong><br>- <strong>Dado que</strong> el developer envía una solicitud GET a /social_reminders con un ID de adulto mayor válido<br>- <strong>Cuando</strong> el servidor busca los registros<br>- <strong>Entonces</strong> retorna 200 OK con la lista de recordatorios programados<br><br><strong>Escenario 3: Actualizar estado de recordatorio exitoso</strong><br>- <strong>Dado que</strong> el developer envía una solicitud PUT a /social_reminders/{id} actualizando su estado a completado o pospuesto<br>- <strong>Cuando</strong> el servidor procesa la actualización<br>- <strong>Entonces</strong> retorna 200 OK con el recordatorio actualizado<br><br><strong>Escenario 4: Recordatorio no encontrado</strong><br>- <strong>Dado que</strong> el developer envía una solicitud PUT a /social_reminders/{id} con un ID inexistente<br>- <strong>Cuando</strong> el servidor busca el recurso<br>- <strong>Entonces</strong> retorna 404 Not Found</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 73. Technical Story TS07: Gestión de recordatorios de contacto social.</i></p>
 
 <br>
 
@@ -3435,6 +3645,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
   </tr>
 </table>
 
+<p align="center"><i>Tabla 74. Technical Story TS08: Gestión de alertas de emergencia.</i></p>
+
 <br>
 
 <table>
@@ -3467,6 +3679,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
     <td colspan="4"><strong>Escenario 1: Obtener estado del día exitoso</strong><br>- <strong>Dado que</strong> el developer envía una solicitud GET a /status_summaries/{elderly_id} con un familiar vinculado autenticado<br>- <strong>Cuando</strong> el servidor busca el registro<br>- <strong>Entonces</strong> retorna 200 OK con el estado del día y la hora del último check-in<br><br><strong>Escenario 2: Familiar no vinculado</strong><br>- <strong>Dado que</strong> el developer envía una solicitud GET a /status_summaries/{elderly_id} con un familiar que no está vinculado a esa cuenta<br>- <strong>Cuando</strong> el servidor valida la autorización<br>- <strong>Entonces</strong> retorna 403 Forbidden<br><br><strong>Escenario 3: Adulto mayor no encontrado</strong><br>- <strong>Dado que</strong> el developer envía una solicitud GET a /status_summaries/{elderly_id} con un ID inexistente<br>- <strong>Cuando</strong> el servidor busca el recurso<br>- <strong>Entonces</strong> retorna 404 Not Found</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 75. Technical Story TS09: Gestión del panel de estado.</i></p>
 
 <br>
 
@@ -3501,6 +3715,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
   </tr>
 </table>
 
+<p align="center"><i>Tabla 76. Technical Story TS10: Gestión de alertas de inactividad.</i></p>
+
 <br>
 
 <table>
@@ -3533,6 +3749,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
     <td colspan="4"><strong>Escenario 1: Asignación de turno exitosa</strong><br>- <strong>Dado que</strong> el developer envía una solicitud POST a /care_shifts con los datos requeridos válidos<br>- <strong>Cuando</strong> el servidor procesa la solicitud<br>- <strong>Entonces</strong> retorna 201 Created con el turno asignado<br><br><strong>Escenario 2: Turno ya asignado para esa fecha</strong><br>- <strong>Dado que</strong> el developer envía una solicitud POST a /care_shifts para una fecha que ya cuenta con un turno asignado<br>- <strong>Cuando</strong> el servidor valida la solicitud<br>- <strong>Entonces</strong> retorna 409 Conflict<br><br><strong>Escenario 3: Obtener turnos exitoso</strong><br>- <strong>Dado que</strong> el developer envía una solicitud GET a /care_shifts con un ID de adulto mayor válido<br>- <strong>Cuando</strong> el servidor busca los registros<br>- <strong>Entonces</strong> retorna 200 OK con la lista de turnos asignados y sus responsables<br><br><strong>Escenario 4: Datos inválidos</strong><br>- <strong>Dado que</strong> el developer envía una solicitud POST a /care_shifts con campos requeridos faltantes<br>- <strong>Cuando</strong> el servidor valida la solicitud<br>- <strong>Entonces</strong> retorna 400 Bad Request con el detalle de validación</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 77. Technical Story TS11: Gestión de turnos de atención.</i></p>
 
 <br>
 
@@ -3567,6 +3785,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
   </tr>
 </table>
 
+<p align="center"><i>Tabla 78. Technical Story TS12: Gestión de notas compartidas.</i></p>
+
 <br>
 
 <table>
@@ -3599,6 +3819,8 @@ En esta sección se presentan los requisitos identificados para Serenia a partir
     <td colspan="4"><strong>Escenario 1: Obtener sugerencias exitoso</strong><br>- <strong>Dado que</strong> el developer envía una solicitud GET a /wellbeing_insights/suggestions con un ID de adulto mayor válido<br>- <strong>Cuando</strong> el servidor evalúa las respuestas recientes<br>- <strong>Entonces</strong> retorna 200 OK con la lista de sugerencias activas<br><br><strong>Escenario 2: Obtener pequeñas victorias exitoso</strong><br>- <strong>Dado que</strong> el developer envía una solicitud GET a /wellbeing_insights/wins con un ID de adulto mayor válido<br>- <strong>Cuando</strong> el servidor busca los registros<br>- <strong>Entonces</strong> retorna 200 OK con la lista de actividades positivas del período<br><br><strong>Escenario 3: Sin datos suficientes</strong><br>- <strong>Dado que</strong> el developer envía una solicitud GET a /wellbeing_insights/suggestions para un adulto mayor sin respuestas suficientes<br>- <strong>Cuando</strong> el servidor evalúa los datos<br>- <strong>Entonces</strong> retorna 200 OK con una lista vacía</td>
   </tr>
 </table>
+
+<p align="center"><i>Tabla 79. Technical Story TS13: Gestión de indicadores de bienestar.</i></p>
 
 #### Spike Stories
 
@@ -3839,7 +4061,8 @@ La siguiente tabla ordena las 46 historias del Product Backlog y asigna cada una
 | 43 | US26 | Sección institucional de la startup | 1 | Sprint 3 |
 | 44 | US27 | Envío de fotografía al adulto mayor | 2 | Sprint 3 |
 | 45| SP01 | Integración de Firebase Cloud Messaging | 5 | Sprint 3 |
-| 46 | SP02 | Grabación, almacenamiento y reproducción de audio | 5 | Sprint 3 || 47 | US28 | Registro de cuenta del familiar a distancia | 2 | Sprint 3 |
+| 46 | SP02 | Grabación, almacenamiento y reproducción de audio | 5 | Sprint 3 |
+| 47 | US28 | Registro de cuenta del familiar a distancia | 2 | Sprint 3 |
 | 48 | US29 | Inicio de sesión | 2 | Sprint 3 |
 | 49 | US30 | Cierre de sesión | 1 | Sprint 3 |
 | 50 | US31 | Edición de datos de perfil y foto | 3 | Sprint 3 |
@@ -3854,6 +4077,8 @@ La siguiente tabla ordena las 46 historias del Product Backlog y asigna cada una
 | 59 | US40 | Generación de código de invitación | 3 | Sprint 3 |
 | 60 | US41 | Visualización de fotografías recibidas | 2 | Sprint 3 |
 | 61 | US42 | Consulta del historial de alertas | 2 | Sprint 3 |
+
+<p align="center"><i>Tabla 80. Product Backlog ordenado con story points y sprint asignado.</i></p>
 
 
 <br>
@@ -4003,7 +4228,8 @@ El resultado de la sesión fueron seis bounded contexts candidatos, clasificados
 <br>
 
 
-### Daily Check-in - Core <br>
+**Daily Check-in - Core**
+
 Es el mecanismo primario por el cual Serenia genera valor diferencial: convierte una interacción emocional cotidiana en una señal estructurada, sin que el adulto mayor sienta que está siendo monitoreado clínicamente. Sin este contexto no existe el dato que el resto del sistema necesita para funcionar. La Imagen 39 muestra los eventos, comandos y aggregates que lo componen.
 
 <br>
@@ -4012,7 +4238,8 @@ Es el mecanismo primario por el cual Serenia genera valor diferencial: convierte
   <br/><i>Imagen 39. Daily Check-in - Bounded Context Core identificado en el Candidate Context Discovery.</i>
 </div> <br>
 
-### Wellbeing Monitoring - Core <br>
+**Wellbeing Monitoring - Core**
+
 Es el contexto que interpreta las señales del check-in y las convierte en información para la familia a distancia. Concentra la lógica del negocio más distintiva de Serenia: distinguir un mal día puntual de un patrón de deterioro sostenido, evitando tanto la falsa alarma como la negligencia. La Imagen 40 muestra los elementos que lo componen.
 
 <br>
@@ -4021,7 +4248,8 @@ Es el contexto que interpreta las señales del check-in y las convierte en infor
   <br/><i>Imagen 40. Wellbeing Monitoring - Bounded Context Core identificado en el Candidate Context Discovery.</i>
 </div> <br>
 
-### Alerts & Safety - Core <br>
+**Alerts & Safety - Core**
+
 Es la garantía de tranquilidad que sostiene la decisión de compra del familiar a distancia. Sin una respuesta confiable ante inactividad o emergencia, el resto de la propuesta de valor pierde sustento, porque el familiar seguiría necesitando de llamar por su cuenta ante cualquier duda. La Imagen 41 muestra los elementos que lo componen.
 
 <br>
@@ -4030,7 +4258,8 @@ Es la garantía de tranquilidad que sostiene la decisión de compra del familiar
   <br/><i>Imagen 41. Alerts & Safety - Bounded Context Core identificado en el Candidate Context Discovery.</i>
 </div> <br>
 
-### Care Circle - Supporting <br>
+**Care Circle - Supporting**
+
 No genera valor por sí solo, pero es indispensable para que el core opere: sin un vínculo familiar establecido no hay a quién notificar ni con quién compartir el estado del adulto mayor. Se mantiene separado del core porque administra estructura de relación (vínculos, turnos, notas compartidas), no interpretación de bienestar. La Imagen 42 muestra los elementos que lo componen.
 
 <br>
@@ -4039,7 +4268,8 @@ No genera valor por sí solo, pero es indispensable para que el core opere: sin 
   <br/><i>Imagen 42. Care Circle - Bounded Context Supporting identificado en el Candidate Context Discovery.</i>
 </div> <br>
 
-### Social Companionship - Supporting <br>
+**Social Companionship - Supporting**
+
 Complementa la experiencia de acompañamiento con mensajería de audio, fotos y recordatorios sociales, pero ninguno de sus eventos produce una señal que el sistema evalúe ni deriva en alerta. Aporta valor percibido, no valor operativo. La Imagen 43 muestra los elementos que lo componen.
 
 <br>
@@ -4048,7 +4278,8 @@ Complementa la experiencia de acompañamiento con mensajería de audio, fotos y 
   <br/><i>Imagen 43. Social Companionship - Bounded Context Supporting identificado en el Candidate Context Discovery.</i>
 </div> <br>
 
-### Identity & Access - Generic <br>
+**Identity & Access - Generic**
+
 Resuelve un problema estándar (registro, autenticación, gestión de sesión) con reglas de negocio genéricas que no cambian por ser Serenia. Es indispensable para que exista cualquier otro contexto, pero no distingue a Serenia de ninguna otra aplicación. La Imagen 44 muestra los elementos que lo componen.
 
 <br>
@@ -4059,7 +4290,7 @@ Resuelve un problema estándar (registro, autenticación, gestión de sesión) c
 
 Al finalizar, el equipo aplicó una verificación del lenguaje ubicuo sobre cada frontera, comprobando que ningún término tuviera dos significados dentro de un mismo contexto. Esta revisión confirmó, por ejemplo, la separación entre Daily Check-in y Wellbeing Monitoring. Otra discusión del equipo fue la frontera entre Daily Check-in y Social Companionship, por compartir ambos la dimensión emocional de la interacción; se resolvió mantenerlas separadas sobre la base de que únicamente el check-in produce una señal que el sistema evalúa, mientras que el acompañamiento social no está sujeto a ninguna evaluación.
 
-## EventStorming Serenia
+**EventStorming Serenia**
 
 La Imagen 45 reúne los seis bounded contexts en un solo tablero y muestra cómo se relacionan entre sí.
 
@@ -4250,6 +4481,8 @@ Cada relación del mapa corresponde a un mecanismo concreto, definido en las cap
 | Daily Check-in | Wellbeing Monitoring | Evento `CheckInAnswered` y fachada `DailyCheckInContextFacade`, que entrega los estados de ánimo de los días anteriores |
 | Daily Check-in | Alerts and Safety | Evento `CheckInMissed`, que inicia la evaluación de inactividad |
 
+<p align="center"><i>Tabla 81. Relaciones entre bounded contexts del Context Mapping.</i></p>
+
 IAM no se relaciona con Alerts and Safety, porque esta solo necesita conocer a los familiares vinculados, que obtiene de Care Circle. Wellbeing Monitoring y Alerts and Safety tampoco se relacionan: el patrón de malestar detectado se resuelve dentro de Wellbeing Monitoring, que emite la sugerencia dirigida al familiar, por lo que no necesita pasar por Alerts and Safety.
 
 **Sistemas externos:**
@@ -4372,6 +4605,8 @@ En esta capa se representan las reglas de negocio propias de la identidad de un 
 | createdAt | Instant | private | Instante de creación de la cuenta, en UTC. |
 | updatedAt | Instant | private | Instante de la última modificación, en UTC. |
 
+<p align="center"><i>Tabla 82. Atributos de User (Identity & Access Context).</i></p>
+
 | Método | Visibilidad | Descripción |
 | --- | --- | --- |
 | registerOlderAdult(email, passwordHash, fullName, phoneNumber, birthDate, locale, timeZone) | public (static) | Factory que crea una cuenta activa con rol de adulto mayor y registra el evento `OlderAdultRegistered`. |
@@ -4382,6 +4617,8 @@ En esta capa se representan las reglas de negocio propias de la identidad de un 
 | isActive() | public | Indica si la cuenta se encuentra en estado activo. |
 | isOlderAdult() | public | Indica si la cuenta tiene rol de adulto mayor. |
 | ensureActive() | private | Impide modificar una cuenta suspendida o eliminada; lo invocan todos los métodos que alteran el estado. |
+
+<p align="center"><i>Tabla 83. Métodos de User (Identity & Access Context).</i></p>
 
 `Session` (Aggregate Root): representa un periodo de acceso autenticado de un usuario desde un dispositivo. Su identificador se genera antes que el token, porque viaja dentro de él.
 
@@ -4395,6 +4632,8 @@ En esta capa se representan las reglas de negocio propias de la identidad de un 
 | expiresAt | Instant | private | Instante en que el token deja de ser válido, en UTC. |
 | revokedAt | Instant | private | Instante del cierre o revocación de la sesión; es nulo mientras siga abierta. |
 
+<p align="center"><i>Tabla 84. Atributos de Session (Identity & Access Context).</i></p>
+
 | Método | Visibilidad | Descripción |
 | --- | --- | --- |
 | open(sessionId, userId, tokenHash, deviceInfo, issuedAt, expiresAt) | public (static) | Factory que abre una sesión, valida que la expiración sea posterior a la emisión y registra el evento `UserLoggedIn`. |
@@ -4404,6 +4643,8 @@ En esta capa se representan las reglas de negocio propias de la identidad de un 
 | matchesToken(tokenHash) | public | Compara el hash del token presentado con el almacenado. |
 | isExpired(referenceTime) | public | Indica si el token ya superó su instante de expiración. |
 | isActive(referenceTime) | public | Indica si la sesión sigue vigente: no cerrada ni revocada, y no expirada. |
+
+<p align="center"><i>Tabla 85. Métodos de Session (Identity & Access Context).</i></p>
 
 **Sub-capa Model: Entities**
 
@@ -4425,12 +4666,16 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | LocaleCode | value: String | Código de idioma y región de la interfaz, de máximo 10 caracteres. |
 | DeviceInfo | value: String | Descripción del dispositivo asociado a una sesión, de máximo 200 caracteres. |
 
+<p align="center"><i>Tabla 86. Domain Layer, sub-capa Model: Value Objects (Identity & Access Context).</i></p>
+
 **Sub-capa Model: Enumerations**
 
 | Nombre | Valores | Descripción |
 | --- | --- | --- |
 | UserRole | OLDER_ADULT, DISTANT_RELATIVE | Rol del usuario, definido en el registro e inmutable. |
 | AccountStatus | ACTIVE, SUSPENDED, DELETED | Estado del ciclo de vida de la cuenta. |
+
+<p align="center"><i>Tabla 87. Domain Layer, sub-capa Model: Enumerations (Identity & Access Context).</i></p>
 
 **Sub-capa Model: Commands**
 
@@ -4445,12 +4690,16 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | ChangePasswordCommand | userId, sessionId, currentPassword, newPassword | Intención de reemplazar la contraseña, previa verificación de la contraseña actual. |
 | RevokeSessionsCommand | userId, preservedSessionId | Intención de revocar las sesiones vigentes del usuario distintas a la que realizó el cambio de contraseña. |
 
+<p align="center"><i>Tabla 88. Domain Layer, sub-capa Model: Commands (Identity & Access Context).</i></p>
+
 **Sub-capa Model: Queries**
 
 | Nombre | Atributos | Descripción |
 | --- | --- | --- |
 | GetUserByIdQuery | userId | Consulta de una cuenta por su identificador. |
 | GetActiveSessionByIdQuery | sessionId | Consulta de una sesión que siga vigente; la utiliza el filtro de autorización en cada petición. |
+
+<p align="center"><i>Tabla 89. Domain Layer, sub-capa Model: Queries (Identity & Access Context).</i></p>
 
 **Sub-capa Model: Events**
 
@@ -4465,12 +4714,16 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | PasswordChanged | userId, preservedSessionId, occurredAt | Se modificó la contraseña de una cuenta desde la sesión indicada. |
 | SessionsRevoked | userId, revokedSessionIds, occurredAt | Se revocaron las demás sesiones vigentes de un usuario tras el cambio de su contraseña. |
 
+<p align="center"><i>Tabla 90. Domain Layer, sub-capa Model: Events (Identity & Access Context).</i></p>
+
 **Sub-capa Repositories**
 
 | Tipo | Nombre | Métodos principales | Descripción |
 | --- | --- | --- | --- |
 | Interface | UserRepository | save(user), findById(userId), findByEmail(email), existsByEmail(email) | Contrato de persistencia del aggregate `User`. Se implementa en Infrastructure. |
 | Interface | SessionRepository | save(session), saveAll(sessions), findById(sessionId), findActiveByUserId(userId, referenceTime) | Contrato de persistencia del aggregate `Session`. Se implementa en Infrastructure. |
+
+<p align="center"><i>Tabla 91. Domain Layer, sub-capa Repositories (Identity & Access Context).</i></p>
 
 **Sub-capa Services**
 
@@ -4480,6 +4733,8 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | Interface | UserQueryService | handle(GetUserByIdQuery) | Contrato de las operaciones de lectura sobre las cuentas. |
 | Interface | SessionCommandService | handle(SignInCommand), handle(SignOutCommand), handle(RevokeSessionsCommand) | Contrato de las operaciones de autenticación, cierre y revocación de sesiones. |
 | Interface | SessionQueryService | handle(GetActiveSessionByIdQuery) | Contrato de la lectura de sesiones vigentes. |
+
+<p align="center"><i>Tabla 92. Domain Layer, sub-capa Services (Identity & Access Context).</i></p>
 
 #### 2.6.1.2. Interface Layer
 
@@ -4492,6 +4747,8 @@ Clases que exponen el bounded context hacia el exterior y traducen las peticione
 | UsersController | POST /api/v1/users, GET /api/v1/users/{userId}, PUT /api/v1/users/{userId}/profile, PUT /api/v1/users/{userId}/photo, PUT /api/v1/users/{userId}/password | Punto de entrada del registro, la consulta y la gestión del perfil. El registro es público y elige el comando según el rol recibido. Las operaciones de modificación solo proceden cuando `{userId}` coincide con el usuario autenticado; en caso contrario responde 403 Forbidden. |
 | SessionsController | POST /api/v1/sessions, DELETE /api/v1/sessions/{sessionId} | Punto de entrada de la autenticación, que responde con el token emitido, y del cierre de sesión. |
 
+<p align="center"><i>Tabla 93. Interface Layer, sub-capa REST: Controllers (Identity & Access Context).</i></p>
+
 **Sub-capa REST: Resources**
 
 | Nombre | Atributos | Descripción |
@@ -4503,6 +4760,8 @@ Clases que exponen el bounded context hacia el exterior y traducen las peticione
 | UpdateProfileDataResource | fullName, phoneNumber, birthDate, locale, timeZone | Datos de entrada para actualizar los datos personales. |
 | UpdateUserPhotoResource | photoUrl | Datos de entrada para actualizar la fotografía de perfil. |
 | ChangePasswordResource | currentPassword, newPassword | Datos de entrada para el cambio de contraseña. |
+
+<p align="center"><i>Tabla 94. Interface Layer, sub-capa REST: Resources (Identity & Access Context).</i></p>
 
 **Sub-capa REST: Transform**
 
@@ -4517,11 +4776,15 @@ Clases que exponen el bounded context hacia el exterior y traducen las peticione
 | UpdateUserPhotoCommandFromResourceAssembler | Convierte la petición de fotografía en su comando. |
 | ChangePasswordCommandFromResourceAssembler | Combina la petición con el usuario y la sesión autenticados para construir el comando de cambio de contraseña. |
 
+<p align="center"><i>Tabla 95. Interface Layer, sub-capa REST: Transform (Identity & Access Context).</i></p>
+
 **Sub-capa ACL**
 
 | Tipo | Nombre | Métodos principales | Descripción |
 | --- | --- | --- | --- |
 | Interface | IamContextFacade | existsActiveUserById(userId): boolean, fetchUserRoleById(userId): Optional\<String\>, fetchFullNameById(userId): Optional\<String\>, fetchTimeZoneById(userId): Optional\<String\> | Contrato que el contexto ofrece a los demás. Care Circle lo usa para validar que quien canjea un código es un familiar a distancia; Daily Check-in, Wellbeing Monitoring y Social Companionship, para obtener la zona horaria del adulto mayor; los contextos con vistas compartidas, para mostrar nombres. Recibe y devuelve tipos primitivos (`UUID`, `String`) para no exponer clases del dominio. |
+
+<p align="center"><i>Tabla 96. Interface Layer, sub-capa ACL (Identity & Access Context).</i></p>
 
 #### 2.6.1.3. Application Layer
 
@@ -4534,6 +4797,8 @@ Clases que orquestan los flujos del contexto, coordinando los aggregates, los re
 | UserCommandServiceImpl | Registra cuentas: verifica que el correo no exista, cifra la contraseña e invoca la factory del rol correspondiente. Actualiza los datos personales y la fotografía. En el cambio de contraseña verifica primero la contraseña actual y rechaza el cambio si no coincide. Tras persistir, publica los eventos acumulados por el aggregate. | Implementa `UserCommandService`; usa `UserRepository`, `HashingService` y `DomainEventPublisher`. |
 | SessionCommandServiceImpl | En el inicio de sesión busca la cuenta por correo, verifica que esté activa y valida la contraseña; si el correo no existe o la contraseña es incorrecta, devuelve el mismo error para no revelar qué correos están registrados. Luego genera el `SessionId`, emite el token con ese identificador, almacena solo su hash y abre la `Session`. En el cierre de sesión verifica que la sesión pertenezca al solicitante y la cierra. En la revocación cierra las sesiones vigentes del usuario excepto la indicada y publica un único evento `SessionsRevoked` con las sesiones afectadas. | Implementa `SessionCommandService`; usa `UserRepository`, `SessionRepository`, `HashingService`, `TokenService` y `DomainEventPublisher`. |
 
+<p align="center"><i>Tabla 97. Application Layer, sub-capa Internal: CommandServices (Command Handlers) (Identity & Access Context).</i></p>
+
 **Sub-capa Internal: QueryServices**
 
 | Nombre | Responsabilidad principal | Relación con otros elementos |
@@ -4541,11 +4806,15 @@ Clases que orquestan los flujos del contexto, coordinando los aggregates, los re
 | UserQueryServiceImpl | Resuelve la consulta de una cuenta por su identificador sin modificar el estado. | Implementa `UserQueryService`; usa `UserRepository`. |
 | SessionQueryServiceImpl | Devuelve una sesión solo si sigue vigente en el instante de la consulta. | Implementa `SessionQueryService`; usa `SessionRepository`. |
 
+<p align="center"><i>Tabla 98. Application Layer, sub-capa Internal: QueryServices (Identity & Access Context).</i></p>
+
 **Sub-capa Internal: Event Handlers**
 
 | Nombre | Responsabilidad principal | Relación con otros elementos |
 | --- | --- | --- |
 | PasswordChangedEventHandler | Solicita la revocación de las demás sesiones del usuario tras el cambio de contraseña, de modo que un dispositivo con la contraseña anterior pierde el acceso. Se ejecuta de forma síncrona dentro de la misma transacción del cambio. | Escucha `PasswordChanged`; envía `RevokeSessionsCommand`. |
+
+<p align="center"><i>Tabla 99. Application Layer, sub-capa Internal: Event Handlers (Identity & Access Context).</i></p>
 
 El evento `OlderAdultRegistered` no tiene handlers en este contexto: lo consumen Care Circle y Daily Check-in.
 
@@ -4557,11 +4826,15 @@ El evento `OlderAdultRegistered` no tiene handlers en este contexto: lo consumen
 | Interface | TokenService | generateToken(userId, sessionId, role, expiresAt), validateToken(token), extractSessionId(token), hash(token) | Abstracción de la emisión, validación y cifrado de los tokens de sesión. |
 | Interface | DomainEventPublisher | publish(events) | Abstracción para publicar los eventos de dominio hacia los demás contextos. |
 
+<p align="center"><i>Tabla 100. Application Layer, sub-capa Internal: Outbound Services (Identity & Access Context).</i></p>
+
 **Sub-capa ACL**
 
 | Nombre | Responsabilidad principal | Relación con otros elementos |
 | --- | --- | --- |
 | IamContextFacadeImpl | Resuelve las consultas de otros contextos a partir de la cuenta solicitada y las devuelve en tipos primitivos. | Implementa `IamContextFacade`; usa `UserQueryService`. |
+
+<p align="center"><i>Tabla 101. Application Layer, sub-capa ACL (Identity & Access Context).</i></p>
 
 #### 2.6.1.4. Infrastructure Layer
 
@@ -4574,12 +4847,16 @@ Clases que resuelven el acceso a la base de datos MySQL y a los mecanismos técn
 | UserPersistenceEntity | Representa una fila de la tabla `users`: los identificadores UUID se almacenan como `BINARY(16)`, los enums como texto y los instantes como `DATETIME(6)` en UTC. | Usada por `UserJpaRepository` y `UserPersistenceMapper`. |
 | SessionPersistenceEntity | Representa una fila de la tabla `sessions`. | Usada por `SessionJpaRepository` y `SessionPersistenceMapper`. |
 
+<p align="center"><i>Tabla 102. Infrastructure Layer, sub-capa Persistence: JPA Entities (Identity & Access Context).</i></p>
+
 **Sub-capa Persistence: JPA Repositories**
 
 | Nombre | Responsabilidad principal | Relación con otros elementos |
 | --- | --- | --- |
 | UserJpaRepository | Interfaz de Spring Data JPA con las consultas `existsByEmail` y `findByEmail`, resueltas sobre el índice único de `email`. | Extiende `JpaRepository`; usada por `UserRepositoryImpl`. |
 | SessionJpaRepository | Interfaz de Spring Data JPA con la consulta de sesiones no revocadas y no expiradas de un usuario. | Extiende `JpaRepository`; usada por `SessionRepositoryImpl`. |
+
+<p align="center"><i>Tabla 103. Infrastructure Layer, sub-capa Persistence: JPA Repositories (Identity & Access Context).</i></p>
 
 **Sub-capa Persistence: Repositories**
 
@@ -4588,12 +4865,16 @@ Clases que resuelven el acceso a la base de datos MySQL y a los mecanismos técn
 | UserRepositoryImpl | Persiste y recupera el aggregate `User`. Si dos registros simultáneos usan el mismo correo, traduce la violación del índice único en una excepción de dominio. | Implementa `UserRepository`; usa `UserJpaRepository` y `UserPersistenceMapper`. |
 | SessionRepositoryImpl | Persiste y recupera el aggregate `Session`. | Implementa `SessionRepository`; usa `SessionJpaRepository` y `SessionPersistenceMapper`. |
 
+<p align="center"><i>Tabla 104. Infrastructure Layer, sub-capa Persistence: Repositories (Identity & Access Context).</i></p>
+
 **Sub-capa Persistence: Mappers**
 
 | Nombre | Responsabilidad principal | Relación con otros elementos |
 | --- | --- | --- |
 | UserPersistenceMapper | Traduce entre el aggregate `User` y `UserPersistenceEntity`, evitando que el modelo de persistencia se filtre al dominio. | Usado por `UserRepositoryImpl`. |
 | SessionPersistenceMapper | Traduce entre el aggregate `Session` y `SessionPersistenceEntity`. | Usado por `SessionRepositoryImpl`. |
+
+<p align="center"><i>Tabla 105. Infrastructure Layer, sub-capa Persistence: Mappers (Identity & Access Context).</i></p>
 
 **Sub-capa Security: Services**
 
@@ -4602,6 +4883,8 @@ Clases que resuelven el acceso a la base de datos MySQL y a los mecanismos técn
 | BCryptHashingServiceImpl | Cifra las contraseñas y verifica credenciales mediante BCrypt. | Implementa `HashingService`. |
 | JwtTokenServiceImpl | Emite tokens JWT firmados con la clave `JWT_SECRET`, con el identificador del usuario, el de la sesión, el rol y la expiración. Calcula el hash del token con SHA-256, ya que se verifica en cada petición y el token tiene suficiente entropía como para no requerir un algoritmo lento como BCrypt. | Implementa `TokenService`. |
 
+<p align="center"><i>Tabla 106. Infrastructure Layer, sub-capa Security: Services (Identity & Access Context).</i></p>
+
 **Sub-capa Security: Authorization**
 
 | Nombre | Responsabilidad principal | Relación con otros elementos |
@@ -4609,11 +4892,15 @@ Clases que resuelven el acceso a la base de datos MySQL y a los mecanismos técn
 | BearerAuthorizationRequestFilter | En cada petición extrae el token del encabezado `Authorization`, valida su firma y expiración, obtiene el identificador de la sesión y comprueba que siga vigente y que el hash coincida. Si la sesión fue cerrada o revocada, la petición se rechaza con 401 Unauthorized. Si es válida, registra el usuario y su rol en el contexto de seguridad sin cargar la cuenta completa. | Usa `TokenService` y `SessionQueryService`. |
 | WebSecurityConfiguration | Configura Spring Security sin estado de servidor, deja públicas las rutas de registro, inicio de sesión y documentación, exige autenticación en el resto y registra el filtro de autorización. | Registra `BearerAuthorizationRequestFilter`. |
 
+<p align="center"><i>Tabla 107. Infrastructure Layer, sub-capa Security: Authorization (Identity & Access Context).</i></p>
+
 **Sub-capa Messaging: Publishers**
 
 | Nombre | Responsabilidad principal | Relación con otros elementos |
 | --- | --- | --- |
 | SpringDomainEventPublisher | Publica los eventos de dominio dentro del monolito modular mediante el `ApplicationEventPublisher` de Spring, sin un message broker externo. | Implementa `DomainEventPublisher`. |
+
+<p align="center"><i>Tabla 108. Infrastructure Layer, sub-capa Messaging: Publishers (Identity & Access Context).</i></p>
 
 #### 2.6.1.5. Bounded Context Software Architecture Component Level Diagrams
 
@@ -4677,6 +4964,8 @@ El diagrama de base de datos (Imagen 63) presenta los objetos que permiten la pe
 | created_at | datetime(6) | NOT NULL | Instante de creación de la cuenta, en UTC. |
 | updated_at | datetime(6) | NOT NULL | Instante de la última modificación, en UTC. |
 
+<p align="center"><i>Tabla 109. Estructura de la tabla `users` (Identity & Access Context).</i></p>
+
 La tabla incluye un índice único sobre `email`, que garantiza a nivel de base de datos la unicidad de las cuentas incluso ante registros simultáneos.
 
 **Tabla `sessions`**
@@ -4690,6 +4979,8 @@ La tabla incluye un índice único sobre `email`, que garantiza a nivel de base 
 | issued_at | datetime(6) | NOT NULL | Instante de emisión del token, en UTC. |
 | expires_at | datetime(6) | NOT NULL | Instante en que el token deja de ser válido, en UTC. |
 | revoked_at | datetime(6) | - | Instante del cierre o la revocación de la sesión; es nulo mientras la sesión siga abierta. |
+
+<p align="center"><i>Tabla 110. Estructura de la tabla `sessions` (Identity & Access Context).</i></p>
 
 La clave foránea `user_id` cuenta con un índice, que MySQL crea automáticamente para toda clave foránea y que soporta la consulta de las sesiones vigentes de una cuenta. La columna `revoked_at` permite que el filtro de autorización rechace un token cerrado o revocado aunque su firma siga siendo válida.
 
@@ -4732,6 +5023,8 @@ En esta capa se representan las reglas de formación y coordinación de la red d
 | familyLinks | List\<FamilyLink\> | private | Vínculos familiares del círculo, activos o revocados. |
 | createdAt | Instant | private | Instante de creación del círculo, en UTC. |
 
+<p align="center"><i>Tabla 111. Atributos de CareCircle (Care Circle).</i></p>
+
 | Método | Visibilidad | Descripción |
 | --- | --- | --- |
 | create(olderAdultId, createdAt) | public (static) | Factory que crea el círculo de un adulto mayor y registra el evento `CareCircleCreated`. |
@@ -4744,6 +5037,8 @@ En esta capa se representan las reglas de formación y coordinación de la red d
 | isActiveRelative(relativeId) | public | Indica si el familiar tiene un vínculo activo con el círculo. |
 | activeFamilyLinks() | public | Devuelve los vínculos activos del círculo. |
 
+<p align="center"><i>Tabla 112. Métodos de CareCircle (Care Circle).</i></p>
+
 `CareShift` (Aggregate Root): representa la responsabilidad de un familiar sobre el seguimiento del adulto mayor en una fecha determinada.
 
 | Atributo | Tipo | Visibilidad | Descripción |
@@ -4755,11 +5050,15 @@ En esta capa se representan las reglas de formación y coordinación de la red d
 | createdAt | Instant | private | Instante de creación del turno, en UTC. |
 | updatedAt | Instant | private | Instante de la última modificación, en UTC. |
 
+<p align="center"><i>Tabla 113. Atributos de CareShift (Care Circle).</i></p>
+
 | Método | Visibilidad | Descripción |
 | --- | --- | --- |
 | assign(careCircleId, relativeId, shiftDate, today, createdAt) | public (static) | Factory que asigna el turno a un familiar; rechaza fechas anteriores al día actual del adulto mayor. Registra el evento `CareShiftAssigned`. |
 | reassignTo(newRelativeId, today, updatedAt) | public | Cambia el responsable del turno; rechaza turnos de fechas pasadas y reasignaciones al mismo familiar. Permite cubrir los turnos de un familiar cuyo vínculo fue revocado. Registra el evento `CareShiftReassigned`. |
 | isAssignedTo(relativeId) | public | Indica si el turno está asignado al familiar indicado. |
+
+<p align="center"><i>Tabla 114. Métodos de CareShift (Care Circle).</i></p>
 
 `SharedNote` (Aggregate Root): representa una nota con información relevante sobre el adulto mayor, visible para todos los familiares del círculo.
 
@@ -4772,11 +5071,15 @@ En esta capa se representan las reglas de formación y coordinación de la red d
 | createdAt | Instant | private | Instante de creación de la nota, en UTC. |
 | updatedAt | Instant | private | Instante de la última edición, en UTC. |
 
+<p align="center"><i>Tabla 115. Atributos de SharedNote (Care Circle).</i></p>
+
 | Método | Visibilidad | Descripción |
 | --- | --- | --- |
 | create(careCircleId, authorId, content, createdAt) | public (static) | Factory que registra una nueva nota y el evento `SharedNoteCreated`. |
 | edit(editorId, content, updatedAt) | public | Reemplaza el contenido de la nota; solo el autor puede editarla. Registra el evento `SharedNoteEdited`. |
 | isAuthoredBy(relativeId) | public | Indica si la nota fue creada por el familiar indicado. |
+
+<p align="center"><i>Tabla 116. Métodos de SharedNote (Care Circle).</i></p>
 
 **Sub-capa Model: Entities**
 
@@ -4792,12 +5095,16 @@ En esta capa se representan las reglas de formación y coordinación de la red d
 | usedAt | Instant | private | Instante del canje; es nulo mientras el código no se haya usado. |
 | usedBy | RelativeId | private | Familiar que canjeó el código; es nulo mientras no se haya usado. |
 
+<p align="center"><i>Tabla 117. Atributos de InvitationCode (Care Circle).</i></p>
+
 | Método | Visibilidad | Descripción |
 | --- | --- | --- |
 | isRedeemableAt(referenceTime) | public | Indica si el código está pendiente y su vigencia no terminó en el instante indicado. |
 | markAsUsed(relativeId, usedAt) | public | Registra el canje del código por el familiar. |
 | isDueForExpiration(referenceTime) | public | Indica si el código sigue pendiente pero su vigencia ya terminó. |
 | expire() | public | Marca el código como expirado. |
+
+<p align="center"><i>Tabla 118. Métodos de InvitationCode (Care Circle).</i></p>
 
 `FamilyLink`: representa la autorización de un familiar para acompañar al adulto mayor. Pertenece al aggregate `CareCircle` y no se manipula fuera de él.
 
@@ -4810,11 +5117,15 @@ En esta capa se representan las reglas de formación y coordinación de la red d
 | linkedAt | Instant | private | Instante en que el vínculo se estableció o se reactivó por última vez, en UTC. |
 | revokedAt | Instant | private | Instante de la revocación; es nulo mientras el vínculo esté activo. |
 
+<p align="center"><i>Tabla 119. Atributos de FamilyLink (Care Circle).</i></p>
+
 | Método | Visibilidad | Descripción |
 | --- | --- | --- |
 | revoke(revokedAt) | public | Marca el vínculo como revocado. |
 | reactivate(relationshipLabel, linkedAt) | public | Vuelve a activar un vínculo revocado. |
 | isActive() | public | Indica si el vínculo se encuentra activo. |
+
+<p align="center"><i>Tabla 120. Métodos de FamilyLink (Care Circle).</i></p>
 
 **Sub-capa Model: Value Objects**
 
@@ -4829,12 +5140,16 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | RelationshipLabel | value: String | Parentesco declarado por el familiar, por ejemplo "hija", de máximo 60 caracteres. |
 | NoteContent | value: String | Contenido de una nota; no puede estar vacío ni superar los 65 535 bytes de la columna TEXT. |
 
+<p align="center"><i>Tabla 121. Domain Layer, sub-capa Model: Value Objects (Care Circle).</i></p>
+
 **Sub-capa Model: Enumerations**
 
 | Nombre | Valores | Descripción |
 | --- | --- | --- |
 | InvitationStatus | PENDING, USED, EXPIRED | Estado del ciclo de vida de un código de invitación. |
 | LinkStatus | ACTIVE, REVOKED | Estado de un vínculo familiar. |
+
+<p align="center"><i>Tabla 122. Domain Layer, sub-capa Model: Enumerations (Care Circle).</i></p>
 
 **Sub-capa Model: Commands**
 
@@ -4851,6 +5166,8 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | CreateSharedNoteCommand | careCircleId, authorId, content | Intención de registrar una nota compartida. |
 | EditSharedNoteCommand | sharedNoteId, editorId, content | Intención de modificar el contenido de una nota existente. |
 
+<p align="center"><i>Tabla 123. Domain Layer, sub-capa Model: Commands (Care Circle).</i></p>
+
 **Sub-capa Model: Queries**
 
 | Nombre | Atributos | Descripción |
@@ -4863,6 +5180,8 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | GetActiveFamilyLinksByRelativeIdQuery | relativeId | Consulta de los círculos a los que un familiar está vinculado. |
 | GetCareShiftsByDateRangeQuery | careCircleId, requesterId, fromDate, toDate | Consulta de los turnos de un círculo en un rango de fechas; con un rango de un solo día devuelve el turno vigente. |
 | GetSharedNotesByCareCircleIdQuery | careCircleId, requesterId | Consulta de las notas compartidas de un círculo, de la más reciente a la más antigua. |
+
+<p align="center"><i>Tabla 124. Domain Layer, sub-capa Model: Queries (Care Circle).</i></p>
 
 **Sub-capa Model: Events**
 
@@ -4879,6 +5198,8 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | SharedNoteCreated | sharedNoteId, careCircleId, authorId, occurredAt | Se registró una nota compartida. |
 | SharedNoteEdited | sharedNoteId, occurredAt | Se modificó una nota compartida. |
 
+<p align="center"><i>Tabla 125. Domain Layer, sub-capa Model: Events (Care Circle).</i></p>
+
 **Sub-capa Repositories**
 
 | Tipo | Nombre | Métodos principales | Descripción |
@@ -4886,6 +5207,8 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | Interface | CareCircleRepository | save(careCircle), findById(careCircleId), findByOlderAdultId(olderAdultId), findByInvitationCode(code), findAllByActiveRelativeId(relativeId), findDueInvitationCodes(referenceTime) | Contrato de persistencia del aggregate `CareCircle` junto con sus códigos y vínculos. Se implementa en Infrastructure. |
 | Interface | CareShiftRepository | save(careShift), findById(careShiftId), existsByCareCircleIdAndShiftDate(careCircleId, shiftDate), findAllByCareCircleIdAndShiftDateBetween(careCircleId, fromDate, toDate) | Contrato de persistencia del aggregate `CareShift`. Se implementa en Infrastructure. |
 | Interface | SharedNoteRepository | save(sharedNote), findById(sharedNoteId), findAllByCareCircleId(careCircleId) | Contrato de persistencia del aggregate `SharedNote`. Se implementa en Infrastructure. |
+
+<p align="center"><i>Tabla 126. Domain Layer, sub-capa Repositories (Care Circle).</i></p>
 
 **Sub-capa Services**
 
@@ -4897,6 +5220,8 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | Interface | CareShiftQueryService | handle(GetCareShiftsByDateRangeQuery) | Contrato de la lectura del calendario de turnos. |
 | Interface | SharedNoteCommandService | handle(CreateSharedNoteCommand), handle(EditSharedNoteCommand) | Contrato de las operaciones de escritura sobre las notas. |
 | Interface | SharedNoteQueryService | handle(GetSharedNotesByCareCircleIdQuery) | Contrato de la lectura de notas compartidas. |
+
+<p align="center"><i>Tabla 127. Domain Layer, sub-capa Services (Care Circle).</i></p>
 
 #### 2.6.2.2. Interface Layer
 
@@ -4911,6 +5236,8 @@ Clases que exponen el bounded context hacia el exterior y traducen las peticione
 | FamilyLinksController | POST /api/v1/family-links, GET /api/v1/family-links?relativeId={relativeId}, GET /api/v1/care-circles/{careCircleId}/family-links, DELETE /api/v1/care-circles/{careCircleId}/family-links/{familyLinkId} | Punto de entrada del canje de códigos, que responde 404 Not Found si el código no existe y 409 Conflict si ya fue usado o expiró; de la consulta de los círculos de un familiar; de la lista de familiares de un círculo; y de la revocación de vínculos. |
 | CareShiftsController | POST /api/v1/care-circles/{careCircleId}/care-shifts, GET /api/v1/care-circles/{careCircleId}/care-shifts?from={fromDate}&to={toDate}, PUT /api/v1/care-circles/{careCircleId}/care-shifts/{careShiftId} | Punto de entrada de la asignación de turnos, que responde 409 Conflict si la fecha ya está cubierta; de la consulta del calendario; y de la reasignación. |
 | SharedNotesController | POST /api/v1/care-circles/{careCircleId}/shared-notes, GET /api/v1/care-circles/{careCircleId}/shared-notes, PUT /api/v1/care-circles/{careCircleId}/shared-notes/{sharedNoteId} | Punto de entrada de la creación, consulta y edición de notas; la edición responde 403 Forbidden si el solicitante no es el autor. |
+
+<p align="center"><i>Tabla 128. Interface Layer, sub-capa REST: Controllers (Care Circle).</i></p>
 
 Los endpoints bajo `/care-circles/{careCircleId}` responden 403 Forbidden cuando el usuario autenticado no es el adulto mayor dueño ni un familiar con vínculo activo.
 
@@ -4929,6 +5256,8 @@ Los endpoints bajo `/care-circles/{careCircleId}` responden 403 Forbidden cuando
 | EditSharedNoteResource | content | Datos de entrada para editar una nota. |
 | SharedNoteResource | id, careCircleId, authorId, content, createdAt, updatedAt | Representación de una nota compartida. |
 
+<p align="center"><i>Tabla 129. Interface Layer, sub-capa REST: Resources (Care Circle).</i></p>
+
 **Sub-capa REST: Transform**
 
 | Nombre | Descripción |
@@ -4944,17 +5273,23 @@ Los endpoints bajo `/care-circles/{careCircleId}` responden 403 Forbidden cuando
 | CreateSharedNoteCommandFromResourceAssembler | Combina la petición con el círculo y el autor para construir el comando de creación de nota. |
 | EditSharedNoteCommandFromResourceAssembler | Combina la petición con la nota y el editor para construir el comando de edición. |
 
+<p align="center"><i>Tabla 130. Interface Layer, sub-capa REST: Transform (Care Circle).</i></p>
+
 **Sub-capa Scheduling: Jobs**
 
 | Nombre | Descripción |
 | --- | --- |
 | InvitationCodeExpirationScheduler | Tarea periódica que consulta los códigos vencidos con `GetDueInvitationCodesQuery` y envía un `ExpireInvitationCodeCommand` por cada uno. |
 
+<p align="center"><i>Tabla 131. Interface Layer, sub-capa Scheduling: Jobs (Care Circle).</i></p>
+
 **Sub-capa ACL**
 
 | Tipo | Nombre | Métodos principales | Descripción |
 | --- | --- | --- | --- |
 | Interface | CareCircleContextFacade | fetchCareCircleIdByOlderAdultId(olderAdultId): Optional\<UUID\>, fetchOlderAdultIdByCareCircleId(careCircleId): Optional\<UUID\>, fetchActiveRelativeIdsByOlderAdultId(olderAdultId): List\<UUID\>, isActiveRelativeOf(relativeId, olderAdultId): boolean, hasAccessToCareCircle(userId, careCircleId): boolean | Contrato que el contexto ofrece a los demás. Alerts and Safety lo usa para determinar a qué familiares notificar; Daily Check-in, Wellbeing Monitoring y Alerts and Safety, para verificar que un familiar esté vinculado antes de mostrar información; Social Companionship, para resolver los destinatarios de los mensajes. Recibe y devuelve tipos primitivos para no exponer clases del dominio. |
+
+<p align="center"><i>Tabla 132. Interface Layer, sub-capa ACL (Care Circle).</i></p>
 
 #### 2.6.2.3. Application Layer
 
@@ -4968,6 +5303,8 @@ Clases que orquestan los flujos del contexto, coordinando los aggregates, los re
 | CareShiftCommandServiceImpl | Verifica que el solicitante tenga acceso al círculo y que el responsable tenga un vínculo activo; calcula el día actual en la zona horaria del adulto mayor; comprueba que la fecha no esté cubierta e invoca al aggregate. | Implementa `CareShiftCommandService`; usa `CareShiftRepository`, `CareCircleRepository`, `ExternalIamService` y `DomainEventPublisher`. |
 | SharedNoteCommandServiceImpl | Verifica que el autor sea un familiar con vínculo activo antes de registrar una nota y delega en el aggregate la verificación de autoría al editarla. | Implementa `SharedNoteCommandService`; usa `SharedNoteRepository`, `CareCircleRepository` y `DomainEventPublisher`. |
 
+<p align="center"><i>Tabla 133. Application Layer, sub-capa Internal: CommandServices (Command Handlers) (Care Circle).</i></p>
+
 **Sub-capa Internal: QueryServices**
 
 | Nombre | Responsabilidad principal | Relación con otros elementos |
@@ -4976,12 +5313,16 @@ Clases que orquestan los flujos del contexto, coordinando los aggregates, los re
 | CareShiftQueryServiceImpl | Resuelve la consulta del calendario de turnos de un círculo, previa verificación de acceso. | Implementa `CareShiftQueryService`; usa `CareShiftRepository` y `CareCircleRepository`. |
 | SharedNoteQueryServiceImpl | Resuelve la consulta de notas compartidas de un círculo, previa verificación de acceso. | Implementa `SharedNoteQueryService`; usa `SharedNoteRepository` y `CareCircleRepository`. |
 
+<p align="center"><i>Tabla 134. Application Layer, sub-capa Internal: QueryServices (Care Circle).</i></p>
+
 **Sub-capa Internal: Event Handlers**
 
 | Nombre | Responsabilidad principal | Relación con otros elementos |
 | --- | --- | --- |
 | OlderAdultRegisteredEventHandler | Crea el círculo de cuidado de un adulto mayor recién registrado. Se ejecuta de forma síncrona dentro de la transacción del registro, de modo que no exista un adulto mayor sin círculo. | Escucha `OlderAdultRegistered` de Identity & Access; envía `CreateCareCircleCommand`. |
 | InvitationCodeRedeemedEventHandler | Establece el vínculo familiar tras el canje de un código. Se ejecuta en la misma transacción del canje, de modo que el consumo del código y la creación del vínculo ocurran juntos. | Escucha `InvitationCodeRedeemed`; envía `EstablishFamilyLinkCommand`. |
+
+<p align="center"><i>Tabla 135. Application Layer, sub-capa Internal: Event Handlers (Care Circle).</i></p>
 
 **Sub-capa Internal: Outbound Services**
 
@@ -4990,11 +5331,15 @@ Clases que orquestan los flujos del contexto, coordinando los aggregates, los re
 | Interface | InvitationCodeGenerator | generate(): InvitationCodeValue | Abstracción de la generación aleatoria de códigos de invitación. |
 | Class | ExternalIamService | fetchUserRole(userId), isActiveUser(userId), fetchTimeZone(userId) | Consume `IamContextFacade` y traduce sus respuestas a tipos del contexto, como `ZoneId`. |
 
+<p align="center"><i>Tabla 136. Application Layer, sub-capa Internal: Outbound Services (Care Circle).</i></p>
+
 **Sub-capa ACL**
 
 | Nombre | Responsabilidad principal | Relación con otros elementos |
 | --- | --- | --- |
 | CareCircleContextFacadeImpl | Resuelve las consultas de otros contextos sobre círculos y vínculos y las devuelve en tipos primitivos. | Implementa `CareCircleContextFacade`; usa `CareCircleRepository`. |
+
+<p align="center"><i>Tabla 137. Application Layer, sub-capa ACL (Care Circle).</i></p>
 
 #### 2.6.2.4. Infrastructure Layer
 
@@ -5010,6 +5355,8 @@ Clases que resuelven el acceso a la base de datos MySQL y la generación de cód
 | CareShiftPersistenceEntity | Representa una fila de la tabla `care_shifts`. | Usada por `CareShiftJpaRepository` y `CareShiftPersistenceMapper`. |
 | SharedNotePersistenceEntity | Representa una fila de la tabla `shared_notes`. | Usada por `SharedNoteJpaRepository` y `SharedNotePersistenceMapper`. |
 
+<p align="center"><i>Tabla 138. Infrastructure Layer, sub-capa Persistence: JPA Entities (Care Circle).</i></p>
+
 **Sub-capa Persistence: JPA Repositories**
 
 | Nombre | Responsabilidad principal | Relación con otros elementos |
@@ -5017,6 +5364,8 @@ Clases que resuelven el acceso a la base de datos MySQL y la generación de cód
 | CareCircleJpaRepository | Interfaz de Spring Data JPA con las consultas por adulto mayor y por código, resueltas sobre los índices únicos de `older_adult_id` y `code`, además de las consultas por familiar activo y de códigos vencidos, esta última resuelta sobre el índice `(status, expires_at)`. | Extiende `JpaRepository`; usada por `CareCircleRepositoryImpl`. |
 | CareShiftJpaRepository | Interfaz de Spring Data JPA con las consultas por círculo y rango de fechas, resueltas sobre el índice único `(care_circle_id, shift_date)`. | Extiende `JpaRepository`; usada por `CareShiftRepositoryImpl`. |
 | SharedNoteJpaRepository | Interfaz de Spring Data JPA con la consulta de notas por círculo ordenadas por fecha, resuelta sobre el índice `(care_circle_id, created_at)`. | Extiende `JpaRepository`; usada por `SharedNoteRepositoryImpl`. |
+
+<p align="center"><i>Tabla 139. Infrastructure Layer, sub-capa Persistence: JPA Repositories (Care Circle).</i></p>
 
 **Sub-capa Persistence: Repositories**
 
@@ -5026,6 +5375,8 @@ Clases que resuelven el acceso a la base de datos MySQL y la generación de cód
 | CareShiftRepositoryImpl | Persiste y recupera el aggregate `CareShift`. Si dos familiares se asignan la misma fecha de forma simultánea, traduce la violación del índice único en una excepción de dominio. | Implementa `CareShiftRepository`; usa `CareShiftJpaRepository` y `CareShiftPersistenceMapper`. |
 | SharedNoteRepositoryImpl | Persiste y recupera el aggregate `SharedNote`. | Implementa `SharedNoteRepository`; usa `SharedNoteJpaRepository` y `SharedNotePersistenceMapper`. |
 
+<p align="center"><i>Tabla 140. Infrastructure Layer, sub-capa Persistence: Repositories (Care Circle).</i></p>
+
 **Sub-capa Persistence: Mappers**
 
 | Nombre | Responsabilidad principal | Relación con otros elementos |
@@ -5034,11 +5385,15 @@ Clases que resuelven el acceso a la base de datos MySQL y la generación de cód
 | CareShiftPersistenceMapper | Traduce entre el aggregate `CareShift` y `CareShiftPersistenceEntity`. | Usado por `CareShiftRepositoryImpl`. |
 | SharedNotePersistenceMapper | Traduce entre el aggregate `SharedNote` y `SharedNotePersistenceEntity`. | Usado por `SharedNoteRepositoryImpl`. |
 
+<p align="center"><i>Tabla 141. Infrastructure Layer, sub-capa Persistence: Mappers (Care Circle).</i></p>
+
 **Sub-capa Services**
 
 | Nombre | Responsabilidad principal | Relación con otros elementos |
 | --- | --- | --- |
 | SecureRandomInvitationCodeGenerator | Genera códigos con `SecureRandom`, un generador criptográficamente seguro, para que no puedan predecirse. | Implementa `InvitationCodeGenerator`. |
+
+<p align="center"><i>Tabla 142. Infrastructure Layer, sub-capa Services (Care Circle).</i></p>
 
 #### 2.6.2.5. Bounded Context Software Architecture Component Level Diagrams
 
@@ -5084,6 +5439,8 @@ El diagrama de base de datos presenta los objetos que permiten la persistencia d
 | older_adult_id | binary(16) | NOT NULL, UNIQUE, FK → users.id | Adulto mayor dueño del círculo. |
 | created_at | datetime(6) | NOT NULL | Fecha y hora de creación del círculo, en UTC. |
 
+<p align="center"><i>Tabla 143. Estructura de la tabla care_circles (Care Circle).</i></p>
+
 Esta tabla es el punto de entrada del contexto: representa la red de apoyo de un adulto mayor. La restricción `UNIQUE` sobre `older_adult_id` garantiza que cada adulto mayor tenga exactamente un círculo, que se crea al completarse su registro en Identity & Access.
 
 **Tabla invitation_codes**
@@ -5099,6 +5456,8 @@ Esta tabla es el punto de entrada del contexto: representa la red de apoyo de un
 | used_at | datetime(6) | - | Momento en que fue canjeado. Nulo mientras no se haya usado. |
 | used_by_user_id | binary(16) | FK → users.id | Familiar que canjeó el código. Nulo mientras no se haya usado. |
 
+<p align="center"><i>Tabla 144. Estructura de la tabla invitation_codes (Care Circle).</i></p>
+
 Esta tabla registra los códigos temporales con los que un familiar se incorpora al círculo. La restricción `UNIQUE` sobre `code` impide que dos códigos compartan el mismo valor. Incluye dos índices: `(care_circle_id, status)`, para consultar los códigos vigentes de un círculo, y `(status, expires_at)`, para que la tarea periódica encuentre los códigos pendientes cuya vigencia ya terminó.
 
 **Tabla family_links**
@@ -5113,6 +5472,8 @@ Esta tabla registra los códigos temporales con los que un familiar se incorpora
 | linked_at | datetime(6) | NOT NULL | Momento en que el vínculo se estableció o se reactivó por última vez, en UTC. |
 | revoked_at | datetime(6) | - | Momento de la revocación. Nulo mientras el vínculo esté activo. |
 
+<p align="center"><i>Tabla 145. Estructura de la tabla family_links (Care Circle).</i></p>
+
 Esta tabla registra la autorización de cada familiar para acompañar al adulto mayor. El índice único sobre `(care_circle_id, relative_id)` garantiza que un familiar tenga un solo vínculo con cada círculo; si el vínculo se revoca y luego se restablece, se reactiva la misma fila en lugar de crear otra.
 
 **Tabla care_shifts**
@@ -5126,6 +5487,8 @@ Esta tabla registra la autorización de cada familiar para acompañar al adulto 
 | created_at | datetime(6) | NOT NULL | Fecha y hora de creación del turno, en UTC. |
 | updated_at | datetime(6) | NOT NULL | Fecha y hora de la última modificación, en UTC. |
 
+<p align="center"><i>Tabla 146. Estructura de la tabla care_shifts (Care Circle).</i></p>
+
 Esta tabla registra qué familiar es responsable del seguimiento del adulto mayor en cada fecha. El índice único sobre `(care_circle_id, shift_date)` permite un solo turno por círculo y fecha, por lo que si dos familiares intentan asignarse el mismo día de forma simultánea, la base de datos rechaza al segundo.
 
 **Tabla shared_notes**
@@ -5138,6 +5501,8 @@ Esta tabla registra qué familiar es responsable del seguimiento del adulto mayo
 | content | text | NOT NULL | Contenido de la nota. |
 | created_at | datetime(6) | NOT NULL | Fecha y hora de creación de la nota, en UTC. |
 | updated_at | datetime(6) | NOT NULL | Fecha y hora de la última edición, en UTC. |
+
+<p align="center"><i>Tabla 147. Estructura de la tabla shared_notes (Care Circle).</i></p>
 
 Esta tabla almacena las notas con información relevante sobre el adulto mayor, visibles para todos los familiares del círculo. Incluye un índice sobre `(care_circle_id, created_at)` para optimizar la consulta de las notas de un círculo, de la más reciente a la más antigua.
 
@@ -5179,6 +5544,8 @@ En esta capa se representan las reglas que gobiernan la interacción diaria con 
 | latestPause | QuestionPause | private | Pausa más reciente del adulto mayor; es nula si nunca pausó las preguntas o si reactivó la última. |
 | updatedAt | Instant | private | Instante de la última modificación, en UTC. |
 
+<p align="center"><i>Tabla 148. Atributos de CheckInPreferences (Daily Check-in).</i></p>
+
 | Método | Visibilidad | Descripción |
 | --- | --- | --- |
 | initialize(olderAdultId, updatedAt) | public (static) | Factory que crea las preferencias con la hora y el plazo predeterminados y registra el evento `CheckInPreferencesInitialized`. |
@@ -5190,6 +5557,8 @@ En esta capa se representan las reglas que gobiernan la interacción diaria con 
 | disableSimplifiedMode(updatedAt) | public | Desactiva el modo simplificado y registra el evento `SimplifiedModeDisabled`, siempre que estuviera activo. |
 | isPausedOn(date) | public | Indica si las preguntas están pausadas en la fecha indicada. |
 | windowFor(checkDate, timeZone) | public | Calcula los instantes de presentación y de vencimiento del check-in de una fecha, según la hora configurada, el plazo y la zona horaria del adulto mayor. |
+
+<p align="center"><i>Tabla 149. Métodos de CheckInPreferences (Daily Check-in).</i></p>
 
 `CheckIn` (Aggregate Root): representa la interacción de un día concreto con el adulto mayor. Controla las transiciones entre pendiente, respondido, no respondido y omitido.
 
@@ -5206,6 +5575,8 @@ En esta capa se representan las reglas que gobiernan la interacción diaria con 
 | status | CheckInStatus | private | Estado del check-in. |
 | answeredAt | Instant | private | Instante de la respuesta; es nulo mientras no haya respuesta. |
 
+<p align="center"><i>Tabla 150. Atributos de CheckIn (Daily Check-in).</i></p>
+
 | Método | Visibilidad | Descripción |
 | --- | --- | --- |
 | open(olderAdultId, questionId, checkDate, window) | public (static) | Factory que abre el check-in pendiente de una fecha y registra el evento `CheckInOpened`. |
@@ -5215,6 +5586,8 @@ En esta capa se representan las reglas que gobiernan la interacción diaria con 
 | expire(referenceTime) | public | Marca como no respondido un check-in pendiente cuyo plazo venció y registra el evento `CheckInMissed`. |
 | skip(skippedAt) | public | Marca como omitido un check-in pendiente cuyo día terminó con las preguntas pausadas y registra el evento `CheckInSkipped`. |
 | isPending() | public | Indica si el check-in sigue pendiente. |
+
+<p align="center"><i>Tabla 151. Métodos de CheckIn (Daily Check-in).</i></p>
 
 **Sub-capa Model: Entities**
 
@@ -5226,9 +5599,13 @@ En esta capa se representan las reglas que gobiernan la interacción diaria con 
 | pausedDate | LocalDate | private | Fecha pausada, en la zona horaria del adulto mayor. |
 | createdAt | Instant | private | Instante en que se activó la pausa, en UTC. |
 
+<p align="center"><i>Tabla 152. Atributos de QuestionPause (Daily Check-in).</i></p>
+
 | Método | Visibilidad | Descripción |
 | --- | --- | --- |
 | appliesTo(date) | public | Indica si la pausa corresponde a la fecha indicada. |
+
+<p align="center"><i>Tabla 153. Métodos de QuestionPause (Daily Check-in).</i></p>
 
 `CheckInQuestion`: representa una pregunta del catálogo que puede presentarse en un check-in. Es una entidad de catálogo de solo lectura: se carga al iniciar la aplicación, no forma parte de ningún aggregate y se consulta mediante su propio repositorio.
 
@@ -5239,9 +5616,13 @@ En esta capa se representan las reglas que gobiernan la interacción diaria con 
 | tone | String | private | Tono de la pregunta, por ejemplo cálido o reflexivo, opcional. |
 | active | boolean | private | Indica si la pregunta forma parte de la rotación. |
 
+<p align="center"><i>Tabla 154. Atributos de CheckInQuestion (Daily Check-in).</i></p>
+
 | Método | Visibilidad | Descripción |
 | --- | --- | --- |
 | isActive() | public | Indica si la pregunta puede seleccionarse para un check-in. |
+
+<p align="center"><i>Tabla 155. Métodos de CheckInQuestion (Daily Check-in).</i></p>
 
 **Sub-capa Model: Value Objects**
 
@@ -5257,6 +5638,8 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | PositiveActivity | value: String | Actividad positiva informada por el adulto mayor, de máximo 200 caracteres. |
 | QuestionText | value: String | Texto de una pregunta, obligatorio y de máximo 200 caracteres. |
 
+<p align="center"><i>Tabla 156. Domain Layer, sub-capa Model: Value Objects (Daily Check-in).</i></p>
+
 **Sub-capa Model: Enumerations**
 
 | Nombre | Valores | Descripción |
@@ -5264,11 +5647,15 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | CheckInStatus | PENDING, ANSWERED, MISSED, SKIPPED | Estado del check-in: pendiente, respondido, no respondido u omitido por pausa. |
 | MoodLevel | VERY_LOW, LOW, NEUTRAL, GOOD, VERY_GOOD | Escala de estado de ánimo que el adulto mayor selecciona con un solo toque. |
 
+<p align="center"><i>Tabla 157. Domain Layer, sub-capa Model: Enumerations (Daily Check-in).</i></p>
+
 **Sub-capa Model: Domain Services**
 
 | Nombre | Métodos principales | Descripción |
 | --- | --- | --- |
 | QuestionSelectionService | select(activeQuestions, recentQuestionIds): CheckInQuestionId | Elige la pregunta del día priorizando las que nunca se usaron y, entre las usadas, la que se presentó hace más tiempo. Así ninguna pregunta se repite antes de recorrer el conjunto activo y la pregunta siempre difiere de la del día anterior. |
+
+<p align="center"><i>Tabla 158. Domain Layer, sub-capa Model: Domain Services (Daily Check-in).</i></p>
 
 **Sub-capa Model: Commands**
 
@@ -5285,6 +5672,8 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | AnswerCheckInCommand | checkInId, olderAdultId, mood, positiveActivity | Intención del adulto mayor de responder su check-in. |
 | ExpireCheckInCommand | checkInId | Intención de cerrar un check-in pendiente cuyo plazo venció. |
 
+<p align="center"><i>Tabla 159. Domain Layer, sub-capa Model: Commands (Daily Check-in).</i></p>
+
 **Sub-capa Model: Queries**
 
 | Nombre | Atributos | Descripción |
@@ -5296,6 +5685,8 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | GetCheckInsDueForPromptQuery | referenceTime | Consulta de los check-ins pendientes, aún no avisados, cuyo horario ya llegó. |
 | GetCheckInsPastDeadlineQuery | referenceTime | Consulta de los check-ins pendientes cuyo plazo venció. |
 | GetCheckInQuestionByIdQuery | questionId | Consulta del texto de una pregunta del catálogo. |
+
+<p align="center"><i>Tabla 160. Domain Layer, sub-capa Model: Queries (Daily Check-in).</i></p>
 
 **Sub-capa Model: Events**
 
@@ -5313,6 +5704,8 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | CheckInMissed | checkInId, olderAdultId, checkDate, occurredAt | El plazo venció sin respuesta. Lo consume Alerts and Safety. |
 | CheckInSkipped | checkInId, olderAdultId, checkDate, occurredAt | El día terminó con las preguntas pausadas, por lo que no se genera una alerta de inactividad. |
 
+<p align="center"><i>Tabla 161. Domain Layer, sub-capa Model: Events (Daily Check-in).</i></p>
+
 **Sub-capa Repositories**
 
 | Tipo | Nombre | Métodos principales | Descripción |
@@ -5320,6 +5713,8 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | Interface | CheckInPreferencesRepository | save(preferences), findByOlderAdultId(olderAdultId), findAll() | Contrato de persistencia del aggregate `CheckInPreferences` junto con su pausa más reciente. Se implementa en Infrastructure. |
 | Interface | CheckInRepository | save(checkIn), findById(checkInId), findByOlderAdultIdAndCheckDate(olderAdultId, checkDate), existsByOlderAdultIdAndCheckDate(olderAdultId, checkDate), findAllByOlderAdultIdAndCheckDateBetween(olderAdultId, fromDate, toDate), findAllPendingDueForPrompt(referenceTime), findAllPendingPastDeadline(referenceTime), findRecentQuestionIds(olderAdultId, limit) | Contrato de persistencia del aggregate `CheckIn`. Se implementa en Infrastructure. |
 | Interface | CheckInQuestionRepository | findById(questionId), findAllActive(), saveAll(questions), count() | Contrato de consulta del catálogo de preguntas; `saveAll` solo se usa en la carga inicial. Se implementa en Infrastructure. |
+
+<p align="center"><i>Tabla 162. Domain Layer, sub-capa Repositories (Daily Check-in).</i></p>
 
 **Sub-capa Services**
 
@@ -5331,6 +5726,8 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | Interface | CheckInQueryService | handle(GetTodayCheckInQuery), handle(GetCheckInHistoryQuery), handle(GetCheckInsDueForPromptQuery), handle(GetCheckInsPastDeadlineQuery) | Contrato de la lectura de check-ins. |
 | Interface | CheckInQuestionQueryService | handle(GetCheckInQuestionByIdQuery) | Contrato de la lectura del catálogo de preguntas. |
 
+<p align="center"><i>Tabla 163. Domain Layer, sub-capa Services (Daily Check-in).</i></p>
+
 #### 2.6.3.2. Interface Layer
 
 Clases que exponen el bounded context hacia el exterior y traducen las peticiones entrantes al lenguaje del dominio.
@@ -5341,6 +5738,8 @@ Clases que exponen el bounded context hacia el exterior y traducen las peticione
 | --- | --- | --- |
 | CheckInsController | GET /api/v1/check-ins/today?olderAdultId={olderAdultId}, GET /api/v1/check-ins?olderAdultId={olderAdultId}&from={fromDate}&to={toDate}, POST /api/v1/check-ins/{checkInId}/answer | Punto de entrada de la consulta del check-in del día, del historial y del registro de la respuesta. La respuesta responde 409 Conflict si el check-in ya no está pendiente o su plazo venció. |
 | CheckInPreferencesController | GET /api/v1/check-in-preferences?olderAdultId={olderAdultId}, PUT /api/v1/check-in-preferences/{preferencesId}/reminder-time, POST /api/v1/check-in-preferences/{preferencesId}/daily-pause, DELETE /api/v1/check-in-preferences/{preferencesId}/daily-pause, PUT /api/v1/check-in-preferences/{preferencesId}/simplified-mode | Punto de entrada de la consulta y modificación de las preferencias. El cambio de hora responde 400 Bad Request con el rango válido si la hora está fuera de él. La pausa se activa con POST y se desactiva con DELETE; ambas responden 409 Conflict si las preguntas ya estaban en el estado solicitado. |
+
+<p align="center"><i>Tabla 164. Interface Layer, sub-capa REST: Controllers (Daily Check-in).</i></p>
 
 Las consultas de check-ins solo proceden para el propio adulto mayor o para un familiar con vínculo activo; las preferencias y la respuesta, solo para el propio adulto mayor. En otro caso se responde 403 Forbidden.
 
@@ -5354,6 +5753,8 @@ Las consultas de check-ins solo proceden para el propio adulto mayor o para un f
 | ScheduleCheckInResource | reminderTime | Datos de entrada para cambiar la hora del check-in. |
 | UpdateSimplifiedModeResource | enabled | Datos de entrada para activar o desactivar el modo simplificado. |
 
+<p align="center"><i>Tabla 165. Interface Layer, sub-capa REST: Resources (Daily Check-in).</i></p>
+
 **Sub-capa REST: Transform**
 
 | Nombre | Descripción |
@@ -5364,17 +5765,23 @@ Las consultas de check-ins solo proceden para el propio adulto mayor o para un f
 | ScheduleCheckInCommandFromResourceAssembler | Convierte la petición de cambio de hora en su comando. |
 | SimplifiedModeCommandFromResourceAssembler | Convierte la petición en el comando de activación o de desactivación, según el valor recibido. |
 
+<p align="center"><i>Tabla 166. Interface Layer, sub-capa REST: Transform (Daily Check-in).</i></p>
+
 **Sub-capa Scheduling: Jobs**
 
 | Nombre | Descripción |
 | --- | --- |
 | CheckInLifecycleScheduler | Tareas periódicas del ciclo del check-in. Cada hora consulta las preferencias con `GetAllCheckInPreferencesQuery` y envía un `OpenCheckInCommand` por adulto mayor, frecuencia suficiente porque el horario más temprano permitido es a las 06:00. Cada minuto consulta los check-ins por avisar y los vencidos, y envía un `PromptCheckInCommand` o un `ExpireCheckInCommand` por cada uno. |
 
+<p align="center"><i>Tabla 167. Interface Layer, sub-capa Scheduling: Jobs (Daily Check-in).</i></p>
+
 **Sub-capa ACL**
 
 | Tipo | Nombre | Métodos principales | Descripción |
 | --- | --- | --- | --- |
 | Interface | DailyCheckInContextFacade | fetchMoodsByDateRange(olderAdultId, fromDate, toDate): Map\<LocalDate, String\> | Contrato que el contexto ofrece a los demás. Wellbeing Monitoring lo usa para obtener los estados de ánimo de varios días consecutivos al evaluar patrones. Devuelve tipos estándar de Java para no exponer clases del dominio. |
+
+<p align="center"><i>Tabla 168. Interface Layer, sub-capa ACL (Daily Check-in).</i></p>
 
 #### 2.6.3.3. Application Layer
 
@@ -5387,6 +5794,8 @@ Clases que orquestan los flujos del contexto, coordinando los aggregates, los re
 | CheckInPreferencesCommandServiceImpl | Crea las preferencias sin duplicarlas si el adulto mayor ya tiene una configuración, cambia la hora y gestiona el modo simplificado. Activa la pausa del día en curso, calculado en la zona horaria del adulto mayor. Al reactivar las preguntas: si el día en curso está pausado, levanta la pausa y, si el plazo del check-in ya venció, le otorga un nuevo plazo de la misma duración desde la reactivación, sin superar el fin del día local; si no está pausado pero el día anterior terminó pausado, registra la reanudación por el inicio del nuevo día; en otro caso rechaza la operación. Es la única operación que modifica ambos aggregates en una misma transacción, porque la decisión del adulto mayor debe surtir efecto de inmediato. Tras persistir, publica los eventos acumulados. | Implementa `CheckInPreferencesCommandService`; usa `CheckInPreferencesRepository`, `CheckInRepository`, `ExternalIamService` y `DomainEventPublisher`. |
 | CheckInCommandServiceImpl | Abre el check-in del día en curso del adulto mayor si aún no existe: elige la pregunta con `QuestionSelectionService`, calcula la ventana con sus preferencias y, si el día anterior terminó pausado, envía `ResumeDailyCheckInCommand`. Avisa un check-in pendiente solo si sus preguntas no están pausadas; si se reactivan después del horario, el aviso se envía en la siguiente ejecución. Registra respuestas verificando que provengan del propio adulto mayor. Al vencer el plazo, marca el check-in como no respondido; si las preguntas están pausadas, lo deja pendiente y lo marca como omitido recién cuando termina el día local. | Implementa `CheckInCommandService`; usa `CheckInRepository`, `CheckInPreferencesRepository`, `CheckInQuestionRepository`, `QuestionSelectionService`, `ExternalIamService` y `DomainEventPublisher`. |
 
+<p align="center"><i>Tabla 169. Application Layer, sub-capa Internal: CommandServices (Command Handlers) (Daily Check-in).</i></p>
+
 **Sub-capa Internal: QueryServices**
 
 | Nombre | Responsabilidad principal | Relación con otros elementos |
@@ -5395,12 +5804,16 @@ Clases que orquestan los flujos del contexto, coordinando los aggregates, los re
 | CheckInQueryServiceImpl | Resuelve el check-in del día, calculado en la zona horaria del adulto mayor, junto con el estado de la pausa, y el historial, previa verificación de que el solicitante sea el adulto mayor o un familiar con vínculo activo. También resuelve los check-ins por avisar y los vencidos para las tareas periódicas. | Implementa `CheckInQueryService`; usa `CheckInRepository`, `CheckInPreferencesRepository`, `ExternalIamService` y `ExternalCareCircleService`. |
 | CheckInQuestionQueryServiceImpl | Resuelve la consulta de una pregunta del catálogo. | Implementa `CheckInQuestionQueryService`; usa `CheckInQuestionRepository`. |
 
+<p align="center"><i>Tabla 170. Application Layer, sub-capa Internal: QueryServices (Daily Check-in).</i></p>
+
 **Sub-capa Internal: Event Handlers**
 
 | Nombre | Responsabilidad principal | Relación con otros elementos |
 | --- | --- | --- |
 | OlderAdultRegisteredEventHandler | Crea las preferencias del check-in de un adulto mayor recién registrado. Se ejecuta de forma síncrona dentro de la transacción del registro. | Escucha `OlderAdultRegistered` de Identity & Access; envía `InitializeCheckInPreferencesCommand`. |
 | ApplicationReadyEventHandler | Carga el catálogo inicial de preguntas al iniciar la aplicación, solo si el catálogo está vacío. | Escucha el evento de arranque de Spring; usa `CheckInQuestionRepository`. |
+
+<p align="center"><i>Tabla 171. Application Layer, sub-capa Internal: Event Handlers (Daily Check-in).</i></p>
 
 **Sub-capa Internal: Outbound Services**
 
@@ -5409,11 +5822,15 @@ Clases que orquestan los flujos del contexto, coordinando los aggregates, los re
 | Class | ExternalIamService | fetchTimeZone(olderAdultId) | Consume `IamContextFacade` y devuelve la zona horaria del adulto mayor como `ZoneId`. |
 | Class | ExternalCareCircleService | isActiveRelativeOf(relativeId, olderAdultId) | Consume `CareCircleContextFacade` para verificar que un familiar esté vinculado al adulto mayor. |
 
+<p align="center"><i>Tabla 172. Application Layer, sub-capa Internal: Outbound Services (Daily Check-in).</i></p>
+
 **Sub-capa ACL**
 
 | Nombre | Responsabilidad principal | Relación con otros elementos |
 | --- | --- | --- |
 | DailyCheckInContextFacadeImpl | Resuelve los estados de ánimo de un rango de fechas a partir de los check-ins respondidos. | Implementa `DailyCheckInContextFacade`; usa `CheckInRepository`. |
+
+<p align="center"><i>Tabla 173. Application Layer, sub-capa ACL (Daily Check-in).</i></p>
 
 #### 2.6.3.4. Infrastructure Layer
 
@@ -5428,6 +5845,8 @@ Clases que resuelven el acceso a la base de datos MySQL, implementando las abstr
 | CheckInPersistenceEntity | Representa una fila de la tabla `check_ins`. | Usada por `CheckInJpaRepository` y `CheckInPersistenceMapper`. |
 | CheckInQuestionPersistenceEntity | Representa una fila de la tabla `check_in_questions`. | Usada por `CheckInQuestionJpaRepository` y `CheckInQuestionPersistenceMapper`. |
 
+<p align="center"><i>Tabla 174. Infrastructure Layer, sub-capa Persistence: JPA Entities (Daily Check-in).</i></p>
+
 **Sub-capa Persistence: JPA Repositories**
 
 | Nombre | Responsabilidad principal | Relación con otros elementos |
@@ -5437,6 +5856,8 @@ Clases que resuelven el acceso a la base de datos MySQL, implementando las abstr
 | CheckInJpaRepository | Interfaz de Spring Data JPA. Las consultas por adulto mayor y fecha o rango de fechas usan el índice único `(older_adult_id, check_date)`. Las de check-ins por avisar o vencidos usan el índice `(status, deadline_at)`; como cada adulto mayor tiene a lo sumo un check-in pendiente, el conjunto que recorren es pequeño. | Extiende `JpaRepository`; usada por `CheckInRepositoryImpl`. |
 | CheckInQuestionJpaRepository | Interfaz de Spring Data JPA con la consulta de preguntas activas. | Extiende `JpaRepository`; usada por `CheckInQuestionRepositoryImpl`. |
 
+<p align="center"><i>Tabla 175. Infrastructure Layer, sub-capa Persistence: JPA Repositories (Daily Check-in).</i></p>
+
 **Sub-capa Persistence: Repositories**
 
 | Nombre | Responsabilidad principal | Relación con otros elementos |
@@ -5445,6 +5866,8 @@ Clases que resuelven el acceso a la base de datos MySQL, implementando las abstr
 | CheckInRepositoryImpl | Persiste y recupera el aggregate `CheckIn`. Si dos ejecuciones intentan abrir el mismo día, traduce la violación del índice único en una excepción de dominio, de modo que la apertura sea idempotente. | Implementa `CheckInRepository`; usa `CheckInJpaRepository` y `CheckInPersistenceMapper`. |
 | CheckInQuestionRepositoryImpl | Recupera el catálogo de preguntas y lo persiste durante la carga inicial. | Implementa `CheckInQuestionRepository`; usa `CheckInQuestionJpaRepository` y `CheckInQuestionPersistenceMapper`. |
 
+<p align="center"><i>Tabla 176. Infrastructure Layer, sub-capa Persistence: Repositories (Daily Check-in).</i></p>
+
 **Sub-capa Persistence: Mappers**
 
 | Nombre | Responsabilidad principal | Relación con otros elementos |
@@ -5452,6 +5875,8 @@ Clases que resuelven el acceso a la base de datos MySQL, implementando las abstr
 | CheckInPreferencesPersistenceMapper | Traduce entre el aggregate `CheckInPreferences`, con su pausa más reciente, y sus entidades de persistencia. | Usado por `CheckInPreferencesRepositoryImpl`. |
 | CheckInPersistenceMapper | Traduce entre el aggregate `CheckIn` y `CheckInPersistenceEntity`. | Usado por `CheckInRepositoryImpl`. |
 | CheckInQuestionPersistenceMapper | Traduce entre la entidad `CheckInQuestion` y `CheckInQuestionPersistenceEntity`. | Usado por `CheckInQuestionRepositoryImpl`. |
+
+<p align="center"><i>Tabla 177. Infrastructure Layer, sub-capa Persistence: Mappers (Daily Check-in).</i></p>
 
 #### 2.6.3.5. Bounded Context Software Architecture Component Level Diagrams
 
@@ -5519,6 +5944,8 @@ En esta capa se representan las reglas que convierten las respuestas diarias en 
 | activeSuggestions | List\<WellbeingSuggestion\> | private | Sugerencias vigentes, aún no descartadas. |
 | newSmallWins | List\<SmallWin\> | private | Pequeñas victorias registradas en la operación en curso; las anteriores no se cargan porque ninguna regla depende de ellas. |
 
+<p align="center"><i>Tabla 178. Atributos de WellbeingInsight (Wellbeing Monitoring).</i></p>
+
 | Método | Visibilidad | Descripción |
 | --- | --- | --- |
 | evaluate(checkInId, checkDate, mood, positiveActivity, recentMoods, evaluatedAt) | public | Evalúa el día respondido junto con los anteriores. Si se completan tres días consecutivos de malestar, detecta un patrón y registra el evento `DiscomfortPatternDetected`; si la racha ya tenía un patrón, lo extiende sin detectar uno nuevo. Si el día muestra bienestar positivo, registra el evento `WellbeingTrendImproved`. |
@@ -5527,6 +5954,8 @@ En esta capa se representan las reglas que convierten las respuestas diarias en 
 | dismissSuggestion(suggestionId, relativeId, dismissedAt) | public | Descarta una sugerencia activa para todos los familiares y registra el evento `WellbeingSuggestionDismissed`. |
 | discomfortStreakEndingOn(date, recentMoods) | private | Cuenta los días consecutivos con ánimo bajo o muy bajo que terminan en la fecha indicada; un día sin respuesta interrumpe la racha. |
 | isPositiveDay(mood, positiveActivity) | private | Indica si el día muestra bienestar positivo: ánimo bueno o muy bueno, o una actividad positiva informada. |
+
+<p align="center"><i>Tabla 179. Métodos de WellbeingInsight (Wellbeing Monitoring).</i></p>
 
 **Sub-capa Model: Entities**
 
@@ -5541,10 +5970,14 @@ En esta capa se representan las reglas que convierten las respuestas diarias en 
 | endDate | LocalDate | private | Último día del patrón, en la zona horaria del adulto mayor. |
 | detectedAt | Instant | private | Instante en que se detectó el patrón, en UTC. |
 
+<p align="center"><i>Tabla 180. Atributos de WellbeingPattern (Wellbeing Monitoring).</i></p>
+
 | Método | Visibilidad | Descripción |
 | --- | --- | --- |
 | extendTo(endDate) | public | Prolonga el patrón cuando la racha continúa al día siguiente y actualiza la cantidad de días. |
 | continuesOn(date) | public | Indica si la fecha indicada es el día siguiente al último día del patrón. |
+
+<p align="center"><i>Tabla 181. Métodos de WellbeingPattern (Wellbeing Monitoring).</i></p>
 
 `WellbeingSuggestion`: representa una recomendación dirigida a los familiares, como llamar o visitar al adulto mayor, emitida a partir de un patrón de malestar. Pertenece al aggregate `WellbeingInsight`.
 
@@ -5558,10 +5991,14 @@ En esta capa se representan las reglas que convierten las respuestas diarias en 
 | dismissedBy | RelativeId | private | Familiar que descartó la sugerencia; es nulo mientras esté activa. |
 | dismissedAt | Instant | private | Instante del descarte; es nulo mientras esté activa. |
 
+<p align="center"><i>Tabla 182. Atributos de WellbeingSuggestion (Wellbeing Monitoring).</i></p>
+
 | Método | Visibilidad | Descripción |
 | --- | --- | --- |
 | dismiss(relativeId, dismissedAt) | public | Marca la sugerencia como descartada. |
 | isActive() | public | Indica si la sugerencia sigue vigente. |
+
+<p align="center"><i>Tabla 183. Métodos de WellbeingSuggestion (Wellbeing Monitoring).</i></p>
 
 `SmallWin`: representa un buen día o una actividad positiva del adulto mayor, que se muestra a los familiares para reforzar lo positivo. Pertenece al aggregate `WellbeingInsight`.
 
@@ -5571,6 +6008,8 @@ En esta capa se representan las reglas que convierten las respuestas diarias en 
 | checkInId | CheckInId | private | Check-in del cual proviene; cada check-in genera a lo sumo una pequeña victoria. |
 | description | SmallWinDescription | private | Actividad positiva informada o, si no la hubo, una descripción del buen día. |
 | recordedAt | Instant | private | Instante del registro, en UTC. |
+
+<p align="center"><i>Tabla 184. Atributos de SmallWin (Wellbeing Monitoring).</i></p>
 
 **Sub-capa Model: Value Objects**
 
@@ -5585,6 +6024,8 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | SuggestionMessage | value: String | Texto de la sugerencia, obligatorio y de máximo 300 caracteres. |
 | SmallWinDescription | value: String | Descripción de la pequeña victoria, obligatoria y de máximo 200 caracteres. |
 
+<p align="center"><i>Tabla 185. Domain Layer, sub-capa Model: Value Objects (Wellbeing Monitoring).</i></p>
+
 **Sub-capa Model: Enumerations**
 
 | Nombre | Valores | Descripción |
@@ -5592,6 +6033,8 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | MoodLevel | VERY_LOW, LOW, NEUTRAL, GOOD, VERY_GOOD | Estado de ánimo informado en un check-in, traducido desde los valores que publica Daily Check-in. |
 | PatternType | SUSTAINED_DISCOMFORT | Tipo de patrón detectado en el historial del adulto mayor. |
 | SuggestionStatus | ACTIVE, DISMISSED | Estado de una sugerencia. |
+
+<p align="center"><i>Tabla 186. Domain Layer, sub-capa Model: Enumerations (Wellbeing Monitoring).</i></p>
 
 **Sub-capa Model: Commands**
 
@@ -5602,12 +6045,16 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | RecordSmallWinCommand | olderAdultId, checkInId, positiveActivity | Intención de registrar una pequeña victoria a partir de un día positivo. |
 | DismissWellbeingSuggestionCommand | olderAdultId, suggestionId, relativeId | Intención de un familiar de descartar una sugerencia. |
 
+<p align="center"><i>Tabla 187. Domain Layer, sub-capa Model: Commands (Wellbeing Monitoring).</i></p>
+
 **Sub-capa Model: Queries**
 
 | Nombre | Atributos | Descripción |
 | --- | --- | --- |
 | GetActiveWellbeingSuggestionsQuery | olderAdultId, requesterId | Consulta de las sugerencias vigentes de un adulto mayor. |
 | GetSmallWinsByPeriodQuery | olderAdultId, requesterId, fromDate, toDate | Consulta de las pequeñas victorias de un periodo, ordenadas por fecha. |
+
+<p align="center"><i>Tabla 188. Domain Layer, sub-capa Model: Queries (Wellbeing Monitoring).</i></p>
 
 **Sub-capa Model: Events**
 
@@ -5619,11 +6066,15 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | SmallWinRecorded | olderAdultId, smallWinId, checkInId, occurredAt | Se registró una pequeña victoria. |
 | WellbeingSuggestionDismissed | olderAdultId, suggestionId, relativeId, occurredAt | Un familiar descartó una sugerencia. |
 
+<p align="center"><i>Tabla 189. Domain Layer, sub-capa Model: Events (Wellbeing Monitoring).</i></p>
+
 **Sub-capa Repositories**
 
 | Tipo | Nombre | Métodos principales | Descripción |
 | --- | --- | --- | --- |
 | Interface | WellbeingInsightRepository | findByOlderAdultId(olderAdultId), save(insight), findActiveSuggestionsByOlderAdultId(olderAdultId), findSmallWinsByOlderAdultIdBetween(olderAdultId, from, to) | Contrato de persistencia del aggregate `WellbeingInsight` y de las consultas de sugerencias y pequeñas victorias. Se implementa en Infrastructure. |
+
+<p align="center"><i>Tabla 190. Domain Layer, sub-capa Repositories (Wellbeing Monitoring).</i></p>
 
 **Sub-capa Services**
 
@@ -5631,6 +6082,8 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | --- | --- | --- | --- |
 | Interface | WellbeingInsightCommandService | handle(EvaluateWellbeingPatternCommand), handle(IssueWellbeingSuggestionCommand), handle(RecordSmallWinCommand), handle(DismissWellbeingSuggestionCommand) | Contrato de las operaciones de escritura del contexto. |
 | Interface | WellbeingInsightQueryService | handle(GetActiveWellbeingSuggestionsQuery), handle(GetSmallWinsByPeriodQuery) | Contrato de las operaciones de lectura del contexto. |
+
+<p align="center"><i>Tabla 191. Domain Layer, sub-capa Services (Wellbeing Monitoring).</i></p>
 
 #### 2.6.4.2. Interface Layer
 
@@ -5643,6 +6096,8 @@ Clases que exponen el bounded context hacia el exterior y traducen las peticione
 | WellbeingSuggestionsController | GET /api/v1/wellbeing-suggestions?olderAdultId={olderAdultId}, POST /api/v1/wellbeing-suggestions/{suggestionId}/dismiss | Punto de entrada de la consulta de sugerencias vigentes y de su descarte. El descarte responde 409 Conflict si la sugerencia ya no está activa. Ambas operaciones están reservadas a familiares con vínculo activo. |
 | SmallWinsController | GET /api/v1/small-wins?olderAdultId={olderAdultId}&from={fromDate}&to={toDate} | Punto de entrada de la consulta de pequeñas victorias de un periodo, disponible para el adulto mayor y para sus familiares vinculados. |
 
+<p align="center"><i>Tabla 192. Interface Layer, sub-capa REST: Controllers (Wellbeing Monitoring).</i></p>
+
 Las operaciones responden 403 Forbidden cuando el usuario autenticado no tiene el acceso indicado.
 
 **Sub-capa REST: Resources**
@@ -5652,12 +6107,16 @@ Las operaciones responden 403 Forbidden cuando el usuario autenticado no tiene e
 | WellbeingSuggestionResource | id, olderAdultId, patternId, message, status, issuedAt | Representación de una sugerencia de acción. |
 | SmallWinResource | id, olderAdultId, checkInId, description, recordedAt | Representación de una pequeña victoria. |
 
+<p align="center"><i>Tabla 193. Interface Layer, sub-capa REST: Resources (Wellbeing Monitoring).</i></p>
+
 **Sub-capa REST: Transform**
 
 | Nombre | Descripción |
 | --- | --- |
 | WellbeingSuggestionResourceFromEntityAssembler | Convierte la entidad `WellbeingSuggestion` en su representación REST. |
 | SmallWinResourceFromEntityAssembler | Convierte la entidad `SmallWin` en su representación REST. |
+
+<p align="center"><i>Tabla 194. Interface Layer, sub-capa REST: Transform (Wellbeing Monitoring).</i></p>
 
 #### 2.6.4.3. Application Layer
 
@@ -5669,11 +6128,15 @@ Clases que orquestan los flujos del contexto, coordinando el aggregate, su repos
 | --- | --- | --- |
 | WellbeingInsightCommandServiceImpl | Para evaluar un check-in, obtiene los estados de ánimo de los siete días previos e invoca al aggregate. Para emitir una sugerencia, redacta el mensaje con la cantidad de días del patrón. Para registrar una pequeña victoria, usa la actividad positiva informada o, si no la hubo, una descripción del buen día. Para descartar una sugerencia, verifica que el familiar tenga un vínculo activo con el adulto mayor. Tras persistir, publica los eventos acumulados. | Implementa `WellbeingInsightCommandService`; usa `WellbeingInsightRepository`, `ExternalDailyCheckInService`, `ExternalCareCircleService` y `DomainEventPublisher`. |
 
+<p align="center"><i>Tabla 195. Application Layer, sub-capa Internal: CommandServices (Command Handlers) (Wellbeing Monitoring).</i></p>
+
 **Sub-capa Internal: QueryServices**
 
 | Nombre | Responsabilidad principal | Relación con otros elementos |
 | --- | --- | --- |
 | WellbeingInsightQueryServiceImpl | Resuelve las sugerencias vigentes y las pequeñas victorias de un periodo, convirtiendo las fechas a instantes según la zona horaria del adulto mayor, previa verificación de acceso del solicitante. | Implementa `WellbeingInsightQueryService`; usa `WellbeingInsightRepository`, `ExternalIamService` y `ExternalCareCircleService`. |
+
+<p align="center"><i>Tabla 196. Application Layer, sub-capa Internal: QueryServices (Wellbeing Monitoring).</i></p>
 
 **Sub-capa Internal: Event Handlers**
 
@@ -5683,6 +6146,8 @@ Clases que orquestan los flujos del contexto, coordinando el aggregate, su repos
 | DiscomfortPatternDetectedEventHandler | Emite la sugerencia de acción correspondiente al patrón detectado, en la misma transacción de la evaluación. | Escucha `DiscomfortPatternDetected`; envía `IssueWellbeingSuggestionCommand`. |
 | WellbeingTrendImprovedEventHandler | Registra la pequeña victoria del día positivo, en la misma transacción de la evaluación. | Escucha `WellbeingTrendImproved`; envía `RecordSmallWinCommand`. |
 
+<p align="center"><i>Tabla 197. Application Layer, sub-capa Internal: Event Handlers (Wellbeing Monitoring).</i></p>
+
 **Sub-capa Internal: Outbound Services**
 
 | Tipo | Nombre | Métodos principales | Descripción |
@@ -5690,6 +6155,8 @@ Clases que orquestan los flujos del contexto, coordinando el aggregate, su repos
 | Class | ExternalDailyCheckInService | fetchMoods(olderAdultId, fromDate, toDate) | Consume `DailyCheckInContextFacade` y traduce los estados de ánimo a `MoodLevel`. |
 | Class | ExternalCareCircleService | isActiveRelativeOf(relativeId, olderAdultId) | Consume `CareCircleContextFacade` para verificar que un familiar esté vinculado al adulto mayor. |
 | Class | ExternalIamService | fetchTimeZone(olderAdultId) | Consume `IamContextFacade` y devuelve la zona horaria del adulto mayor como `ZoneId`. |
+
+<p align="center"><i>Tabla 198. Application Layer, sub-capa Internal: Outbound Services (Wellbeing Monitoring).</i></p>
 
 #### 2.6.4.4. Infrastructure Layer
 
@@ -5703,6 +6170,8 @@ Clases que resuelven el acceso a la base de datos MySQL, implementando las abstr
 | WellbeingSuggestionPersistenceEntity | Representa una fila de la tabla `wellbeing_suggestions`. | Usada por `WellbeingSuggestionJpaRepository` y `WellbeingInsightPersistenceMapper`. |
 | SmallWinPersistenceEntity | Representa una fila de la tabla `small_wins`. | Usada por `SmallWinJpaRepository` y `WellbeingInsightPersistenceMapper`. |
 
+<p align="center"><i>Tabla 199. Infrastructure Layer, sub-capa Persistence: JPA Entities (Wellbeing Monitoring).</i></p>
+
 **Sub-capa Persistence: JPA Repositories**
 
 | Nombre | Responsabilidad principal | Relación con otros elementos |
@@ -5711,17 +6180,23 @@ Clases que resuelven el acceso a la base de datos MySQL, implementando las abstr
 | WellbeingSuggestionJpaRepository | Interfaz de Spring Data JPA con la consulta de sugerencias activas, resuelta sobre el índice `(older_adult_id, status)`. | Extiende `JpaRepository`; usada por `WellbeingInsightRepositoryImpl`. |
 | SmallWinJpaRepository | Interfaz de Spring Data JPA con la consulta de pequeñas victorias por periodo, resuelta sobre el índice `(older_adult_id, recorded_at)`. | Extiende `JpaRepository`; usada por `WellbeingInsightRepositoryImpl`. |
 
+<p align="center"><i>Tabla 200. Infrastructure Layer, sub-capa Persistence: JPA Repositories (Wellbeing Monitoring).</i></p>
+
 **Sub-capa Persistence: Repositories**
 
 | Nombre | Responsabilidad principal | Relación con otros elementos |
 | --- | --- | --- |
 | WellbeingInsightRepositoryImpl | Compone el aggregate `WellbeingInsight` a partir de su patrón más reciente y sus sugerencias activas, y persiste sus cambios en las tres tablas. Si un mismo check-in se evalúa dos veces, el índice único de `small_wins.check_in_id` impide duplicar la pequeña victoria. | Implementa `WellbeingInsightRepository`; usa `WellbeingPatternJpaRepository`, `WellbeingSuggestionJpaRepository`, `SmallWinJpaRepository` y `WellbeingInsightPersistenceMapper`. |
 
+<p align="center"><i>Tabla 201. Infrastructure Layer, sub-capa Persistence: Repositories (Wellbeing Monitoring).</i></p>
+
 **Sub-capa Persistence: Mappers**
 
 | Nombre | Responsabilidad principal | Relación con otros elementos |
 | --- | --- | --- |
 | WellbeingInsightPersistenceMapper | Traduce entre el aggregate `WellbeingInsight`, con sus patrones, sugerencias y pequeñas victorias, y sus entidades de persistencia. | Usado por `WellbeingInsightRepositoryImpl`. |
+
+<p align="center"><i>Tabla 202. Infrastructure Layer, sub-capa Persistence: Mappers (Wellbeing Monitoring).</i></p>
 
 #### 2.6.4.5. Bounded Context Software Architecture Component Level Diagrams
 
@@ -5768,6 +6243,8 @@ Diagrama de base de datos: en la Imagen 72 se muestra el diseño de las tablas c
 | wbe_mood_score | Puntaje numérico asociado al nivel de ánimo reportado. |
 | wbe_recorded_at | Fecha y hora en que se registró el estado de ánimo. |
 
+<p align="center"><i>Tabla 203. Estructura de la tabla `wellbeing_entries` (Wellbeing Monitoring).</i></p>
+
 **Tabla `status_summaries`:**
 
 | Nombre | Descripción |
@@ -5780,6 +6257,8 @@ Diagrama de base de datos: en la Imagen 72 se muestra el diseño de las tablas c
 | sts_highlight | Dato destacado del día, mostrado al cuidador a distancia. |
 | sts_generated_at | Fecha y hora en que se generó el resumen. |
 
+<p align="center"><i>Tabla 204. Estructura de la tabla `status_summaries` (Wellbeing Monitoring).</i></p>
+
 **Tabla `small_wins`:**
 
 | Nombre | Descripción |
@@ -5789,6 +6268,8 @@ Diagrama de base de datos: en la Imagen 72 se muestra el diseño de las tablas c
 | smw_check_in_id | Llave foránea hacia `check_ins.id`; identifica el check-in del cual se derivó el pequeño logro, cuando aplica. |
 | smw_description | Descripción del pequeño logro, generada a partir de una mejora detectada en el patrón de bienestar. |
 | smw_recorded_at | Fecha y hora en que se registró el pequeño logro. |
+
+<p align="center"><i>Tabla 205. Estructura de la tabla `small_wins` (Wellbeing Monitoring).</i></p>
 
 **Tabla `wellbeing_patterns`:**
 
@@ -5801,6 +6282,8 @@ Diagrama de base de datos: en la Imagen 72 se muestra el diseño de las tablas c
 | wbp_start_date | Fecha de inicio del periodo en que se detectó el patrón. |
 | wbp_end_date | Fecha de fin del periodo en que se detectó el patrón. |
 | wbp_detected_at | Fecha y hora en que se detectó el patrón. |
+
+<p align="center"><i>Tabla 206. Estructura de la tabla `wellbeing_patterns` (Wellbeing Monitoring).</i></p>
 
 <br>
 <div align="center">
@@ -5841,6 +6324,8 @@ En esta capa se representan las reglas de intercambio de mensajes y de gestión 
 | sentAt | Instant | private | Instante en que se compartió; es nulo mientras sea borrador. |
 | receipts | List\<MessageReceipt\> | private | Registro de reproducción por cada familiar destinatario. |
 
+<p align="center"><i>Tabla 207. Atributos de AudioMessage (Social Companionship).</i></p>
+
 | Método | Visibilidad | Descripción |
 | --- | --- | --- |
 | record(careCircleId, senderId, mediaKey, duration, recordedAt) | public (static) | Factory que crea el mensaje como borrador a partir del audio grabado y registra el evento `AudioMessageRecorded`. |
@@ -5848,6 +6333,8 @@ En esta capa se representan las reglas de intercambio de mensajes y de gestión 
 | discard(discardedAt) | public | Descarta el borrador antes de compartirlo y registra el evento `AudioMessageDiscarded`. Rechaza la operación si el mensaje ya fue compartido. |
 | play(relativeId, playedAt) | public | Registra la primera reproducción del audio por un familiar destinatario y el evento `AudioMessagePlayed`; las reproducciones siguientes no cambian el estado. |
 | isRecipient(userId) | public | Indica si el usuario es destinatario del mensaje. |
+
+<p align="center"><i>Tabla 208. Métodos de AudioMessage (Social Companionship).</i></p>
 
 `PhotoMessage` (Aggregate Root): representa una fotografía que un familiar comparte con el adulto mayor. Controla su paso de borrador a compartida y registra su visualización.
 
@@ -5862,6 +6349,8 @@ En esta capa se representan las reglas de intercambio de mensajes y de gestión 
 | sentAt | Instant | private | Instante en que se compartió; es nulo mientras sea borrador. |
 | receipt | MessageReceipt | private | Registro de visualización del adulto mayor. |
 
+<p align="center"><i>Tabla 209. Atributos de PhotoMessage (Social Companionship).</i></p>
+
 | Método | Visibilidad | Descripción |
 | --- | --- | --- |
 | select(careCircleId, senderId, mediaKey, selectedAt) | public (static) | Factory que crea el mensaje como borrador a partir de la fotografía seleccionada y registra el evento `PhotoMessageSelected`. |
@@ -5869,6 +6358,8 @@ En esta capa se representan las reglas de intercambio de mensajes y de gestión 
 | discard(discardedAt) | public | Descarta el borrador antes de compartirlo y registra el evento `PhotoMessageDiscarded`. Rechaza la operación si la fotografía ya fue compartida. |
 | view(olderAdultId, viewedAt) | public | Registra la primera visualización de la fotografía por el adulto mayor y el evento `PhotoMessageViewed`; las visualizaciones siguientes no cambian el estado. |
 | isRecipient(userId) | public | Indica si el usuario es el destinatario de la fotografía. |
+
+<p align="center"><i>Tabla 210. Métodos de PhotoMessage (Social Companionship).</i></p>
 
 `SocialReminder` (Aggregate Root): representa un recordatorio de contacto social programado por el adulto mayor. Controla su presentación, postergación, completado, cancelación y cierre como no completado.
 
@@ -5884,6 +6375,8 @@ En esta capa se representan las reglas de intercambio de mensajes y de gestión 
 | createdAt | Instant | private | Instante de creación, en UTC. |
 | updatedAt | Instant | private | Instante de la última modificación, en UTC. |
 
+<p align="center"><i>Tabla 211. Atributos de SocialReminder (Social Companionship).</i></p>
+
 | Método | Visibilidad | Descripción |
 | --- | --- | --- |
 | schedule(olderAdultId, title, description, remindAt, scheduledAt) | public (static) | Factory que programa el recordatorio; rechaza instantes ya transcurridos. Registra el evento `SocialReminderScheduled`. |
@@ -5894,6 +6387,8 @@ En esta capa se representan las reglas de intercambio de mensajes y de gestión 
 | markAsMissed(markedAt) | public | Cierra como no completado un recordatorio presentado o pospuesto cuyo día terminó sin que el adulto mayor lo completara ni lo cancelara. Registra el evento `SocialReminderMarkedAsMissed`. |
 | isAwaitingAction() | public | Indica si el recordatorio está presentado o pospuesto. |
 
+<p align="center"><i>Tabla 212. Métodos de SocialReminder (Social Companionship).</i></p>
+
 **Sub-capa Model: Entities**
 
 `MessageReceipt`: representa la recepción de un mensaje por un destinatario y el momento en que lo abrió. Pertenece a los aggregates `AudioMessage` y `PhotoMessage`.
@@ -5903,10 +6398,14 @@ En esta capa se representan las reglas de intercambio de mensajes y de gestión 
 | recipientId | UserId | private | Destinatario del mensaje; junto con el mensaje, identifica el registro. |
 | openedAt | Instant | private | Instante en que el destinatario reprodujo el audio o vio la fotografía; es nulo mientras no lo haya abierto. |
 
+<p align="center"><i>Tabla 213. Atributos de MessageReceipt (Social Companionship).</i></p>
+
 | Método | Visibilidad | Descripción |
 | --- | --- | --- |
 | markAsOpened(openedAt) | public | Registra la primera apertura del mensaje por el destinatario. |
 | isOpened() | public | Indica si el destinatario ya abrió el mensaje. |
+
+<p align="center"><i>Tabla 214. Métodos de MessageReceipt (Social Companionship).</i></p>
 
 **Sub-capa Model: Value Objects**
 
@@ -5923,6 +6422,8 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | ReminderTitle | value: String | Título del recordatorio, obligatorio y de máximo 120 caracteres. |
 | ReminderDescription | value: String | Descripción del recordatorio, de máximo 300 caracteres. |
 
+<p align="center"><i>Tabla 215. Domain Layer, sub-capa Model: Value Objects (Social Companionship).</i></p>
+
 **Sub-capa Model: Enumerations**
 
 | Nombre | Valores | Descripción |
@@ -5930,6 +6431,8 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | MessageType | AUDIO, PHOTO | Tipo de mensaje; distingue ambos aggregates en la persistencia. |
 | MessageStatus | DRAFT, SHARED | Estado de un mensaje: borrador en revisión o compartido con sus destinatarios. |
 | ReminderStatus | SCHEDULED, PRESENTED, POSTPONED, COMPLETED, CANCELED, MISSED | Estado del ciclo de vida de un recordatorio social. |
+
+<p align="center"><i>Tabla 216. Domain Layer, sub-capa Model: Enumerations (Social Companionship).</i></p>
 
 **Sub-capa Model: Commands**
 
@@ -5950,6 +6453,8 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | CancelSocialReminderCommand | socialReminderId, olderAdultId | Intención de cancelar un recordatorio que ya no se necesita. |
 | MarkSocialReminderMissedCommand | socialReminderId | Intención de cerrar como no completado un recordatorio cuyo día terminó sin acción del adulto mayor. |
 
+<p align="center"><i>Tabla 217. Domain Layer, sub-capa Model: Commands (Social Companionship).</i></p>
+
 **Sub-capa Model: Queries**
 
 | Nombre | Atributos | Descripción |
@@ -5961,6 +6466,8 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | GetActiveSocialRemindersQuery | olderAdultId, requesterId | Consulta de los recordatorios programados, presentados o pospuestos de un adulto mayor. |
 | GetSocialRemindersDueForPresentationQuery | referenceTime | Consulta de los recordatorios programados o pospuestos cuya hora ya llegó. |
 | GetSocialRemindersAwaitingActionQuery | referenceTime | Consulta de los recordatorios presentados o pospuestos anteriores al instante indicado, candidatos a cerrarse como no completados. |
+
+<p align="center"><i>Tabla 218. Domain Layer, sub-capa Model: Queries (Social Companionship).</i></p>
 
 **Sub-capa Model: Events**
 
@@ -5981,6 +6488,8 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | SocialReminderCanceled | socialReminderId, olderAdultId, occurredAt | El adulto mayor canceló un recordatorio. |
 | SocialReminderMarkedAsMissed | socialReminderId, olderAdultId, occurredAt | El día del recordatorio terminó sin que se completara. |
 
+<p align="center"><i>Tabla 219. Domain Layer, sub-capa Model: Events (Social Companionship).</i></p>
+
 **Sub-capa Repositories**
 
 | Tipo | Nombre | Métodos principales | Descripción |
@@ -5988,6 +6497,8 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | Interface | AudioMessageRepository | save(audioMessage), findById(audioMessageId), delete(audioMessage), findAllSharedByCareCircleId(careCircleId) | Contrato de persistencia del aggregate `AudioMessage` junto con sus registros de recepción. Se implementa en Infrastructure. |
 | Interface | PhotoMessageRepository | save(photoMessage), findById(photoMessageId), delete(photoMessage), findAllSharedByCareCircleId(careCircleId) | Contrato de persistencia del aggregate `PhotoMessage` junto con su registro de recepción. Se implementa en Infrastructure. |
 | Interface | SocialReminderRepository | save(socialReminder), findById(socialReminderId), findActiveByOlderAdultId(olderAdultId), findAllDueForPresentation(referenceTime), findAllAwaitingActionBefore(referenceTime) | Contrato de persistencia del aggregate `SocialReminder`. Se implementa en Infrastructure. |
+
+<p align="center"><i>Tabla 220. Domain Layer, sub-capa Repositories (Social Companionship).</i></p>
 
 **Sub-capa Services**
 
@@ -6000,6 +6511,8 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | Interface | SocialReminderCommandService | handle(ScheduleSocialReminderCommand), handle(PresentSocialReminderCommand), handle(PostponeSocialReminderCommand), handle(CompleteSocialReminderCommand), handle(CancelSocialReminderCommand), handle(MarkSocialReminderMissedCommand) | Contrato de las operaciones de escritura sobre los recordatorios sociales. |
 | Interface | SocialReminderQueryService | handle(GetActiveSocialRemindersQuery), handle(GetSocialRemindersDueForPresentationQuery), handle(GetSocialRemindersAwaitingActionQuery) | Contrato de la lectura de recordatorios sociales. |
 
+<p align="center"><i>Tabla 221. Domain Layer, sub-capa Services (Social Companionship).</i></p>
+
 #### 2.6.5.2. Interface Layer
 
 Clases que exponen el bounded context hacia el exterior y traducen las peticiones entrantes al lenguaje del dominio.
@@ -6011,6 +6524,8 @@ Clases que exponen el bounded context hacia el exterior y traducen las peticione
 | AudioMessagesController | POST /api/v1/care-circles/{careCircleId}/audio-messages, POST /api/v1/care-circles/{careCircleId}/audio-messages/{audioMessageId}/share, DELETE /api/v1/care-circles/{careCircleId}/audio-messages/{audioMessageId}, GET /api/v1/care-circles/{careCircleId}/audio-messages, GET /api/v1/care-circles/{careCircleId}/audio-messages/{audioMessageId}/media, POST /api/v1/care-circles/{careCircleId}/audio-messages/{audioMessageId}/play | Punto de entrada de la grabación, el envío y el descarte de audios por el adulto mayor, y de su consulta y reproducción por los familiares. La grabación recibe el archivo como `multipart/form-data` y responde 415 Unsupported Media Type si el formato no está admitido. El archivo se entrega con soporte de solicitudes por rango, de modo que el reproductor pueda desplazarse dentro del audio. |
 | PhotoMessagesController | POST /api/v1/care-circles/{careCircleId}/photo-messages, POST /api/v1/care-circles/{careCircleId}/photo-messages/{photoMessageId}/share, DELETE /api/v1/care-circles/{careCircleId}/photo-messages/{photoMessageId}, GET /api/v1/care-circles/{careCircleId}/photo-messages, GET /api/v1/care-circles/{careCircleId}/photo-messages/{photoMessageId}/media, POST /api/v1/care-circles/{careCircleId}/photo-messages/{photoMessageId}/view | Punto de entrada de la carga, el envío y el descarte de fotografías por los familiares, y de la galería y visualización por el adulto mayor. La carga recibe el archivo como `multipart/form-data` y responde 415 Unsupported Media Type si el formato no está admitido. |
 | SocialRemindersController | POST /api/v1/social-reminders, GET /api/v1/social-reminders?olderAdultId={olderAdultId}, POST /api/v1/social-reminders/{socialReminderId}/postpone, POST /api/v1/social-reminders/{socialReminderId}/complete, POST /api/v1/social-reminders/{socialReminderId}/cancel | Punto de entrada de la programación y gestión de recordatorios por el propio adulto mayor. La programación responde 400 Bad Request si falta el título o la fecha y hora ya transcurrió; las demás operaciones responden 409 Conflict si el estado del recordatorio no admite la acción. |
+
+<p align="center"><i>Tabla 222. Interface Layer, sub-capa REST: Controllers (Social Companionship).</i></p>
 
 Los endpoints de mensajes responden 403 Forbidden cuando el usuario autenticado no pertenece al círculo, o cuando intenta reproducir o ver un mensaje del que no es destinatario. El envío y el descarte solo proceden para el remitente del borrador.
 
@@ -6025,6 +6540,8 @@ Los endpoints de mensajes responden 403 Forbidden cuando el usuario autenticado 
 | ScheduleSocialReminderResource | title, description, remindAt | Datos de entrada para programar un recordatorio en fecha y hora locales. |
 | SocialReminderResource | id, olderAdultId, title, description, remindAt, status, completedAt | Representación de un recordatorio social. |
 
+<p align="center"><i>Tabla 223. Interface Layer, sub-capa REST: Resources (Social Companionship).</i></p>
+
 **Sub-capa REST: Transform**
 
 | Nombre | Descripción |
@@ -6036,11 +6553,15 @@ Los endpoints de mensajes responden 403 Forbidden cuando el usuario autenticado 
 | SelectPhotoMessageCommandFromResourceAssembler | Combina el archivo recibido con el círculo y el familiar autenticado para construir el comando de selección. |
 | ScheduleSocialReminderCommandFromResourceAssembler | Combina la petición con el adulto mayor autenticado para construir el comando de programación. |
 
+<p align="center"><i>Tabla 224. Interface Layer, sub-capa REST: Transform (Social Companionship).</i></p>
+
 **Sub-capa Scheduling: Jobs**
 
 | Nombre | Descripción |
 | --- | --- |
 | SocialReminderScheduler | Tareas periódicas de los recordatorios. Cada minuto consulta los recordatorios cuya hora llegó y envía un `PresentSocialReminderCommand` por cada uno. Cada hora consulta los recordatorios presentados o pospuestos y envía un `MarkSocialReminderMissedCommand` por cada uno. |
+
+<p align="center"><i>Tabla 225. Interface Layer, sub-capa Scheduling: Jobs (Social Companionship).</i></p>
 
 #### 2.6.5.3. Application Layer
 
@@ -6054,6 +6575,8 @@ Clases que orquestan los flujos del contexto, coordinando los aggregates, los re
 | PhotoMessageCommandServiceImpl | Al seleccionar, verifica que el familiar tenga un vínculo activo con el círculo, almacena el archivo y crea el borrador. Al compartir, obtiene el adulto mayor del círculo como destinatario. Al descartar, elimina el registro y luego el archivo. Registra la visualización verificando que el solicitante sea el adulto mayor destinatario. Tras persistir, publica los eventos acumulados. | Implementa `PhotoMessageCommandService`; usa `PhotoMessageRepository`, `MediaStorageService`, `ExternalCareCircleService` y `DomainEventPublisher`. |
 | SocialReminderCommandServiceImpl | Al programar, interpreta la fecha y hora en la zona horaria del adulto mayor. Presenta los recordatorios cuya hora llegó y posterga los presentados dentro del día local. Gestiona el completado y la cancelación verificando que provengan del propio adulto mayor. Al cerrar un recordatorio como no completado, solo actúa si su día local ya terminó; en otro caso no realiza cambios. Tras persistir, publica los eventos acumulados. | Implementa `SocialReminderCommandService`; usa `SocialReminderRepository`, `ExternalIamService` y `DomainEventPublisher`. |
 
+<p align="center"><i>Tabla 226. Application Layer, sub-capa Internal: CommandServices (Command Handlers) (Social Companionship).</i></p>
+
 **Sub-capa Internal: QueryServices**
 
 | Nombre | Responsabilidad principal | Relación con otros elementos |
@@ -6061,6 +6584,8 @@ Clases que orquestan los flujos del contexto, coordinando los aggregates, los re
 | AudioMessageQueryServiceImpl | Resuelve los audios compartidos de un círculo, previa verificación de acceso, y entrega el archivo de un audio solo a su remitente o a sus destinatarios. | Implementa `AudioMessageQueryService`; usa `AudioMessageRepository`, `MediaStorageService` y `ExternalCareCircleService`. |
 | PhotoMessageQueryServiceImpl | Resuelve las fotografías compartidas de un círculo, previa verificación de acceso, y entrega el archivo de una fotografía solo a su remitente o a su destinatario. | Implementa `PhotoMessageQueryService`; usa `PhotoMessageRepository`, `MediaStorageService` y `ExternalCareCircleService`. |
 | SocialReminderQueryServiceImpl | Resuelve los recordatorios activos del propio adulto mayor y los recordatorios por presentar o por cerrar para las tareas periódicas. | Implementa `SocialReminderQueryService`; usa `SocialReminderRepository`. |
+
+<p align="center"><i>Tabla 227. Application Layer, sub-capa Internal: QueryServices (Social Companionship).</i></p>
 
 **Sub-capa Internal: Event Handlers**
 
@@ -6074,6 +6599,8 @@ Las policies de este contexto dependen del paso del tiempo y las ejecuta `Social
 | Class | ExternalCareCircleService | fetchCareCircleId(olderAdultId), fetchOlderAdultId(careCircleId), fetchActiveRelativeIds(olderAdultId), hasAccessToCareCircle(userId, careCircleId) | Consume `CareCircleContextFacade` para resolver círculos, destinatarios y permisos de acceso. |
 | Class | ExternalIamService | fetchTimeZone(olderAdultId) | Consume `IamContextFacade` y devuelve la zona horaria del adulto mayor como `ZoneId`. |
 
+<p align="center"><i>Tabla 228. Application Layer, sub-capa Internal: Outbound Services (Social Companionship).</i></p>
+
 #### 2.6.5.4. Infrastructure Layer
 
 Clases que resuelven el acceso a la base de datos MySQL y al almacenamiento de archivos, implementando las abstracciones definidas en las capas Domain y Application.
@@ -6086,12 +6613,16 @@ Clases que resuelven el acceso a la base de datos MySQL y al almacenamiento de a
 | MessageReceiptPersistenceEntity | Representa una fila de la tabla `message_receipts`. | Contenida en `CompanionMessagePersistenceEntity`. |
 | SocialReminderPersistenceEntity | Representa una fila de la tabla `social_reminders`. | Usada por `SocialReminderJpaRepository` y `SocialReminderPersistenceMapper`. |
 
+<p align="center"><i>Tabla 229. Infrastructure Layer, sub-capa Persistence: JPA Entities (Social Companionship).</i></p>
+
 **Sub-capa Persistence: JPA Repositories**
 
 | Nombre | Responsabilidad principal | Relación con otros elementos |
 | --- | --- | --- |
 | CompanionMessageJpaRepository | Interfaz de Spring Data JPA con las consultas por identificador y tipo, y la de mensajes compartidos de un círculo por tipo ordenados por fecha de envío, resuelta sobre el índice `(care_circle_id, type, sent_at)`. | Extiende `JpaRepository`; usada por `AudioMessageRepositoryImpl` y `PhotoMessageRepositoryImpl`. |
 | SocialReminderJpaRepository | Interfaz de Spring Data JPA con la consulta de recordatorios activos de un adulto mayor, resuelta sobre el índice `(older_adult_id, remind_at)`, y las de recordatorios por presentar o por cerrar, resueltas sobre el índice `(status, remind_at)`. | Extiende `JpaRepository`; usada por `SocialReminderRepositoryImpl`. |
+
+<p align="center"><i>Tabla 230. Infrastructure Layer, sub-capa Persistence: JPA Repositories (Social Companionship).</i></p>
 
 **Sub-capa Persistence: Repositories**
 
@@ -6101,6 +6632,8 @@ Clases que resuelven el acceso a la base de datos MySQL y al almacenamiento de a
 | PhotoMessageRepositoryImpl | Persiste, recupera y elimina el aggregate `PhotoMessage` sobre las filas de tipo PHOTO. | Implementa `PhotoMessageRepository`; usa `CompanionMessageJpaRepository` y `PhotoMessagePersistenceMapper`. |
 | SocialReminderRepositoryImpl | Persiste y recupera el aggregate `SocialReminder`. | Implementa `SocialReminderRepository`; usa `SocialReminderJpaRepository` y `SocialReminderPersistenceMapper`. |
 
+<p align="center"><i>Tabla 231. Infrastructure Layer, sub-capa Persistence: Repositories (Social Companionship).</i></p>
+
 **Sub-capa Persistence: Mappers**
 
 | Nombre | Responsabilidad principal | Relación con otros elementos |
@@ -6109,11 +6642,15 @@ Clases que resuelven el acceso a la base de datos MySQL y al almacenamiento de a
 | PhotoMessagePersistenceMapper | Traduce entre el aggregate `PhotoMessage`, con su registro de recepción, y sus entidades de persistencia. | Usado por `PhotoMessageRepositoryImpl`. |
 | SocialReminderPersistenceMapper | Traduce entre el aggregate `SocialReminder` y `SocialReminderPersistenceEntity`. | Usado por `SocialReminderRepositoryImpl`. |
 
+<p align="center"><i>Tabla 232. Infrastructure Layer, sub-capa Persistence: Mappers (Social Companionship).</i></p>
+
 **Sub-capa Storage: Services**
 
 | Nombre | Responsabilidad principal | Relación con otros elementos |
 | --- | --- | --- |
 | AzureBlobMediaStorageService | Almacena los archivos en un contenedor privado de Azure Blob Storage, identificados por una clave aleatoria. Los archivos no tienen acceso público y solo se obtienen a través de la API, después de verificar el acceso del solicitante. | Implementa `MediaStorageService`. |
+
+<p align="center"><i>Tabla 233. Infrastructure Layer, sub-capa Storage: Services (Social Companionship).</i></p>
 
 #### 2.6.5.5. Bounded Context Software Architecture Component Level Diagrams
 
@@ -6165,6 +6702,8 @@ El diagrama de base de datos presenta los objetos que permiten la persistencia d
 | duration_seconds | int | - | Duración del audio en segundos. Solo aplica cuando type = AUDIO. |
 | sent_at | datetime(6) | NOT NULL | Fecha y hora en que se envió el mensaje, en UTC. |
 
+<p align="center"><i>Tabla 234. Estructura de la tabla companion_messages (Social Companionship).</i></p>
+
 Esta tabla almacena en una sola estructura los mensajes de audio y de fotografía, diferenciados por la columna `type`. Un audio va del adulto mayor a todos los familiares activos del círculo, y una fotografía va de un familiar al adulto mayor. La columna `duration_seconds` solo se llena para los audios. Incluye un índice compuesto sobre `(care_circle_id, type, sent_at)` para optimizar la consulta de los mensajes de un círculo por tipo y por fecha de envío.
 
 **Tabla message_receipts**
@@ -6174,6 +6713,8 @@ Esta tabla almacena en una sola estructura los mensajes de audio y de fotografí
 | message_id | binary(16) | PK (compuesta), NOT NULL, FK → companion_messages.id | Mensaje recibido. |
 | recipient_id | binary(16) | PK (compuesta), NOT NULL, FK → users.id | Destinatario del mensaje. |
 | opened_at | datetime(6) | - | Momento en que el destinatario reprodujo el audio o vio la fotografía. Nulo mientras no lo haya abierto. |
+
+<p align="center"><i>Tabla 235. Estructura de la tabla message_receipts (Social Companionship).</i></p>
 
 Esta tabla registra la recepción de cada mensaje por cada destinatario. Se crea una fila por destinatario en el momento de enviar el mensaje, y `opened_at` se completa la primera vez que el destinatario lo abre. Su llave primaria es compuesta por `(message_id, recipient_id)`, lo que impide registrar dos veces al mismo destinatario para un mismo mensaje.
 
@@ -6190,6 +6731,8 @@ Esta tabla registra la recepción de cada mensaje por cada destinatario. Se crea
 | completed_at | datetime(6) | - | Momento en que se completó. Nulo mientras no se haya completado. |
 | created_at | datetime(6) | NOT NULL | Fecha y hora de creación, en UTC. |
 | updated_at | datetime(6) | NOT NULL | Fecha y hora de la última modificación, en UTC. |
+
+<p align="center"><i>Tabla 236. Estructura de la tabla social_reminders (Social Companionship).</i></p>
 
 Esta tabla gestiona el ciclo de vida del recordatorio desde su programación hasta su cierre. Los valores posibles de `status` son SCHEDULED, PRESENTED, POSTPONED, COMPLETED, CANCELED y MISSED. Incluye dos índices: `(older_adult_id, remind_at)`, para consultar los recordatorios de un adulto mayor, y `(status, remind_at)`, para que las tareas periódicas encuentren los recordatorios por presentar o por cerrar.
 
@@ -6233,15 +6776,19 @@ En esta capa se representan las reglas de generación, despacho y atención de a
 | notifications | List\<AlertNotification\> | private | Notificaciones registradas para cada familiar vinculado al momento del despacho. |
 | attentions | List\<AlertAttention\> | private | Reconocimiento y resolución registrados por los familiares. |
 
+<p align="center"><i>Tabla 237. Atributos de EmergencyAlert (Alerts & Safety).</i></p>
+
 | Método | Visibilidad | Descripción |
 | --- | --- | --- |
 | trigger(olderAdultId, triggeredAt) | public (static) | Factory que registra la activación del botón de auxilio y el evento `EmergencyAlertRaised`. |
 | dispatch(relativeIds, dispatchedAt) | public | Registra una notificación para cada familiar vinculado y registra el evento `EmergencyAlertDispatched`. Si no hay familiares vinculados, marca el despacho como fallido y registra el evento `EmergencyAlertDispatchFailed`. |
-| confirmDelivery(confirmedAt) | public | Marca las notificaciones como entregadas, de modo que la alerta queda visible para cada familiar, y registra el evento `EmergencyAlertDeliveryConfirmed`. Solo procede si la alerta fue despachada. |
+| confirmDelivery(confirmedAt) | public | Marca las notificaciones como entregadas, es decir, disponibles en el backend para que cada familiar vinculado vea la alerta en su aplicación, y registra el evento `EmergencyAlertDeliveryConfirmed`. Solo procede si la alerta fue despachada. |
 | acknowledge(relativeId, acknowledgedAt) | public | Registra que un familiar está atendiendo la emergencia y el evento `EmergencyAlertAcknowledged`. Solo procede si la alerta fue despachada y aún no ha sido reconocida. |
 | resolve(relativeId, resolutionNote, resolvedAt) | public | Marca como resuelta una emergencia previamente reconocida, guarda la nota de resolución y registra el evento `EmergencyAlertResolved`. |
-| isDeliveryConfirmed() | public | Indica si la entrega fue confirmada; con ello se informa al adulto mayor que su familia fue notificada. |
+| isDeliveryConfirmed() | public | Indica si la alerta quedó disponible para todos los familiares vinculados; con ello la aplicación confirma al adulto mayor que su aviso quedó registrado para su familia. |
 | isOpen() | public | Indica si la alerta aún no ha sido resuelta. |
+
+<p align="center"><i>Tabla 238. Métodos de EmergencyAlert (Alerts & Safety).</i></p>
 
 `InactivityAlert` (Aggregate Root): representa la falta de respuesta del adulto mayor a su check-in dentro del plazo. Se asocia al check-in que la originó y controla su atención.
 
@@ -6255,6 +6802,8 @@ En esta capa se representan las reglas de generación, despacho y atención de a
 | resolvedAt | Instant | private | Instante de la resolución; es nulo mientras la alerta no se haya resuelto. |
 | attentions | List\<AlertAttention\> | private | Reconocimiento y resolución registrados por los familiares. |
 
+<p align="center"><i>Tabla 239. Atributos de InactivityAlert (Alerts & Safety).</i></p>
+
 | Método | Visibilidad | Descripción |
 | --- | --- | --- |
 | evaluate(alreadyRaisedForCheckIn, activeRelativeCount) | public (static) | Determina si un check-in no respondido constituye inactividad que debe alertarse: el check-in no debe tener una alerta previa y el adulto mayor debe tener al menos un familiar vinculado a quien informar. |
@@ -6263,9 +6812,11 @@ En esta capa se representan las reglas de generación, despacho y atención de a
 | resolve(relativeId, resolutionNote, resolvedAt) | public | Marca como resuelta una alerta previamente reconocida, guarda la nota de resolución y registra el evento `InactivityAlertResolved`. |
 | isOpen() | public | Indica si la alerta aún no ha sido resuelta. |
 
+<p align="center"><i>Tabla 240. Métodos de InactivityAlert (Alerts & Safety).</i></p>
+
 **Sub-capa Model: Entities**
 
-`AlertNotification`: representa el aviso de una alerta de emergencia dirigido a un familiar vinculado. Pertenece al aggregate `EmergencyAlert`.
+`AlertNotification`: representa el aviso de una alerta de emergencia dirigido a un familiar vinculado. Pertenece al aggregate `EmergencyAlert`. En la versión actual la entrega ocurre dentro de la plataforma: una notificación entregada es una alerta registrada en el backend para ese familiar y disponible en la sección Alertas de su aplicación, que la muestra al abrir esa sección o al actualizarla. El aviso push al celular del familiar se incorpora con la integración de Firebase Cloud Messaging (spike SP01).
 
 | Atributo | Tipo | Visibilidad | Descripción |
 | --- | --- | --- | --- |
@@ -6275,9 +6826,13 @@ En esta capa se representan las reglas de generación, despacho y atención de a
 | sentAt | Instant | private | Instante del registro de la notificación, en UTC. |
 | deliveredAt | Instant | private | Instante en que la notificación quedó disponible para el familiar; es nulo mientras no se confirme. |
 
+<p align="center"><i>Tabla 241. Atributos de AlertNotification (Alerts & Safety).</i></p>
+
 | Método | Visibilidad | Descripción |
 | --- | --- | --- |
 | markAsDelivered(deliveredAt) | public | Marca la notificación como entregada. |
+
+<p align="center"><i>Tabla 242. Métodos de AlertNotification (Alerts & Safety).</i></p>
 
 `AlertAttention`: representa una acción de un familiar sobre una alerta, ya sea su reconocimiento o su resolución. Pertenece a los aggregates `EmergencyAlert` e `InactivityAlert`.
 
@@ -6288,6 +6843,8 @@ En esta capa se representan las reglas de generación, despacho y atención de a
 | action | AttentionAction | private | Acción realizada; cada alerta admite un único reconocimiento y una única resolución. |
 | actedAt | Instant | private | Instante de la acción, en UTC. |
 | resolutionNote | ResolutionNote | private | Nota que describe cómo se resolvió la alerta, opcional y solo para la resolución. |
+
+<p align="center"><i>Tabla 243. Atributos de AlertAttention (Alerts & Safety).</i></p>
 
 **Sub-capa Model: Value Objects**
 
@@ -6301,14 +6858,18 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | CheckInId | value: UUID | Referencia por identidad a un check-in de Daily Check-in. |
 | ResolutionNote | value: String | Nota de resolución, de máximo 300 caracteres. |
 
+<p align="center"><i>Tabla 244. Domain Layer, sub-capa Model: Value Objects (Alerts & Safety).</i></p>
+
 **Sub-capa Model: Enumerations**
 
 | Nombre | Valores | Descripción |
 | --- | --- | --- |
 | AlertType | EMERGENCY, INACTIVITY | Tipo de alerta; distingue ambos aggregates en la persistencia. |
 | AlertStatus | RAISED, DISPATCHED, DISPATCH_FAILED, ACKNOWLEDGED, RESOLVED | Estado de la alerta. Una emergencia pasa por RAISED, DISPATCHED o DISPATCH_FAILED, ACKNOWLEDGED y RESOLVED; una inactividad, por RAISED, ACKNOWLEDGED y RESOLVED. |
-| DeliveryStatus | SENT, DELIVERED | Estado de una notificación de emergencia. |
+| DeliveryStatus | SENT, DELIVERED | Estado de una notificación de emergencia: SENT cuando se registra para el familiar y DELIVERED cuando queda disponible en su aplicación. |
 | AttentionAction | ACKNOWLEDGED, RESOLVED | Acción de un familiar sobre una alerta. |
+
+<p align="center"><i>Tabla 245. Domain Layer, sub-capa Model: Enumerations (Alerts & Safety).</i></p>
 
 **Sub-capa Model: Commands**
 
@@ -6324,12 +6885,16 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | ResolveEmergencyAlertCommand | alertId, relativeId, resolutionNote | Intención de un familiar de marcar una emergencia como resuelta. |
 | ResolveInactivityAlertCommand | alertId, relativeId, resolutionNote | Intención de un familiar de marcar una alerta de inactividad como resuelta. |
 
+<p align="center"><i>Tabla 246. Domain Layer, sub-capa Model: Commands (Alerts & Safety).</i></p>
+
 **Sub-capa Model: Queries**
 
 | Nombre | Atributos | Descripción |
 | --- | --- | --- |
 | GetAlertsByOlderAdultIdQuery | olderAdultId, requesterId | Consulta del historial de alertas de un adulto mayor, de ambos tipos, ordenadas de la más reciente a la más antigua. |
 | GetAlertByIdQuery | alertId, requesterId | Consulta del detalle de una alerta. |
+
+<p align="center"><i>Tabla 247. Domain Layer, sub-capa Model: Queries (Alerts & Safety).</i></p>
 
 **Sub-capa Model: Events**
 
@@ -6346,12 +6911,16 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | EmergencyAlertResolved | alertId, relativeId, occurredAt | Un familiar marcó la emergencia como resuelta. |
 | InactivityAlertResolved | alertId, relativeId, occurredAt | Un familiar marcó la alerta de inactividad como resuelta. |
 
+<p align="center"><i>Tabla 248. Domain Layer, sub-capa Model: Events (Alerts & Safety).</i></p>
+
 **Sub-capa Repositories**
 
 | Tipo | Nombre | Métodos principales | Descripción |
 | --- | --- | --- | --- |
 | Interface | EmergencyAlertRepository | save(alert), findById(alertId), findAllByOlderAdultId(olderAdultId) | Contrato de persistencia del aggregate `EmergencyAlert` junto con sus notificaciones y acciones de atención. Se implementa en Infrastructure. |
 | Interface | InactivityAlertRepository | save(alert), findById(alertId), existsByCheckInId(checkInId), findAllByOlderAdultId(olderAdultId) | Contrato de persistencia del aggregate `InactivityAlert` junto con sus acciones de atención. Se implementa en Infrastructure. |
+
+<p align="center"><i>Tabla 249. Domain Layer, sub-capa Repositories (Alerts & Safety).</i></p>
 
 **Sub-capa Services**
 
@@ -6361,6 +6930,8 @@ Se implementan como records inmutables que validan su contenido al construirse. 
 | Interface | InactivityAlertCommandService | handle(EvaluateInactivityCommand), handle(RaiseInactivityAlertCommand), handle(AcknowledgeInactivityAlertCommand), handle(ResolveInactivityAlertCommand) | Contrato de las operaciones de escritura sobre las alertas de inactividad. |
 | Interface | AlertQueryService | handle(GetAlertsByOlderAdultIdQuery), handle(GetAlertByIdQuery) | Contrato de la lectura de alertas de ambos tipos. |
 
+<p align="center"><i>Tabla 250. Domain Layer, sub-capa Services (Alerts & Safety).</i></p>
+
 #### 2.6.6.2. Interface Layer
 
 Clases que exponen el bounded context hacia el exterior y traducen las peticiones entrantes al lenguaje del dominio.
@@ -6369,9 +6940,11 @@ Clases que exponen el bounded context hacia el exterior y traducen las peticione
 
 | Nombre | Endpoints | Descripción |
 | --- | --- | --- |
-| EmergencyAlertsController | POST /api/v1/emergency-alerts, POST /api/v1/emergency-alerts/{alertId}/acknowledge, POST /api/v1/emergency-alerts/{alertId}/resolve | Punto de entrada de la activación del botón de auxilio, reservada al propio adulto mayor, y de la atención de emergencias por parte de los familiares. La activación responde 201 Created con el estado final de la alerta, que indica si la familia fue notificada o si el despacho falló. |
+| EmergencyAlertsController | POST /api/v1/emergency-alerts, POST /api/v1/emergency-alerts/{alertId}/acknowledge, POST /api/v1/emergency-alerts/{alertId}/resolve | Punto de entrada de la activación del botón de auxilio, reservada al propio adulto mayor, y de la atención de emergencias por parte de los familiares. La activación responde 201 Created con el estado final de la alerta, que indica si la alerta quedó disponible para la familia (`DISPATCHED` con `deliveryConfirmed`) o si el despacho falló (`DISPATCH_FAILED`). |
 | InactivityAlertsController | POST /api/v1/inactivity-alerts/{alertId}/acknowledge, POST /api/v1/inactivity-alerts/{alertId}/resolve | Punto de entrada de la atención de alertas de inactividad por parte de los familiares. |
 | AlertsController | GET /api/v1/alerts?olderAdultId={olderAdultId}, GET /api/v1/alerts/{alertId} | Punto de entrada de la vista de alertas, con su tipo y estado, para el adulto mayor y sus familiares vinculados. |
+
+<p align="center"><i>Tabla 251. Interface Layer, sub-capa REST: Controllers (Alerts & Safety).</i></p>
 
 El reconocimiento y la resolución responden 409 Conflict cuando la alerta no admite la acción en su estado actual, por ejemplo si ya fue reconocida o si se intenta resolver sin un reconocimiento previo. Las operaciones responden 403 Forbidden cuando el usuario autenticado no es el adulto mayor ni un familiar con vínculo activo.
 
@@ -6379,8 +6952,10 @@ El reconocimiento y la resolución responden 409 Conflict cuando la alerta no ad
 
 | Nombre | Atributos | Descripción |
 | --- | --- | --- |
-| AlertResource | id, olderAdultId, type, status, checkInId, triggeredAt, deliveryConfirmed, acknowledgedBy, acknowledgedAt, resolvedBy, resolvedAt, resolutionNote | Representación de una alerta de cualquier tipo, con su estado de atención. |
+| AlertResource | id, olderAdultId, type, status, checkInId, triggeredAt, deliveryConfirmed, acknowledgedBy, acknowledgedAt, resolvedBy, resolvedAt, resolutionNote | Representación de una alerta de cualquier tipo, con su estado de atención. `deliveryConfirmed` es verdadero cuando la alerta quedó disponible para todos los familiares vinculados dentro de la plataforma. |
 | ResolveAlertResource | resolutionNote | Datos de entrada para resolver una alerta. |
+
+<p align="center"><i>Tabla 252. Interface Layer, sub-capa REST: Resources (Alerts & Safety).</i></p>
 
 **Sub-capa REST: Transform**
 
@@ -6389,6 +6964,8 @@ El reconocimiento y la resolución responden 409 Conflict cuando la alerta no ad
 | AlertResourceFromEntityAssembler | Convierte los aggregates `EmergencyAlert` e `InactivityAlert` en su representación REST común. |
 | ResolveEmergencyAlertCommandFromResourceAssembler | Combina la petición con la alerta y el familiar autenticado para construir el comando de resolución de emergencia. |
 | ResolveInactivityAlertCommandFromResourceAssembler | Combina la petición con la alerta y el familiar autenticado para construir el comando de resolución de inactividad. |
+
+<p align="center"><i>Tabla 253. Interface Layer, sub-capa REST: Transform (Alerts & Safety).</i></p>
 
 #### 2.6.6.3. Application Layer
 
@@ -6401,11 +6978,15 @@ Clases que orquestan los flujos del contexto, coordinando los aggregates, los re
 | EmergencyAlertCommandServiceImpl | Registra la emergencia verificando que la solicite el propio adulto mayor. En el despacho obtiene los familiares con vínculo activo e invoca al aggregate; en la confirmación marca la entrega. En el reconocimiento y la resolución verifica que el familiar tenga un vínculo activo con el adulto mayor. Tras persistir, publica los eventos acumulados. | Implementa `EmergencyAlertCommandService`; usa `EmergencyAlertRepository`, `ExternalCareCircleService` y `DomainEventPublisher`. |
 | InactivityAlertCommandServiceImpl | Evalúa la inactividad consultando si el check-in ya tiene una alerta y cuántos familiares vinculados tiene el adulto mayor; cuando corresponde, publica el evento `InactivityDetected`. Genera la alerta y gestiona su reconocimiento y resolución, verificando que el familiar tenga un vínculo activo. Tras persistir, publica los eventos acumulados. | Implementa `InactivityAlertCommandService`; usa `InactivityAlertRepository`, `ExternalCareCircleService` y `DomainEventPublisher`. |
 
+<p align="center"><i>Tabla 254. Application Layer, sub-capa Internal: CommandServices (Command Handlers) (Alerts & Safety).</i></p>
+
 **Sub-capa Internal: QueryServices**
 
 | Nombre | Responsabilidad principal | Relación con otros elementos |
 | --- | --- | --- |
 | AlertQueryServiceImpl | Resuelve el historial y el detalle de alertas, combinando ambos tipos ordenados por fecha, previa verificación de que el solicitante sea el adulto mayor o un familiar con vínculo activo. | Implementa `AlertQueryService`; usa `EmergencyAlertRepository`, `InactivityAlertRepository` y `ExternalCareCircleService`. |
+
+<p align="center"><i>Tabla 255. Application Layer, sub-capa Internal: QueryServices (Alerts & Safety).</i></p>
 
 **Sub-capa Internal: Event Handlers**
 
@@ -6416,11 +6997,15 @@ Clases que orquestan los flujos del contexto, coordinando los aggregates, los re
 | EmergencyAlertRaisedEventHandler | Despacha la emergencia a los familiares. Se ejecuta en el mismo hilo, pero en una transacción propia posterior al registro de la alerta, de modo que la emergencia queda registrada aunque el despacho falle y la respuesta al adulto mayor ya refleja el resultado. | Escucha `EmergencyAlertRaised`; envía `DispatchEmergencyAlertCommand`. |
 | EmergencyAlertDispatchedEventHandler | Confirma la entrega de la emergencia en la misma transacción del despacho. | Escucha `EmergencyAlertDispatched`; envía `ConfirmEmergencyAlertDeliveryCommand`. |
 
+<p align="center"><i>Tabla 256. Application Layer, sub-capa Internal: Event Handlers (Alerts & Safety).</i></p>
+
 **Sub-capa Internal: Outbound Services**
 
 | Tipo | Nombre | Métodos principales | Descripción |
 | --- | --- | --- | --- |
 | Class | ExternalCareCircleService | fetchActiveRelativeIds(olderAdultId), isActiveRelativeOf(relativeId, olderAdultId) | Consume `CareCircleContextFacade` para obtener los familiares vinculados y verificar vínculos. |
+
+<p align="center"><i>Tabla 257. Application Layer, sub-capa Internal: Outbound Services (Alerts & Safety).</i></p>
 
 #### 2.6.6.4. Infrastructure Layer
 
@@ -6434,11 +7019,15 @@ Clases que resuelven el acceso a la base de datos MySQL, implementando las abstr
 | AlertNotificationPersistenceEntity | Representa una fila de la tabla `alert_notifications`. | Contenida en `AlertPersistenceEntity`. |
 | AlertAttentionPersistenceEntity | Representa una fila de la tabla `alert_attentions`. | Contenida en `AlertPersistenceEntity`. |
 
+<p align="center"><i>Tabla 258. Infrastructure Layer, sub-capa Persistence: JPA Entities (Alerts & Safety).</i></p>
+
 **Sub-capa Persistence: JPA Repositories**
 
 | Nombre | Responsabilidad principal | Relación con otros elementos |
 | --- | --- | --- |
 | AlertJpaRepository | Interfaz de Spring Data JPA con las consultas por identificador y tipo, por adulto mayor y tipo ordenadas por fecha, resueltas sobre el índice `(older_adult_id, triggered_at)`, y la verificación por check-in, resuelta sobre el índice único de `check_in_id`. | Extiende `JpaRepository`; usada por `EmergencyAlertRepositoryImpl` e `InactivityAlertRepositoryImpl`. |
+
+<p align="center"><i>Tabla 259. Infrastructure Layer, sub-capa Persistence: JPA Repositories (Alerts & Safety).</i></p>
 
 **Sub-capa Persistence: Repositories**
 
@@ -6447,6 +7036,8 @@ Clases que resuelven el acceso a la base de datos MySQL, implementando las abstr
 | EmergencyAlertRepositoryImpl | Persiste y recupera el aggregate `EmergencyAlert` sobre las filas de tipo EMERGENCY. Si dos familiares reconocen la misma alerta de forma simultánea, traduce la violación del índice único `(alert_id, action)` en una excepción de dominio. | Implementa `EmergencyAlertRepository`; usa `AlertJpaRepository` y `EmergencyAlertPersistenceMapper`. |
 | InactivityAlertRepositoryImpl | Persiste y recupera el aggregate `InactivityAlert` sobre las filas de tipo INACTIVITY. Si un mismo check-in se evalúa dos veces, el índice único de `check_in_id` impide duplicar la alerta. | Implementa `InactivityAlertRepository`; usa `AlertJpaRepository` y `InactivityAlertPersistenceMapper`. |
 
+<p align="center"><i>Tabla 260. Infrastructure Layer, sub-capa Persistence: Repositories (Alerts & Safety).</i></p>
+
 **Sub-capa Persistence: Mappers**
 
 | Nombre | Responsabilidad principal | Relación con otros elementos |
@@ -6454,6 +7045,8 @@ Clases que resuelven el acceso a la base de datos MySQL, implementando las abstr
 | EmergencyAlertPersistenceMapper | Traduce entre el aggregate `EmergencyAlert`, con sus notificaciones y acciones de atención, y sus entidades de persistencia. | Usado por `EmergencyAlertRepositoryImpl`. |
 | InactivityAlertPersistenceMapper | Traduce entre el aggregate `InactivityAlert`, con sus acciones de atención, y sus entidades de persistencia. | Usado por `InactivityAlertRepositoryImpl`. |
 | AlertAttentionPersistenceMapper | Traduce las acciones de atención entre el aggregate y `AlertAttentionPersistenceEntity`, común a ambos tipos de alerta. Solo agrega las acciones que la fila aún no tiene y nunca modifica ni elimina las existentes, de modo que la acción simultánea de otro familiar choca con el índice único en lugar de perderse. | Usado por `EmergencyAlertPersistenceMapper` e `InactivityAlertPersistenceMapper`. |
+
+<p align="center"><i>Tabla 261. Infrastructure Layer, sub-capa Persistence: Mappers (Alerts & Safety).</i></p>
 
 #### 2.6.6.5. Bounded Context Software Architecture Component Level Diagrams
 
@@ -6504,6 +7097,8 @@ El diagrama de base de datos (Imagen 78) presenta las tablas que permiten la per
 | triggered_at | datetime(6) | NOT NULL | Instante en que se generó la alerta, en UTC. |
 | resolved_at | datetime(6) | - | Instante de la resolución. Nulo mientras la alerta no se haya resuelto. |
 
+<p align="center"><i>Tabla 262. Estructura de la tabla alerts (Alerts & Safety).</i></p>
+
 Esta tabla almacena las alertas de emergencia y de inactividad en una misma estructura, ya que ambas comparten el ciclo de reconocimiento y resolución por parte de los familiares. El índice único sobre `check_in_id` garantiza que un check-in genere a lo sumo una alerta. Incluye un índice sobre `(older_adult_id, triggered_at)` para consultar el historial de alertas de un adulto mayor ordenado por fecha.
 
 **Tabla alert_notifications**
@@ -6513,9 +7108,11 @@ Esta tabla almacena las alertas de emergencia y de inactividad en una misma estr
 | id | binary(16) | PK | Identificador único de la notificación. |
 | alert_id | binary(16) | NOT NULL, FK → alerts.id | Alerta de emergencia a la que pertenece la notificación. |
 | relative_id | binary(16) | NOT NULL, FK → users.id | Familiar al que se dirige la notificación. |
-| status | delivery_status | NOT NULL | Estado de la notificación: SENT o DELIVERED. |
+| status | delivery_status | NOT NULL | Estado de la notificación: SENT (registrada para el familiar) o DELIVERED (disponible en su aplicación). |
 | sent_at | datetime(6) | NOT NULL | Instante del envío de la notificación, en UTC. |
 | delivered_at | datetime(6) | - | Instante en que la notificación quedó disponible para el familiar. Nulo mientras no se confirme. |
+
+<p align="center"><i>Tabla 263. Estructura de la tabla alert_notifications (Alerts & Safety).</i></p>
 
 Esta tabla registra el despacho de una emergencia a cada familiar con vínculo activo. Un índice único sobre `(alert_id, relative_id)` asegura que exista una sola notificación por familiar y alerta.
 
@@ -6530,6 +7127,8 @@ Esta tabla registra el despacho de una emergencia a cada familiar con vínculo a
 | acted_at | datetime(6) | NOT NULL | Instante de la acción, en UTC. |
 | resolution_note | varchar(300) | - | Nota que describe cómo se resolvió la alerta. Opcional y solo para la resolución. |
 
+<p align="center"><i>Tabla 264. Estructura de la tabla alert_attentions (Alerts & Safety).</i></p>
+
 Esta tabla deja constancia de qué familiar reconoció una alerta y cuál la resolvió, de modo que todos los familiares sepan si alguien ya está actuando. Un índice único sobre `(alert_id, action)` permite un único reconocimiento y una única resolución por alerta, por lo que si dos familiares reconocen la misma alerta a la vez, el segundo intento se rechaza.
 
 **Enumeraciones**
@@ -6538,8 +7137,10 @@ Esta tabla deja constancia de qué familiar reconoció una alerta y cuál la res
 |---|---|---|
 | alert_type | EMERGENCY, INACTIVITY | Tipo de alerta; distingue ambos aggregates en la tabla `alerts`. |
 | alert_status | RAISED, DISPATCHED, DISPATCH_FAILED, ACKNOWLEDGED, RESOLVED | Estado de la alerta a lo largo de su ciclo de vida. |
-| delivery_status | SENT, DELIVERED | Estado de entrega de una notificación de emergencia. |
+| delivery_status | SENT, DELIVERED | Estado de entrega de una notificación de emergencia dentro de la plataforma. |
 | attention_action | ACKNOWLEDGED, RESOLVED | Acción de un familiar sobre una alerta. |
+
+<p align="center"><i>Tabla 265. Enumeraciones de la base de datos (Alerts & Safety).</i></p>
 
 <br>
 
@@ -6710,6 +7311,8 @@ Un sistema de organización define cómo se agrupa y se ordena la información d
 | Secuencial | La tarea tiene pasos ordenados que se completan de a uno | Check-in diario, con un paso por pantalla |
 | Matricial | El mismo conjunto de elementos se consulta desde más de una dimensión a la vez | Alertas filtradas por tipo y estado |
 
+<p align="center"><i>Tabla 266. Criterios para elegir la estructura de organización.</i></p>
+
 <br>
 
 **Aplicación móvil del adulto mayor**
@@ -6725,6 +7328,8 @@ La estructura se mantiene en un máximo de dos niveles desde la pantalla de inic
 | Recordatorios (destino Recordar) | Jerárquica de un solo nivel | Lista de recordatorios ordenados por fecha y hora, cada uno con las acciones "Listo", "Más tarde" y descartar a un toque | Las acciones se resuelven en la misma lista, sin añadir un segundo nivel |
 | Familia (fotos, audios y círculo) | Jerárquica de dos niveles | La pantalla Familia muestra las fotos que envió la familia y ofrece dos accesos: grabar un audio para la familia y Mi círculo, donde están el código de invitación (que se puede copiar o renovar) y la lista de quienes acompañan al usuario | Reúne en un solo destino todo lo que tiene que ver con la familia y mantiene la profundidad máxima de dos niveles |
 | Cuenta (horario del check-in, modo simplificado, perfil, contraseña y cierre de sesión) | Jerárquica de dos niveles | Lista corta de ajustes; el perfil abre su propia pantalla para editar los datos y el cierre de sesión pide confirmación | Se consultan pocas veces, por lo que no compiten con las acciones del inicio |
+
+<p align="center"><i>Tabla 267. Organización de la información en la aplicación móvil del adulto mayor.</i></p>
 
 <br>
 
@@ -6744,6 +7349,8 @@ Esta aplicación concentra más contenido, por lo que combina las tres estructur
 | Mensajes | Jerárquica | Lista de mensajes de audio, fotos y texto, y recordatorios sociales; al elegir uno se abre su detalle, con filtro por tipo | Reúne el contenido afectivo en un solo destino, separado de lo operativo |
 | Cuenta y ajustes (perfil y foto, contraseña y cierre de sesión) | Jerárquica de dos niveles | Se accede desde el ícono de la esquina superior de Inicio, fuera de la barra inferior; cada ajuste abre su propio detalle | Se consultan pocas veces, por lo que no justifican un destino de la barra (sección 3.1.2.5) |
 
+<p align="center"><i>Tabla 268. Organización de la información en la aplicación móvil del familiar a distancia.</i></p>
+
 <br>
 
 **Landing page web**
@@ -6752,6 +7359,8 @@ Esta aplicación concentra más contenido, por lo que combina las tres estructur
 | --- | --- | --- | --- |
 | Recorrido de la página | Secuencial | Barra superior, portada con la propuesta de valor, Qué es Serenia, Cómo funciona, Para quién, Funciones, Planes, llamado final a la descarga y pie de página, en ese orden (ver wireframe en la sección 3.1.3.1) | Quien llega por primera vez necesita entender primero la propuesta y cómo funciona antes de elegir un plan y descargar |
 | Menú de navegación | Jerárquica de un solo nivel | Cuatro enlaces de ancla (Cómo funciona, Para quién, Funciones y Planes) y el botón "Probar gratis", que desplazan la página hasta su sección | Permite saltar a una sección sin recorrer toda la página |
+
+<p align="center"><i>Tabla 269. Organización de la información en la landing page web.</i></p>
 
 <br>
 
@@ -6767,6 +7376,8 @@ La estructura define la forma en que se presenta cada grupo; el esquema de categ
 | Por tópicos | Los cinco destinos de la barra del familiar, los cuatro destinos de la barra del adulto mayor, las pestañas del Círculo y las secciones de la landing page | Cada tópico corresponde a una meta del usuario: saber, revisar, responder, coordinarse y acompañar | Dentro de cada destino de la aplicación del adulto mayor, donde agrupar por tópicos añadiría niveles |
 | Según audiencia | La separación en dos aplicaciones, una por tipo de usuario, y la sección Para quién de la landing page, con una tarjeta por perfil | El rol se define en el registro y determina la aplicación a la que accede la persona, de modo que cada una solo ve lo que necesita | Dentro de cada aplicación, que ya atiende a un único perfil |
 | Alfabético | Lista de integrantes del círculo familiar, ordenada por nombre | Es el único grupo en el que el usuario busca a una persona concreta por su nombre | Historial, alertas y mensajes, donde ordenar por letra rompería la secuencia en el tiempo |
+
+<p align="center"><i>Tabla 270. Esquemas de categorización aplicados en Serenia.</i></p>
 
 <br>
 
@@ -6791,20 +7402,27 @@ navigation bar:
 
 - **Español:**
 
-![Barra de navegación - Landing Page (ES)](assets/img/labeling-system/navegationvar-es.png)
+<p align="center"><img src="assets/img/labeling-system/navegationvar-es.png" width="700" alt="Barra de navegación - Landing Page (ES)"></p>
+
+<p align="center"><i>Imagen 91. Barra de navegación de la landing page en español.</i></p>
 
 
 - **Inglés:**
 
-![Barra de navegación - Landing Page (EN)](assets/img/labeling-system/navegationvar-en.png)
+<p align="center"><img src="assets/img/labeling-system/navegationvar-en.png" width="700" alt="Barra de navegación - Landing Page (EN)"></p>
+
+<p align="center"><i>Imagen 92. Barra de navegación de la landing page en inglés.</i></p>
 
 
 Los títulos de cada sección siguen el mismo criterio: frases cortas, en tono cálido, que anticipan el contenido del bloque, como "Tres pasos, cada día. Nada más.", "Una app, dos formas de estar cerca." y "Acompaña sin invadir.". En la sección de precios, los planes se etiquetan como Básico (Gratis) y Familia (14 días gratis), de modo que el costo sea evidente desde el primer vistazo.
 
-![Hero de la Landing Page](assets/img/labeling-system/landing-hero.png)
+<p align="center"><img src="assets/img/labeling-system/landing-hero.png" width="700" alt="Hero de la Landing Page"></p>
 
+<p align="center"><i>Imagen 93. Sección principal (hero) de la landing page.</i></p>
 
-![Sección de planes de la Landing Page](assets/img/labeling-system/landing-plans.png)
+<p align="center"><img src="assets/img/labeling-system/landing-plans.png" width="700" alt="Sección de planes de la Landing Page"></p>
+
+<p align="center"><i>Imagen 94. Sección de planes de la landing page.</i></p>
 
 
 Luego, se mantiene una paleta de colores basada en verdes profundos sobre fondos crema, con acentos en café, que genera armonía visual y transmite calma y cercanía.
@@ -6813,42 +7431,58 @@ Luego, se mantiene una paleta de colores basada en verdes profundos sobre fondos
 
 En la versión móvil, el recorrido inicial usa etiquetas de una o dos palabras con verbos de acción: "Empezar", "Ya tengo cuenta", "Iniciar sesión", "Crear cuenta", "Continuar" y "Entrar a Serenia". Las pantallas se titulan con frases cortas y conversacionales, como "Qué bueno verte de nuevo", "Solo necesitamos tres datos." y "Elige tu plan". Para personalizar la experiencia, la pregunta "¿Quién eres?" ofrece dos opciones redactadas desde la identidad del usuario: "Soy familiar" y "Soy adulto mayor", cada una acompañada de una frase breve que explica su propósito.
 
-![Pantalla de bienvenida](assets/img/labeling-system/welcome-app.png)
+<table align="center">
+<tr>
+<td align="center"><img src="assets/img/labeling-system/welcome-app.png" width="220" alt="Pantalla de bienvenida"><br><sub>Pantalla de bienvenida</sub></td>
+<td align="center"><img src="assets/img/labeling-system/rol.png" width="220" alt="Selección de rol"><br><sub>Selección de rol</sub></td>
+</tr>
+</table>
 
-
-![Selección de rol](assets/img/labeling-system/rol.png)
+<p align="center"><i>Imagen 95. Etiquetas de la bienvenida y de la selección de rol en la aplicación móvil.</i></p>
 
 
 **Labeling System App para Adultos Mayores**
 
 En la vista del adulto mayor, las etiquetas se redactan en primera persona y con el menor número de palabras posible, de modo que el usuario sienta la app como propia: "Mi cuenta", "Mi pregunta", "Mi ayuda" y "Mi teléfono". La pantalla principal saluda por el nombre ("Buenos días, Rosa") y plantea una sola pregunta, "¿Cómo amaneciste hoy?", con tres opciones directas: Muy bien, Más o menos y No tan bien. Además, se ofrecen salidas sin presión como "Cuéntame algo" y "Hoy no quiero responder", y la acción final se expresa con claridad: "Enviar a mi familia". El lenguaje es afectuoso, evita términos técnicos y se complementa con un modo simplificado que muestra solo lo esencial: cómo está el usuario y pedir ayuda.
 
-![Inicio del adulto mayor](assets/img/labeling-system/app-adulto.png)
-
-
 Cuando el usuario necesita apoyo, la etiqueta "Ayuda" abre una confirmación en lenguaje claro: "¿Quieres que avisemos a tu familia?", con las respuestas "Sí, avisar" y "No, ya estoy bien".
 
-![Pantalla de ayuda](assets/img/labeling-system/app-adulto-ayuda.png)
+<table align="center">
+<tr>
+<td align="center"><img src="assets/img/labeling-system/app-adulto.png" width="220" alt="Inicio del adulto mayor"><br><sub>Inicio del adulto mayor</sub></td>
+<td align="center"><img src="assets/img/labeling-system/app-adulto-ayuda.png" width="220" alt="Pantalla de ayuda"><br><sub>Pantalla de ayuda</sub></td>
+</tr>
+</table>
+
+<p align="center"><i>Imagen 96. Etiquetas de la pantalla de inicio y de la pantalla de ayuda del adulto mayor.</i></p>
 
 **Labeling System App para Familiares a distancia**
 
 En la vista del familiar se mantiene la coherencia estructural con la versión del adulto mayor, pero las etiquetas se redactan en tercera persona y mencionan a la persona cuidada, lo que da contexto inmediato: "¿Cómo amaneció Mamá Rosa hoy?", "Círculo de Mamá Rosa" y "Para Mamá Rosa". Las secciones principales son Inicio, Historial, Alertas, Círculo y Mensajes, y las acciones se expresan con verbos simples: Llamar, Mensaje, Responderle, "Llamar ahora" y "Programar recordatorio". Las sugerencias usan un tono suave, como "Un gesto suave" y "Un gesto sugerido", en línea con la propuesta de acompañar sin alarmar.
 
-![Inicio del familiar](assets/img/labeling-system/app-familiar.png)
+<table align="center">
+<tr>
+<td align="center"><img src="assets/img/labeling-system/app-familiar.png" width="220" alt="Inicio del familiar"><br><sub>Inicio del familiar</sub></td>
+<td align="center"><img src="assets/img/labeling-system/app-familiar-alerta.png" width="220" alt="Alertas del familiar"><br><sub>Alertas del familiar</sub></td>
+</tr>
+</table>
 
-
-![Alertas del familiar](assets/img/labeling-system/app-familiar-alerta.png)
+<p align="center"><i>Imagen 97. Etiquetas de la pantalla de inicio y de alertas del familiar a distancia.</i></p>
 
 
 **Iconografía estándar**
 
 En esta sección se consideran los íconos completamente intuitivos para el usuario, que se adaptan a una acción o funcionalidad específica: casa para Inicio, campana para Avisos y Alertas, burbuja de chat para Familia y Mensajes, reloj con flecha para Historial, grupo de personas para Círculo, micrófono para Audio y usuario para Cuenta. Todos pertenecen a un mismo set de íconos (Phosphor) para mantener un estilo uniforme, y siempre se acompañan de una etiqueta de texto, para no depender únicamente del símbolo, algo especialmente importante en adultos mayores.
 
-![Íconos estándar](assets/img/labeling-system/nav-icon1.png)
-![Íconos estándar](assets/img/labeling-system/nav-icon2.png)
-![Íconos estándar](assets/img/labeling-system/nav-icon3.png)
-![Íconos estándar](assets/img/labeling-system/nav-icon4.png)
-![Íconos estándar](assets/img/labeling-system/nav-icon5.png)
+<p align="center">
+<img src="assets/img/labeling-system/nav-icon1.png" height="50" alt="Íconos estándar">
+<img src="assets/img/labeling-system/nav-icon2.png" height="50" alt="Íconos estándar">
+<img src="assets/img/labeling-system/nav-icon3.png" height="50" alt="Íconos estándar">
+<img src="assets/img/labeling-system/nav-icon4.png" height="50" alt="Íconos estándar">
+<img src="assets/img/labeling-system/nav-icon5.png" height="50" alt="Íconos estándar">
+</p>
+
+<p align="center"><i>Imagen 98. Íconos estándar acompañados de su etiqueta de texto.</i></p>
 
 
 
@@ -6856,14 +7490,16 @@ En esta sección se consideran los íconos completamente intuitivos para el usua
 
 Son los elementos con los que el usuario interactúa más seguido, como la navigation bar del móvil. La versión del adulto mayor se limita a cuatro pestañas (Inicio, Avisos, Familia y Cuenta) para reducir la carga cognitiva, mientras que la del familiar cuenta con cinco (Inicio, Historial, Alertas, Círculo y Mensajes) para cubrir el seguimiento del círculo de cuidado. La pestaña activa se resalta con color para indicar la ubicación del usuario.
 
-navigation bar adulto mayor:
+navigation bar adulto mayor y familiar:
 
-![Navigation bar - Adulto mayor](assets/img/labeling-system/navegationbar-mobile.png)
+<table align="center">
+<tr>
+<td align="center"><img src="assets/img/labeling-system/navegationbar-mobile.png" width="320" alt="Navigation bar - Adulto mayor"><br><sub>Navigation bar - Adulto mayor</sub></td>
+<td align="center"><img src="assets/img/labeling-system/navbar-mobile2.png" width="320" alt="Navigation bar - Familiar"><br><sub>Navigation bar - Familiar</sub></td>
+</tr>
+</table>
 
-
-navigation bar familiar:
-
-![Navigation bar - Familiar](assets/img/labeling-system/navbar-mobile2.png)
+<p align="center"><i>Imagen 99. Barras de navegación de la aplicación del adulto mayor y del familiar a distancia.</i></p>
 
 **Elementos de validación**
 
@@ -6871,10 +7507,14 @@ navigation bar familiar:
 
 icons:
 
-![Validación exitosa](assets/img/labeling-system/alertsent-mobile.png)
+<table align="center">
+<tr>
+<td align="center"><img src="assets/img/labeling-system/alertsent-mobile.png" width="220" alt="Validación exitosa"><br><sub>Validación exitosa</sub></td>
+<td align="center"><img src="assets/img/labeling-system/error-landing.png" width="460" alt="Validación de error"><br><sub>Validación de error</sub></td>
+</tr>
+</table>
 
-
-![Validación de error](assets/img/labeling-system/error-landing.png)
+<p align="center"><i>Imagen 100. Mensajes de validación exitosa y de error.</i></p>
 
 
 #### 3.1.2.3. SEO Tags and Meta Tags
@@ -6889,6 +7529,8 @@ En esta sección se definen los SEO Tags y Meta Tags implementados en la Landing
 | **Meta Description** | Serenia es la app para familias a distancia: tu mamá o tu papá te cuenta cómo se siente con un toque al día y tú sabes cuándo es momento de estar más cerca. Plan básico gratis. |
 | **Meta Keywords** | Serenia, bienestar adultos mayores, cuidado de padres a distancia, check-in diario, círculo de cuidado, app para familias, acompañamiento |
 | **Author** | Serenia |
+
+<p align="center"><i>Tabla 271. SEO Tags y Meta Tags de la landing page.</i></p>
 
 #### 3.1.2.4. Searching Systems
 
@@ -6907,6 +7549,8 @@ Serenia atiende a dos perfiles con necesidades opuestas. El adulto mayor interac
 | Aplicación móvil del familiar a distancia | Sí, acotada por sección | Acumula historial de check-ins, notas compartidas, mensajes de audio, fotos y alertas que crecen cada día. Se ofrecen filtros y búsqueda por texto dentro de cada sección, no un buscador global. |
 | Landing page web | No | Presenta el producto y sus planes en pocas páginas, cubiertas por el menú de navegación. El descubrimiento de la landing ocurre en buscadores externos, tratado en la sección 3.1.2.3 (SEO Tags and Meta Tags). |
 
+<p align="center"><i>Tabla 272. Inclusión de un sistema de búsqueda por producto.</i></p>
+
 <br>
 
 **Zonas de búsqueda en la aplicación del familiar a distancia**
@@ -6922,6 +7566,8 @@ Cada sección de contenido define su propia zona de búsqueda, de modo que el us
 | Notas compartidas | Notas escritas por los integrantes del círculo familiar | Texto libre sobre el contenido de la nota | Autor, rango de fechas | Más reciente primero |
 | Mensajes | Mensajes de audio, fotos y texto entre el adulto mayor y su círculo | Solo filtros, sin texto libre | Tipo de mensaje (audio, foto, texto), remitente, rango de fechas | Más reciente primero |
 | Pequeños logros | Pequeños logros registrados por el sistema | Solo filtros, sin texto libre | Rango de fechas | Más reciente primero |
+
+<p align="center"><i>Tabla 273. Zonas de búsqueda en la aplicación del familiar a distancia.</i></p>
 
 <br>
 
@@ -6942,6 +7588,8 @@ Los resultados se muestran como una lista cronológica en la misma pantalla de l
 | Notas compartidas | Tarjeta de texto con el término buscado resaltado | Autor, fecha y extracto de la nota con la coincidencia resaltada | Abre la nota completa |
 | Mensajes | Tarjeta con ícono según el tipo de mensaje | Remitente, tipo (audio, foto o texto), fecha y hora, y duración si es audio o miniatura si es foto | Reproduce el audio, amplía la foto o abre el texto |
 | Pequeños logros | Tarjeta con la descripción del logro | Descripción y fecha en que se registró | Abre el check-in que originó el logro, cuando aplica |
+
+<p align="center"><i>Tabla 274. Presentación de los resultados de búsqueda por zona.</i></p>
 
 <br>
 
@@ -6973,10 +7621,13 @@ Todos los productos comparten cuatro criterios: pocas opciones visibles a la vez
 | Producto | Tipo de navegación principal | Elementos de apoyo |
 | --- | --- | --- |
 | Aplicación móvil del adulto mayor | Barra de navegación inferior con cuatro destinos | Botón de ayuda visible en la pantalla de inicio, flecha de retorno en pantallas secundarias, flujos lineales por pasos |
-| Aplicación móvil del familiar a distancia | Barra de navegación inferior con cinco destinos | Acceso al perfil desde la pantalla de inicio, navegación local por sección, enlaces contextuales y notificaciones push con acceso directo |
+| Aplicación móvil del familiar a distancia | Barra de navegación inferior con cinco destinos | Acceso al perfil desde la pantalla de inicio, navegación local por sección, enlaces contextuales y notificaciones push con acceso directo, previstas con la integración de Firebase Cloud Messaging (spike SP01) |
 | Landing page web | Barra de navegación superior fija con anclas a secciones | Selector de idioma, botón "Probar gratis" repetido, menú adaptado a móvil, pie de página |
 
-### Aplicación móvil del adulto mayor.
+<p align="center"><i>Tabla 275. Tipo de navegación principal y elementos de apoyo por producto.</i></p>
+
+**Aplicación móvil del adulto mayor**
+
 La navegación se mantiene lo más simple posible, ya que cada opción adicional es una decisión más para un usuario con baja familiaridad tecnológica. Por eso la aplicación usa una barra de navegación inferior con solo cuatro destinos, flotante y ubicada al alcance del pulgar. La pestaña activa se resalta con una píldora blanca que muestra el ícono y su nombre, mientras que las demás muestran solo el ícono, de modo que el usuario siempre sabe en qué sección está.
 
 <br>
@@ -6984,7 +7635,7 @@ La navegación se mantiene lo más simple posible, ya que cada opción adicional
 <div align="center">
 
 <img src="assets/img/navigation-systems/nav-adultomayor.png" alt="Barra de navegación - Aplicación móvil del adulto mayor" width="350">
-  <br/><i>Imagen 91. Barra de navegación inferior de la aplicación móvil del adulto mayor.</i>
+  <br/><i>Imagen 101. Barra de navegación inferior de la aplicación móvil del adulto mayor.</i>
 
 </div>
 
@@ -6997,6 +7648,8 @@ La navegación se mantiene lo más simple posible, ya que cada opción adicional
 | Familia | Fotos que le enviaron sus familiares, grabación de un audio para su familia, y acceso a su círculo y a su código de invitación | Sentirse cerca de su familia y gestionar quién está vinculado |
 | Cuenta | Datos personales, hora de la pregunta diaria, modo simplificado y cambio de contraseña | Ajustar la aplicación a sus necesidades |
 
+<p align="center"><i>Tabla 276. Destinos de la barra de navegación de la aplicación del adulto mayor.</i></p>
+
 <br>
 
 | Elemento | Descripción |
@@ -7007,9 +7660,12 @@ La navegación se mantiene lo más simple posible, ya que cada opción adicional
 | Modo simplificado | Se activa desde Cuenta y muestra solo lo esencial: cómo está el usuario y el botón de ayuda. |
 | Retorno | Las pantallas secundarias incluyen un botón "Atrás". Al terminar una acción, la aplicación regresa al inicio y muestra una confirmación. |
 
+<p align="center"><i>Tabla 277. Elementos de navegación de la aplicación del adulto mayor.</i></p>
+
 <br>
 
-### Aplicación móvil del familiar a distancia.
+**Aplicación móvil del familiar a distancia**
+
 Esta aplicación concentra más contenido, por lo que emplea una barra de navegación inferior con cinco destinos, con el mismo estilo flotante en verde oscuro de la aplicación del adulto mayor. La pestaña activa se resalta con una píldora blanca que incluye el ícono y la etiqueta, para que el usuario siempre sepa dónde está.
 
 <br>
@@ -7017,7 +7673,7 @@ Esta aplicación concentra más contenido, por lo que emplea una barra de navega
 <div align="center">
 
 <img src="assets/img/navigation-systems/nav-familiar.png" alt="Barra de navegación - Aplicación móvil del familiar a distancia" width="350">
-  <br/><i>Imagen 92. Barra de navegación inferior de la aplicación móvil del familiar a distancia.</i>
+  <br/><i>Imagen 102. Barra de navegación inferior de la aplicación móvil del familiar a distancia.</i>
 
 </div>
 
@@ -7030,6 +7686,8 @@ Esta aplicación concentra más contenido, por lo que emplea una barra de navega
 | Alertas | Alertas de emergencia y de inactividad, con su estado de atención | Responder con rapidez ante una situación de riesgo |
 | Círculo | Integrantes del círculo familiar, turnos de atención, notas compartidas y la opción de quitar el vínculo | Coordinarse con los demás familiares |
 | Mensajes | Audios que graba el adulto mayor y envío de fotos | Mantener el vínculo afectivo con el adulto mayor |
+
+<p align="center"><i>Tabla 278. Destinos de la barra de navegación de la aplicación del familiar a distancia.</i></p>
 
 <br>
 
@@ -7045,6 +7703,8 @@ Dentro de cada destino, la navegación local se resuelve con filtros o bloques v
 | Accesos rápidos en Inicio | Historial, Alertas o Mensajes | Toque sobre el acceso rápido |
 | Lista de alertas | Detalle de la alerta con su seguimiento | Toque sobre la alerta |
 | Notificación push | Detalle de la alerta correspondiente | Toque sobre la notificación, que abre directamente la pantalla destino |
+
+<p align="center"><i>Tabla 279. Navegación local y contextual de la aplicación del familiar a distancia.</i></p>
 
 <br>
 
@@ -7064,12 +7724,14 @@ La landing page tiene un propósito de conversión: que el visitante comprenda l
 | Pie de página | Reúne el contacto, los términos de uso y la política de privacidad, y repite los enlaces principales. |
 | Regreso al inicio | Un botón flotante permite volver al inicio de la página tras recorrer varias secciones. |
 
+<p align="center"><i>Tabla 280. Elementos de navegación de la landing page web.</i></p>
+
 <br>
 
 <div align="center">
 
 ![Barra de navegación - Landing page](assets/img/navigation-systems/nav-landingpage.png)
-  <br/><i>Imagen 93. Barra de navegación superior de la landing page.</i>
+  <br/><i>Imagen 103. Barra de navegación superior de la landing page.</i>
 
 </div>
 
@@ -7092,6 +7754,8 @@ Las técnicas anteriores se combinan para que cada usuario llegue a su meta en l
 | Familiar a distancia | Escuchar un audio del adulto mayor | Mensajes → Audio → Reproducir |
 | Visitante | Probar la aplicación | Landing page → Botón "Probar gratis" → Planes → Descarga en la tienda de aplicaciones |
 
+<p align="center"><i>Tabla 281. Recorridos principales de cada usuario.</i></p>
+
 <br>
 
 ### 3.1.3. Landing Page UI Design
@@ -7113,6 +7777,8 @@ El wireframe define la estructura y la jerarquía de contenido de la landing pag
 | 8 | Llamado final a la descarga | Cerrar con una invitación a actuar | Mensaje de cierre y botones de las tiendas de aplicaciones |
 | 9 | Footer | Reunir información legal y de contacto | Contacto, términos de uso y política de privacidad |
 
+<p align="center"><i>Tabla 282. Secciones del wireframe de la landing page.</i></p>
+
 <br>
 
 En la versión de escritorio, las secciones de Cómo funciona, Funciones y Planes se organizan en columnas, y la portada coloca el texto junto a la vista previa de la aplicación. En la versión móvil, las columnas pasan a una sola, la barra superior se compacta (logotipo, selector de idioma y botón "Probar gratis", con los enlaces de sección en una fila desplazable) y los botones se amplían para facilitar el toque.
@@ -7124,9 +7790,12 @@ En la versión de escritorio, las secciones de Cómo funciona, Funciones y Plane
 
 *Elaboración propia*
 
-![Landing Page Wireframe Desktop](assets/img/ux-design/landing-page/web-wireframe.png)
+<img src="assets/img/ux-design/landing-page/web-wireframe/web-wireframe-01.png" width="700" alt="Landing Page Wireframe Desktop (1/4)"><br>
+<img src="assets/img/ux-design/landing-page/web-wireframe/web-wireframe-02.png" width="700" alt="Landing Page Wireframe Desktop (2/4)"><br>
+<img src="assets/img/ux-design/landing-page/web-wireframe/web-wireframe-03.png" width="700" alt="Landing Page Wireframe Desktop (3/4)"><br>
+<img src="assets/img/ux-design/landing-page/web-wireframe/web-wireframe-04.png" width="700" alt="Landing Page Wireframe Desktop (4/4)">
 
-<br/><i>Imagen 94. Wireframe de la landing page en versión de escritorio.</i>
+<br/><i>Imagen 104. Wireframe de la landing page en versión de escritorio.</i>
 
 <br>
 
@@ -7134,9 +7803,10 @@ En la versión de escritorio, las secciones de Cómo funciona, Funciones y Plane
 
 *Elaboración propia*
 
-![Landing Page Wireframe Mobile](assets/img/ux-design/landing-page/mobile-wireframe.png)
+<img src="assets/img/ux-design/landing-page/mobile-wireframe/mobile-wireframe-01.png" width="220" alt="Landing Page Wireframe Mobile (1/6)"> <img src="assets/img/ux-design/landing-page/mobile-wireframe/mobile-wireframe-02.png" width="220" alt="Landing Page Wireframe Mobile (2/6)"> <img src="assets/img/ux-design/landing-page/mobile-wireframe/mobile-wireframe-03.png" width="220" alt="Landing Page Wireframe Mobile (3/6)"><br>
+<img src="assets/img/ux-design/landing-page/mobile-wireframe/mobile-wireframe-04.png" width="220" alt="Landing Page Wireframe Mobile (4/6)"> <img src="assets/img/ux-design/landing-page/mobile-wireframe/mobile-wireframe-05.png" width="220" alt="Landing Page Wireframe Mobile (5/6)"> <img src="assets/img/ux-design/landing-page/mobile-wireframe/mobile-wireframe-06.png" width="220" alt="Landing Page Wireframe Mobile (6/6)">
 
-<br/><i>Imagen 95. Wireframe de la landing page en versión móvil.</i>
+<br/><i>Imagen 105. Wireframe de la landing page en versión móvil.</i>
 
 </div>
 
@@ -7158,6 +7828,8 @@ Los elementos clave del mock-up son:
 | Planes | El plan Básico se muestra en un fondo claro y el plan de suscripción en un fondo de color de acento, para guiar la mirada hacia la opción de pago. |
 | Selector de idioma | El control ES / EN resalta el idioma activo con un subrayado de color. |
 
+<p align="center"><i>Tabla 283. Decisiones de diseño del mock-up de la landing page.</i></p>
+
 <br>
 
 La landing page publicada puede consultarse en [sereniawebsite.netlify.app](https://sereniawebsite.netlify.app/).
@@ -7169,9 +7841,12 @@ La landing page publicada puede consultarse en [sereniawebsite.netlify.app](http
 
 *Elaboración propia en Figma*
 
-![Landing Page Mock-up Desktop](assets/img/ux-design/landing-page/web-mockup.png)
+<img src="assets/img/ux-design/landing-page/web-mockup/web-mockup-01.png" width="700" alt="Landing Page Mock-up Desktop (1/4)"><br>
+<img src="assets/img/ux-design/landing-page/web-mockup/web-mockup-02.png" width="700" alt="Landing Page Mock-up Desktop (2/4)"><br>
+<img src="assets/img/ux-design/landing-page/web-mockup/web-mockup-03.png" width="700" alt="Landing Page Mock-up Desktop (3/4)"><br>
+<img src="assets/img/ux-design/landing-page/web-mockup/web-mockup-04.png" width="700" alt="Landing Page Mock-up Desktop (4/4)">
 
-<br/><i>Imagen 96. Mock-up de la landing page en versión de escritorio.</i>
+<br/><i>Imagen 106. Mock-up de la landing page en versión de escritorio.</i>
 
 <br>
 
@@ -7179,9 +7854,10 @@ La landing page publicada puede consultarse en [sereniawebsite.netlify.app](http
 
 *Elaboración propia en Figma*
 
-![Landing Page Mock-up Mobile](assets/img/ux-design/landing-page/mobile-mockup.png)
+<img src="assets/img/ux-design/landing-page/mobile-mockup/mobile-mockup-01.png" width="220" alt="Landing Page Mock-up Mobile (1/6)"> <img src="assets/img/ux-design/landing-page/mobile-mockup/mobile-mockup-02.png" width="220" alt="Landing Page Mock-up Mobile (2/6)"> <img src="assets/img/ux-design/landing-page/mobile-mockup/mobile-mockup-03.png" width="220" alt="Landing Page Mock-up Mobile (3/6)"><br>
+<img src="assets/img/ux-design/landing-page/mobile-mockup/mobile-mockup-04.png" width="220" alt="Landing Page Mock-up Mobile (4/6)"> <img src="assets/img/ux-design/landing-page/mobile-mockup/mobile-mockup-05.png" width="220" alt="Landing Page Mock-up Mobile (5/6)"> <img src="assets/img/ux-design/landing-page/mobile-mockup/mobile-mockup-06.png" width="220" alt="Landing Page Mock-up Mobile (6/6)">
 
-<br/><i>Imagen 97. Mock-up de la landing page en versión móvil.</i>
+<br/><i>Imagen 107. Mock-up de la landing page en versión móvil.</i>
 
 </div>
 
@@ -7201,288 +7877,42 @@ Cada wireframe corresponde a una pantalla del prototipo y conserva sus mismos el
 
 <br>
 
-## Flujo del adulto mayor
+**Flujo del adulto mayor**
 
 El recorrido del adulto mayor comienza con la bienvenida, la creación de la cuenta y el inicio de sesión. Luego accede a su aplicación, organizada en cuatro secciones: Inicio, Recordar, Familia y Cuenta. Desde el inicio responde su check-in diario con un toque, puede omitirlo si prefiere no responder y dispone del botón "Ayuda" para avisar a su familia. En las demás secciones gestiona sus recordatorios, comparte fotos y audios con su familia, consulta su círculo y su código de invitación, y administra su cuenta.
 
 <br>
 
-<div align="center">
+<p align="center">
+<img src="assets/img/ux-design/mobile-app/wireframes/1.png" width="220" alt="Mobile Wireframe"> <img src="assets/img/ux-design/mobile-app/wireframes/2.png" width="220" alt="Mobile Wireframe"> <img src="assets/img/ux-design/mobile-app/wireframes/3.png" width="220" alt="Mobile Wireframe"><br>
+<img src="assets/img/ux-design/mobile-app/wireframes/inicio-sesion.png" width="220" alt="Mobile Wireframe"> <img src="assets/img/ux-design/mobile-app/wireframes/4.png" width="220" alt="Mobile Wireframe"> <img src="assets/img/ux-design/mobile-app/wireframes/5.png" width="220" alt="Mobile Wireframe"><br>
+<img src="assets/img/ux-design/mobile-app/wireframes/6.png" width="220" alt="Mobile Wireframe"> <img src="assets/img/ux-design/mobile-app/wireframes/7.png" width="220" alt="Mobile Wireframe"> <img src="assets/img/ux-design/mobile-app/wireframes/8.png" width="220" alt="Mobile Wireframe"><br>
+<img src="assets/img/ux-design/mobile-app/wireframes/9.png" width="220" alt="Mobile Wireframe"> <img src="assets/img/ux-design/mobile-app/wireframes/10.png" width="220" alt="Mobile Wireframe"> <img src="assets/img/ux-design/mobile-app/wireframes/11.png" width="220" alt="Mobile Wireframe"><br>
+<img src="assets/img/ux-design/mobile-app/wireframes/12.png" width="220" alt="Mobile Wireframe"> <img src="assets/img/ux-design/mobile-app/wireframes/13.png" width="220" alt="Mobile Wireframe"> <img src="assets/img/ux-design/mobile-app/wireframes/14.png" width="220" alt="Mobile Wireframe"><br>
+<img src="assets/img/ux-design/mobile-app/wireframes/15.png" width="220" alt="Mobile Wireframe"> <img src="assets/img/ux-design/mobile-app/wireframes/16.png" width="220" alt="Mobile Wireframe"> <img src="assets/img/ux-design/mobile-app/wireframes/17.png" width="220" alt="Mobile Wireframe">
+</p>
 
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/1.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/2.png)
-
-</div>
+<p align="center"><i>Imagen 108. Wireframes del flujo del adulto mayor en la aplicación móvil.</i></p>
 
 <br>
 
-<div align="center">
 
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/3.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/inicio-sesion.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/4.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/5.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/6.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/7.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/8.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/9.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/10.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/11.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/12.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/13.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/14.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/15.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/16.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/17.png)
-
-</div>
-
-<br>
-
-
-## Flujo del familiar
+**Flujo del familiar**
 
 El recorrido del familiar comienza con la misma bienvenida, creación de cuenta e inicio de sesión. Luego accede a su aplicación, organizada en cinco secciones: Inicio, Historial, Alertas, Círculo y Mensajes. En el inicio ve cómo amaneció su adulto mayor y accede al detalle de su check-in; en Historial revisa los registros anteriores y en Alertas atiende las emergencias y las inactividades. En Círculo gestiona a los familiares vinculados, los turnos de atención y las notas compartidas, y en Mensajes reproduce los audios y envía fotos.
 
 <br>
 
-<div align="center">
+<p align="center">
+<img src="assets/img/ux-design/mobile-app/wireframes/1.png" width="220" alt="Mobile Wireframe"> <img src="assets/img/ux-design/mobile-app/wireframes/2.png" width="220" alt="Mobile Wireframe"> <img src="assets/img/ux-design/mobile-app/wireframes/3.png" width="220" alt="Mobile Wireframe"><br>
+<img src="assets/img/ux-design/mobile-app/wireframes/inicio-sesion.png" width="220" alt="Mobile Wireframe"> <img src="assets/img/ux-design/mobile-app/wireframes/18.png" width="220" alt="Mobile Wireframe"> <img src="assets/img/ux-design/mobile-app/wireframes/19.png" width="220" alt="Mobile Wireframe"><br>
+<img src="assets/img/ux-design/mobile-app/wireframes/20.png" width="220" alt="Mobile Wireframe"> <img src="assets/img/ux-design/mobile-app/wireframes/21.png" width="220" alt="Mobile Wireframe"> <img src="assets/img/ux-design/mobile-app/wireframes/22.png" width="220" alt="Mobile Wireframe"><br>
+<img src="assets/img/ux-design/mobile-app/wireframes/23.png" width="220" alt="Mobile Wireframe"> <img src="assets/img/ux-design/mobile-app/wireframes/24.png" width="220" alt="Mobile Wireframe"> <img src="assets/img/ux-design/mobile-app/wireframes/25.png" width="220" alt="Mobile Wireframe"><br>
+<img src="assets/img/ux-design/mobile-app/wireframes/26.png" width="220" alt="Mobile Wireframe"> <img src="assets/img/ux-design/mobile-app/wireframes/27.png" width="220" alt="Mobile Wireframe"> <img src="assets/img/ux-design/mobile-app/wireframes/28.png" width="220" alt="Mobile Wireframe"><br>
+<img src="assets/img/ux-design/mobile-app/wireframes/29.png" width="220" alt="Mobile Wireframe">
+</p>
 
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/1.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/2.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/3.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/inicio-sesion.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/18.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/19.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/20.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/21.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/22.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/23.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/24.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/25.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/26.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/27.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/28.png)
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Mobile Wireframe](assets/img/ux-design/mobile-app/wireframes/29.png)
-
-</div>
+<p align="center"><i>Imagen 109. Wireframes del flujo del familiar a distancia en la aplicación móvil.</i></p>
 
 <br>
 
@@ -7498,12 +7928,12 @@ Antes de dibujarlos se definieron los pasos típicos de cada objetivo como una s
 
 **Wireflow 1. Registro y vinculación con la familia (Segmento 1)**
 
-**User goal:** como adulto mayor que vive solo (user persona del primer segmento, sección 2.3.1), quiero registrarme y crear mi círculo familiar para obtener el código de invitación que compartiré con mis familiares (historias US01, US05 y US40). El flujo se muestra en la Imagen 98.
+**User goal:** como adulto mayor que vive solo (user persona del primer segmento, sección 2.3.1), quiero registrarme y crear mi círculo familiar para obtener el código de invitación que compartiré con mis familiares (historias US01, US05 y US40). El flujo se muestra en la Imagen 110.
 
 <div align="center">
 
 ![Wireflow 1 - Registro y vinculación con la familia](assets/img/ux-design/mobile-app/flows/wireflow-1-registro-adulto.png)
-  <br/><i>Imagen 98. Wireflow 1. Registro y vinculación con la familia (Segmento 1).</i>
+  <br/><i>Imagen 110. Wireflow 1. Registro y vinculación con la familia (Segmento 1).</i>
 </div>
 
 El flujo comienza en la pantalla de bienvenida: el adulto mayor toca "Empezar" y, en "¿Quién eres?", elige "Soy adulto mayor". Luego crea su cuenta con su nombre, su correo o celular y una contraseña. La decisión del flujo es si los datos de la cuenta son válidos. Después elige la hora a la que quiere recibir la pregunta del día, crea su círculo familiar y obtiene su código de invitación, que podrá copiar y compartir.
@@ -7513,12 +7943,12 @@ El flujo comienza en la pantalla de bienvenida: el adulto mayor toca "Empezar" y
 
 **Wireflow 2. Check-in diario (Segmento 1)**
 
-**User goal:** como adulto mayor que vive solo, quiero contar en un toque cómo amaneció, o dejar pasar el día sin responder si no lo deseo (historias US03 y US07). El flujo se muestra en la Imagen 99.
+**User goal:** como adulto mayor que vive solo, quiero contar en un toque cómo amaneció, o dejar pasar el día sin responder si no lo deseo (historias US03 y US07). El flujo se muestra en la Imagen 111.
 
 <div align="center">
 
 ![Wireflow 2 - Check-in diario](assets/img/ux-design/mobile-app/flows/wireflow-2-checkin.png)
-  <br/><i>Imagen 99. Wireflow 2. Check-in diario (Segmento 1).</i>
+  <br/><i>Imagen 111. Wireflow 2. Check-in diario (Segmento 1).</i>
 </div>
 
 El flujo comienza en la pantalla de inicio de la aplicación del adulto mayor, donde una notificación del horario configurado le pregunta "¿Cómo amaneciste hoy?" y le ofrece tres opciones: "Muy bien", "Más o menos" y "No tan bien". El único punto de decisión es si el usuario responde ese día.
@@ -7528,12 +7958,12 @@ El flujo comienza en la pantalla de inicio de la aplicación del adulto mayor, d
 
 **Wireflow 3. Pedir ayuda (Segmento 1)**
 
-**User goal:** como adulto mayor que vive solo, quiero pedir ayuda de inmediato y que mi familia lo sepa, sin tener que buscar a quién llamar (historias US13 y US14). El flujo cruza las dos aplicaciones: empieza en la del adulto mayor y termina en la del familiar a distancia (Imagen 100).
+**User goal:** como adulto mayor que vive solo, quiero pedir ayuda de inmediato y que mi familia lo sepa, sin tener que buscar a quién llamar (historias US13 y US14). El flujo cruza las dos aplicaciones: empieza en la del adulto mayor y termina en la del familiar a distancia (Imagen 112).
 
 <div align="center">
 
 ![Wireflow 3 - Pedir ayuda](assets/img/ux-design/mobile-app/flows/wireflow-3-ayuda.png)
-  <br/><i>Imagen 100. Wireflow 3. Pedir ayuda (Segmento 1).</i>
+  <br/><i>Imagen 112. Wireflow 3. Pedir ayuda (Segmento 1).</i>
 </div>
 
 El botón "Ayuda" está disponible en la pantalla de inicio del adulto mayor. Al tocarlo, la aplicación muestra una pantalla de confirmación ("Ya avisamos a tu familia") y el sistema despacha la alerta. La decisión del flujo es si el círculo del adulto mayor tiene familiares vinculados.
@@ -7545,12 +7975,12 @@ El botón "Ayuda" está disponible en la pantalla de inicio del adulto mayor. Al
 
 **Wireflow 4. Registro y vinculación con el adulto mayor (Segmento 2)**
 
-**User goal:** como familiar a distancia (user persona del segundo segmento, sección 2.3.1), quiero vincular mi cuenta con la de mi adulto mayor mediante un código de invitación, para ver cómo amaneció (historias US02 y US40). El flujo se muestra en la Imagen 101.
+**User goal:** como familiar a distancia (user persona del segundo segmento, sección 2.3.1), quiero vincular mi cuenta con la de mi adulto mayor mediante un código de invitación, para ver cómo amaneció (historias US02 y US40). El flujo se muestra en la Imagen 113.
 
 <div align="center">
 
 ![Wireflow 4 - Registro y vinculación con el adulto mayor](assets/img/ux-design/mobile-app/flows/wireflow-4-registro-familiar.png)
-  <br/><i>Imagen 101. Wireflow 4. Registro y vinculación con el adulto mayor (Segmento 2).</i>
+  <br/><i>Imagen 113. Wireflow 4. Registro y vinculación con el adulto mayor (Segmento 2).</i>
 </div>
 
 El familiar abre Serenia, toca "Empezar", elige "Soy familiar" y crea su cuenta con su nombre, su correo o celular y una contraseña. Luego escribe en el teclado numérico el código de cuatro números que el adulto mayor generó en su propia aplicación y toca "Vincularme". La decisión del flujo es si el código es válido y vigente.
@@ -7560,12 +7990,12 @@ El familiar abre Serenia, toca "Empezar", elige "Soy familiar" y crea su cuenta 
 
 **Wireflow 5. Seguimiento del bienestar (Segmento 2)**
 
-**User goal:** como familiar a distancia (user persona del segundo segmento, sección 2.3.1), quiero saber cómo está mi adulto mayor día a día, sin tener que llamarlo (historias US15, US17, US18 y US19). El flujo se muestra en la Imagen 102.
+**User goal:** como familiar a distancia (user persona del segundo segmento, sección 2.3.1), quiero saber cómo está mi adulto mayor día a día, sin tener que llamarlo (historias US15, US17, US18 y US19). El flujo se muestra en la Imagen 114.
 
 <div align="center">
 
 ![Wireflow 5 - Seguimiento del bienestar](assets/img/ux-design/mobile-app/flows/wireflow-5-seguimiento-bienestar.png)
-  <br/><i>Imagen 102. Wireflow 5. Seguimiento del bienestar (Segmento 2).</i>
+  <br/><i>Imagen 114. Wireflow 5. Seguimiento del bienestar (Segmento 2).</i>
 </div>
 
 El flujo comienza en la pantalla de inicio de la aplicación del familiar, donde ve el estado del check-in de hoy. Al desplazarse por el inicio encuentra las "Pequeñas victorias" de la semana y, cuando el adulto mayor lleva varios días seguidos con poco ánimo, la sugerencia de bienestar. Luego entra a Historial, donde revisa los registros anteriores. La decisión del flujo es si abre el detalle de un día.
@@ -7575,12 +8005,12 @@ El flujo comienza en la pantalla de inicio de la aplicación del familiar, donde
 
 **Wireflow 6. Atender una alerta (Segmento 2)**
 
-**User goal:** como familiar a distancia, quiero atender las alertas de mi adulto mayor y saber cuáles siguen pendientes (historias US14, US38 y US39). El flujo se muestra en la Imagen 103.
+**User goal:** como familiar a distancia, quiero atender las alertas de mi adulto mayor y saber cuáles siguen pendientes (historias US14, US38 y US39). El flujo se muestra en la Imagen 115.
 
 <div align="center">
 
 ![Wireflow 6 - Atender una alerta](assets/img/ux-design/mobile-app/flows/wireflow-6-atender-alerta.png)
-  <br/><i>Imagen 103. Wireflow 6. Atender una alerta (Segmento 2).</i>
+  <br/><i>Imagen 115. Wireflow 6. Atender una alerta (Segmento 2).</i>
 </div>
 
 El flujo comienza en el inicio del familiar, donde el ícono de Alertas muestra una insignia con las alertas pendientes. Al tocarlo, el familiar entra a Alertas y ve la lista con los dos tipos de alerta ("Emergencia" e "Inactividad"), cada una con su estado de atención ("Pendiente" o "Resuelta"). La decisión del flujo es si atiende una alerta pendiente.
@@ -7594,18 +8024,18 @@ Los mock-ups de Serenia traducen los requisitos funcionales del proyecto en pant
 
 <br>
 
-### Lineamientos de diseño
+**Lineamientos de diseño**
 
 Se usó la identidad visual de Serenia, con una paleta cálida basada en verde azulado, fondos crema y acentos suaves. En la aplicación implementada todo el texto usa la familia tipográfica Nunito, con tamaños grandes para facilitar la lectura. Cada aplicación incluye un menú inferior con sus secciones, donde la sección activa se resalta. La interfaz del adulto mayor prioriza textos grandes, botones amplios y una acción principal por pantalla. La del familiar prioriza un resumen rápido del estado de su ser querido, con el detalle a un toque.
 
 
-### Decisiones de producto reflejadas
+**Decisiones de producto reflejadas**
 
 El acceso es solo con correo y contraseña. La vinculación se hace con un código que genera el adulto mayor y que el familiar ingresa en su aplicación. No hay planes ni precios, ni llamadas desde la aplicación, y la aplicación del adulto mayor no incluye audios que lean textos en voz alta. El único audio es el mensaje que el adulto mayor graba para su familia.
 
 <br>
 
-## Flujo del adulto mayor
+**Flujo del adulto mayor**
 
 El recorrido del adulto mayor comienza con la bienvenida, el ingreso a la cuenta y la creación de la cuenta. Luego accede a su aplicación, organizada en cuatro secciones: Inicio, Recordar, Familia y Cuenta. Desde el inicio responde su check-in diario con un toque, puede omitirlo si prefiere no responder, y dispone del botón "Pedir ayuda", que debe mantener presionado hasta completar una cuenta regresiva para avisar a su familia en una emergencia; si lo suelta antes, no se envía nada. En las demás secciones gestiona sus recordatorios, comparte fotos y audios con su familia, consulta su círculo y su código de invitación, y administra su cuenta.
 
@@ -7621,20 +8051,22 @@ La persona llega a la bienvenida y puede iniciar sesión o crear su cuenta. Si c
 
 <table align="center">
 <tr>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/01-registro-bienvenida.png" width="170" alt="Bienvenida"><br><sub>Bienvenida</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/02-registro-ingreso.png" width="170" alt="Iniciar sesión"><br><sub>Iniciar sesión</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/03-registro-ingreso-error.png" width="170" alt="Error al iniciar sesión"><br><sub>Error al iniciar sesión</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/04-registro-rol.png" width="170" alt="Elección de rol"><br><sub>Elección de rol</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/01-registro-bienvenida.png" width="220" alt="Bienvenida"><br><sub>Bienvenida</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/02-registro-ingreso.png" width="220" alt="Iniciar sesión"><br><sub>Iniciar sesión</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/03-registro-ingreso-error.png" width="220" alt="Error al iniciar sesión"><br><sub>Error al iniciar sesión</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/05-registro-crear-cuenta.png" width="170" alt="Crear cuenta, paso 1 de 3"><br><sub>Crear cuenta, paso 1 de 3</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/06-registro-crear-cuenta-error.png" width="170" alt="Errores al crear la cuenta"><br><sub>Errores al crear la cuenta</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/07-registro-hora-pregunta.png" width="170" alt="Hora de la pregunta, paso 2 de 3"><br><sub>Hora de la pregunta, paso 2 de 3</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/08-registro-codigo-invitacion.png" width="170" alt="Código de invitación, paso 3 de 3"><br><sub>Código de invitación, paso 3 de 3</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/04-registro-rol.png" width="220" alt="Elección de rol"><br><sub>Elección de rol</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/05-registro-crear-cuenta.png" width="220" alt="Crear cuenta, paso 1 de 3"><br><sub>Crear cuenta, paso 1 de 3</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/06-registro-crear-cuenta-error.png" width="220" alt="Errores al crear la cuenta"><br><sub>Errores al crear la cuenta</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/07-registro-hora-pregunta.png" width="220" alt="Hora de la pregunta, paso 2 de 3"><br><sub>Hora de la pregunta, paso 2 de 3</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/08-registro-codigo-invitacion.png" width="220" alt="Código de invitación, paso 3 de 3"><br><sub>Código de invitación, paso 3 de 3</sub></td>
 </tr>
 </table>
 
-<p align="center"><i>Imagen 104. Pantallas de registro e ingreso de la aplicación del adulto mayor.</i></p>
+<p align="center"><i>Imagen 116. Pantallas de registro e ingreso de la aplicación del adulto mayor.</i></p>
 
 <br>
 
@@ -7655,7 +8087,7 @@ El inicio saluda por su nombre y le pregunta cómo amaneció con tres opciones d
 </tr>
 </table>
 
-<p align="center"><i>Imagen 105. Pantallas de inicio y check-in diario de la aplicación del adulto mayor.</i></p>
+<p align="center"><i>Imagen 117. Pantallas de inicio y check-in diario de la aplicación del adulto mayor.</i></p>
 
 <br>
 
@@ -7670,7 +8102,7 @@ El botón "Pedir ayuda" está siempre a la vista en el inicio. Debe mantenerse p
 </tr>
 </table>
 
-<p align="center"><i>Imagen 106. Pantallas del botón de ayuda de la aplicación del adulto mayor.</i></p>
+<p align="center"><i>Imagen 118. Pantallas del botón de ayuda de la aplicación del adulto mayor.</i></p>
 
 <br>
 
@@ -7680,20 +8112,22 @@ En Recordar gestiona sus recordatorios. Puede crear uno nuevo con su texto, día
 
 <table align="center">
 <tr>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/17-recordar-lista.png" width="170" alt="Lista de recordatorios"><br><sub>Lista de recordatorios</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/18-recordar-vacio.png" width="170" alt="Sin recordatorios"><br><sub>Sin recordatorios</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/19-recordar-nuevo.png" width="170" alt="Nuevo recordatorio"><br><sub>Nuevo recordatorio</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/20-recordar-nuevo-error.png" width="170" alt="Errores de validación"><br><sub>Errores de validación</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/17-recordar-lista.png" width="220" alt="Lista de recordatorios"><br><sub>Lista de recordatorios</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/18-recordar-vacio.png" width="220" alt="Sin recordatorios"><br><sub>Sin recordatorios</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/19-recordar-nuevo.png" width="220" alt="Nuevo recordatorio"><br><sub>Nuevo recordatorio</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/21-recordar-nuevo-dia.png" width="170" alt="Elegir el día"><br><sub>Elegir el día</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/22-recordar-nuevo-hora.png" width="170" alt="Elegir la hora"><br><sub>Elegir la hora</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/23-recordar-hecho.png" width="170" alt="Recordatorio hecho"><br><sub>Recordatorio hecho</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/24-recordar-cancelar.png" width="170" alt="Confirmar que ya no lo necesita"><br><sub>Confirmar que ya no lo necesita</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/20-recordar-nuevo-error.png" width="220" alt="Errores de validación"><br><sub>Errores de validación</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/21-recordar-nuevo-dia.png" width="220" alt="Elegir el día"><br><sub>Elegir el día</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/22-recordar-nuevo-hora.png" width="220" alt="Elegir la hora"><br><sub>Elegir la hora</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/23-recordar-hecho.png" width="220" alt="Recordatorio hecho"><br><sub>Recordatorio hecho</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/24-recordar-cancelar.png" width="220" alt="Confirmar que ya no lo necesita"><br><sub>Confirmar que ya no lo necesita</sub></td>
 </tr>
 </table>
 
-<p align="center"><i>Imagen 107. Pantallas de recordatorios de la aplicación del adulto mayor.</i></p>
+<p align="center"><i>Imagen 119. Pantallas de recordatorios de la aplicación del adulto mayor.</i></p>
 
 <br>
 
@@ -7719,7 +8153,7 @@ En Familia ve a las personas que lo acompañan y su código de invitación, que 
 </tr>
 </table>
 
-<p align="center"><i>Imagen 108. Pantallas de la sección Familia de la aplicación del adulto mayor.</i></p>
+<p align="center"><i>Imagen 120. Pantallas de la sección Familia de la aplicación del adulto mayor.</i></p>
 
 <br>
 
@@ -7729,24 +8163,26 @@ En Cuenta cambia la hora de su pregunta del día, activa el modo simplificado o 
 
 <table align="center">
 <tr>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/34-cuenta-inicio.png" width="170" alt="Mi cuenta"><br><sub>Mi cuenta</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/35-cuenta-hora-error.png" width="170" alt="Error en la hora"><br><sub>Error en la hora</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/36-cuenta-cerrar-sesion.png" width="170" alt="Cerrar sesión"><br><sub>Cerrar sesión</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/37-cuenta-mis-datos.png" width="170" alt="Mis datos"><br><sub>Mis datos</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/34-cuenta-inicio.png" width="220" alt="Mi cuenta"><br><sub>Mi cuenta</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/35-cuenta-hora-error.png" width="220" alt="Error en la hora"><br><sub>Error en la hora</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/36-cuenta-cerrar-sesion.png" width="220" alt="Cerrar sesión"><br><sub>Cerrar sesión</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/38-cuenta-mis-datos-error.png" width="170" alt="Errores en mis datos"><br><sub>Errores en mis datos</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/39-cuenta-clave.png" width="170" alt="Cambiar contraseña"><br><sub>Cambiar contraseña</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/40-cuenta-clave-error.png" width="170" alt="Error en la contraseña actual"><br><sub>Error en la contraseña actual</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/41-cuenta-clave-ok.png" width="170" alt="Contraseña cambiada"><br><sub>Contraseña cambiada</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/37-cuenta-mis-datos.png" width="220" alt="Mis datos"><br><sub>Mis datos</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/38-cuenta-mis-datos-error.png" width="220" alt="Errores en mis datos"><br><sub>Errores en mis datos</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/39-cuenta-clave.png" width="220" alt="Cambiar contraseña"><br><sub>Cambiar contraseña</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/40-cuenta-clave-error.png" width="220" alt="Error en la contraseña actual"><br><sub>Error en la contraseña actual</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/adulto-mayor/41-cuenta-clave-ok.png" width="220" alt="Contraseña cambiada"><br><sub>Contraseña cambiada</sub></td>
 </tr>
 </table>
 
-<p align="center"><i>Imagen 109. Pantallas de la sección Cuenta de la aplicación del adulto mayor.</i></p>
+<p align="center"><i>Imagen 121. Pantallas de la sección Cuenta de la aplicación del adulto mayor.</i></p>
 
 <br>
 
-## Flujo del familiar
+**Flujo del familiar**
 
 El recorrido del familiar comienza con la bienvenida, el ingreso o la creación de la cuenta y la vinculación con el adulto mayor mediante su código de invitación. Luego accede a su aplicación, organizada en cinco secciones: Inicio, Alertas, Círculo, Mensajes y Cuenta. En Inicio ve cómo amaneció su adulto mayor, el turno de atención del día y las pequeñas victorias de la semana, y desde allí abre el Historial. En Alertas atiende las emergencias y las inactividades. En Círculo gestiona a los familiares vinculados, los turnos de atención y las notas compartidas. En Mensajes escucha los audios y envía fotos, y en Cuenta edita sus datos, cambia su contraseña y cierra sesión.
 
@@ -7762,24 +8198,26 @@ El familiar llega a la bienvenida y puede iniciar sesión o crear su cuenta. Al 
 
 <table align="center">
 <tr>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamAuthBienvenida.png" width="170" alt="Bienvenida"><br><sub>Bienvenida</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamAuthRol.png" width="170" alt="Elección de rol"><br><sub>Elección de rol</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamAuthLogin.png" width="170" alt="Iniciar sesión"><br><sub>Iniciar sesión</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamAuthLoginError.png" width="170" alt="Error al iniciar sesión"><br><sub>Error al iniciar sesión</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamAuthBienvenida.png" width="220" alt="Bienvenida"><br><sub>Bienvenida</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamAuthRol.png" width="220" alt="Elección de rol"><br><sub>Elección de rol</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamAuthLogin.png" width="220" alt="Iniciar sesión"><br><sub>Iniciar sesión</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamRegistro.png" width="170" alt="Crear cuenta, paso 1 de 3"><br><sub>Crear cuenta, paso 1 de 3</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamRegistroError.png" width="170" alt="Errores al crear la cuenta"><br><sub>Errores al crear la cuenta</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamCodigo.png" width="170" alt="Código de invitación, paso 2 de 3"><br><sub>Código de invitación, paso 2 de 3</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamCodigoError.png" width="170" alt="Código no válido"><br><sub>Código no válido</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamAuthLoginError.png" width="220" alt="Error al iniciar sesión"><br><sub>Error al iniciar sesión</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamRegistro.png" width="220" alt="Crear cuenta, paso 1 de 3"><br><sub>Crear cuenta, paso 1 de 3</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamRegistroError.png" width="220" alt="Errores al crear la cuenta"><br><sub>Errores al crear la cuenta</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamParentesco.png" width="170" alt="Parentesco, paso 3 de 3"><br><sub>Parentesco, paso 3 de 3</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamConectados.png" width="170" alt="Cuentas conectadas"><br><sub>Cuentas conectadas</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamCodigo.png" width="220" alt="Código de invitación, paso 2 de 3"><br><sub>Código de invitación, paso 2 de 3</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamCodigoError.png" width="220" alt="Código no válido"><br><sub>Código no válido</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamParentesco.png" width="220" alt="Parentesco, paso 3 de 3"><br><sub>Parentesco, paso 3 de 3</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamConectados.png" width="220" alt="Cuentas conectadas"><br><sub>Cuentas conectadas</sub></td>
 </tr>
 </table>
 
-<p align="center"><i>Imagen 110. Pantallas de registro, ingreso y vinculación de la aplicación del familiar.</i></p>
+<p align="center"><i>Imagen 122. Pantallas de registro, ingreso y vinculación de la aplicación del familiar.</i></p>
 
 <br>
 
@@ -7800,7 +8238,7 @@ En Inicio el familiar ve cómo amaneció su adulto mayor: la respuesta del check
 </tr>
 </table>
 
-<p align="center"><i>Imagen 111. Pantallas de inicio y seguimiento diario de la aplicación del familiar.</i></p>
+<p align="center"><i>Imagen 123. Pantallas de inicio y seguimiento diario de la aplicación del familiar.</i></p>
 
 <br>
 
@@ -7816,7 +8254,7 @@ Desde "Ver historial" el familiar revisa los registros de la semana actual y de 
 </tr>
 </table>
 
-<p align="center"><i>Imagen 112. Pantallas del historial de la aplicación del familiar.</i></p>
+<p align="center"><i>Imagen 124. Pantallas del historial de la aplicación del familiar.</i></p>
 
 <br>
 
@@ -7836,7 +8274,7 @@ En Alertas el familiar ve las alertas pendientes y las anteriores, cada una con 
 </tr>
 </table>
 
-<p align="center"><i>Imagen 113. Pantallas de alertas de la aplicación del familiar.</i></p>
+<p align="center"><i>Imagen 125. Pantallas de alertas de la aplicación del familiar.</i></p>
 
 <br>
 
@@ -7846,20 +8284,22 @@ En Círculo el familiar ve a quienes acompañan al adulto mayor y accede a los t
 
 <table align="center">
 <tr>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamCirculo.png" width="170" alt="Círculo familiar"><br><sub>Círculo familiar</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamCirculoQuitar.png" width="170" alt="Quitar el vínculo"><br><sub>Quitar el vínculo</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamTurnos.png" width="170" alt="Turnos de atención"><br><sub>Turnos de atención</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamTurnoLibre.png" width="170" alt="Día sin asignar"><br><sub>Día sin asignar</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamCirculo.png" width="220" alt="Círculo familiar"><br><sub>Círculo familiar</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamCirculoQuitar.png" width="220" alt="Quitar el vínculo"><br><sub>Quitar el vínculo</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamTurnos.png" width="220" alt="Turnos de atención"><br><sub>Turnos de atención</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamTurnoOcupado.png" width="170" alt="Día ya cubierto"><br><sub>Día ya cubierto</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamTurnoReasignar.png" width="170" alt="Pasar el turno"><br><sub>Pasar el turno</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamNotas.png" width="170" alt="Notas compartidas"><br><sub>Notas compartidas</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamNotaEditar.png" width="170" alt="Editar una nota"><br><sub>Editar una nota</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamTurnoLibre.png" width="220" alt="Día sin asignar"><br><sub>Día sin asignar</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamTurnoOcupado.png" width="220" alt="Día ya cubierto"><br><sub>Día ya cubierto</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamTurnoReasignar.png" width="220" alt="Pasar el turno"><br><sub>Pasar el turno</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamNotas.png" width="220" alt="Notas compartidas"><br><sub>Notas compartidas</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamNotaEditar.png" width="220" alt="Editar una nota"><br><sub>Editar una nota</sub></td>
 </tr>
 </table>
 
-<p align="center"><i>Imagen 114. Pantallas del círculo, los turnos de atención y las notas compartidas de la aplicación del familiar.</i></p>
+<p align="center"><i>Imagen 126. Pantallas del círculo, los turnos de atención y las notas compartidas de la aplicación del familiar.</i></p>
 
 <br>
 
@@ -7879,7 +8319,7 @@ En Mensajes el familiar escucha los audios que el adulto mayor graba para la fam
 </tr>
 </table>
 
-<p align="center"><i>Imagen 115. Pantallas de mensajes de la aplicación del familiar.</i></p>
+<p align="center"><i>Imagen 127. Pantallas de mensajes de la aplicación del familiar.</i></p>
 
 <br>
 
@@ -7889,19 +8329,21 @@ En Cuenta el familiar edita sus datos y su foto, ve a quién acompaña, cambia s
 
 <table align="center">
 <tr>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamCuenta.png" width="170" alt="Mi cuenta"><br><sub>Mi cuenta</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamMisDatos.png" width="170" alt="Mis datos"><br><sub>Mis datos</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamMisDatosError.png" width="170" alt="Errores en mis datos"><br><sub>Errores en mis datos</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamClave.png" width="170" alt="Cambiar contraseña"><br><sub>Cambiar contraseña</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamCuenta.png" width="220" alt="Mi cuenta"><br><sub>Mi cuenta</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamMisDatos.png" width="220" alt="Mis datos"><br><sub>Mis datos</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamMisDatosError.png" width="220" alt="Errores en mis datos"><br><sub>Errores en mis datos</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamClaveError.png" width="170" alt="Contraseña actual incorrecta"><br><sub>Contraseña actual incorrecta</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamCuentaClaveOk.png" width="170" alt="Contraseña cambiada"><br><sub>Contraseña cambiada</sub></td>
-<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamCuentaSalir.png" width="170" alt="Cerrar sesión"><br><sub>Cerrar sesión</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamClave.png" width="220" alt="Cambiar contraseña"><br><sub>Cambiar contraseña</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamClaveError.png" width="220" alt="Contraseña actual incorrecta"><br><sub>Contraseña actual incorrecta</sub></td>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamCuentaClaveOk.png" width="220" alt="Contraseña cambiada"><br><sub>Contraseña cambiada</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="assets/img/ux-design/mobile-app/mockup/familiar/FamCuentaSalir.png" width="220" alt="Cerrar sesión"><br><sub>Cerrar sesión</sub></td>
 </tr>
 </table>
 
-<p align="center"><i>Imagen 116. Pantallas de cuenta de la aplicación del familiar.</i></p>
+<p align="center"><i>Imagen 128. Pantallas de cuenta de la aplicación del familiar.</i></p>
 
 <br>
 
@@ -7915,74 +8357,74 @@ Un user flow muestra la ruta que sigue el usuario para lograr su objetivo, con l
 
 **User Flow 1. Registro y vinculación con la familia (Segmento 1)**
 
-**User goal:** registrarse y crear su círculo familiar para obtener el código de invitación que compartirá con sus familiares. Esta ruta cumple las historias US01 (registro de cuenta de usuario), US05 (configuración del horario del check-in) y US40 (generación de código de invitación) y se muestra en la Imagen 117.
+**User goal:** registrarse y crear su círculo familiar para obtener el código de invitación que compartirá con sus familiares. Esta ruta cumple las historias US01 (registro de cuenta de usuario), US05 (configuración del horario del check-in) y US40 (generación de código de invitación) y se muestra en la Imagen 129.
 
 <div align="center">
 
 ![User Flow 1 - Registro y vinculación con la familia](assets/img/ux-design/mobile-app/flows/user-flow-1-registro-adulto.png)
-  <br/><i>Imagen 117. User Flow 1. Registro y vinculación con la familia (Segmento 1).</i>
+  <br/><i>Imagen 129. User Flow 1. Registro y vinculación con la familia (Segmento 1).</i>
 </div>
 
 **Condiciones del flujo:** el adulto mayor crea su cuenta con los datos básicos que la aplicación pide; si algún dato no es válido, la pantalla indica el error y no avanza hasta que se corrige. Con la cuenta creada, elige la hora del día en que quiere recibir su pregunta (puede cambiarla después desde Cuenta), y la aplicación crea su círculo familiar, que desde ese momento tiene un único adulto mayor. El código de cuatro números que recibe se usa una sola vez, y es el adulto mayor quien decide con quién lo comparte; sin círculo y sin código, ninguna otra función de la aplicación tiene destinatario.
 
 **User Flow 2. Check-in diario (Segmento 1)**
 
-**User goal:** contar en un toque cómo amaneció, o dejar pasar el día sin responder si no lo desea. Esta ruta cumple las historias US03 (registro de respuesta del check-in) y US07 (pausa diaria de preguntas) y se muestra en la Imagen 118.
+**User goal:** contar en un toque cómo amaneció, o dejar pasar el día sin responder si no lo desea. Esta ruta cumple las historias US03 (registro de respuesta del check-in) y US07 (pausa diaria de preguntas) y se muestra en la Imagen 130.
 
 <div align="center">
 
 ![User Flow 2 - Check-in diario](assets/img/ux-design/mobile-app/flows/user-flow-2-checkin.png)
-  <br/><i>Imagen 118. User Flow 2. Check-in diario (Segmento 1).</i>
+  <br/><i>Imagen 130. User Flow 2. Check-in diario (Segmento 1).</i>
 </div>
 
 **Condiciones del flujo:** el check-in llega a la hora que el adulto mayor configuró, y el usuario decide si responde ese día. Si responde, la aplicación registra su estado de ánimo y lo agradece; si prefiere no hacerlo, activa la pausa del día, con lo que el sistema omite el check-in e informa a los familiares vinculados que hoy optó por no participar. En ninguno de los dos casos se genera una alerta. Si el adulto mayor no hace ninguna de las dos cosas y el plazo vence, se activa la evaluación de inactividad del bounded context Alerts and Safety (sección 2.6.6), que corresponde a otro flujo.
 
 **User Flow 3. Pedir ayuda (Segmento 1)**
 
-**User goal:** pedir ayuda de inmediato y que la familia lo sepa sin buscar a quién llamar. Esta ruta cumple las historias US13 (activación del botón de auxilio) y US14 (alerta inmediata al familiar) y se muestra en la Imagen 119.
+**User goal:** pedir ayuda de inmediato y que la familia lo sepa sin buscar a quién llamar. Esta ruta cumple las historias US13 (activación del botón de auxilio) y US14 (alerta inmediata al familiar) y se muestra en la Imagen 131.
 
 <div align="center">
 
 ![User Flow 3 - Pedir ayuda](assets/img/ux-design/mobile-app/flows/user-flow-3-ayuda.png)
-  <br/><i>Imagen 119. User Flow 3. Pedir ayuda (Segmento 1).</i>
+  <br/><i>Imagen 131. User Flow 3. Pedir ayuda (Segmento 1).</i>
 </div>
 
-**Condiciones del flujo:** el botón "Ayuda" está siempre a la vista en la pantalla de inicio del adulto mayor, de modo que puede activarlo sin tener que buscarlo. Al activarlo, el sistema registra la emergencia y confirma al usuario que avisó a su familia. Si el círculo tiene familiares vinculados, todos reciben la alerta al mismo tiempo y la ven en la sección Alertas de su aplicación con las etiquetas "Emergencia" y "Pendiente". Si no hay familiares vinculados, la emergencia queda registrada con un despacho fallido y nadie es notificado.
+**Condiciones del flujo:** el botón "Ayuda" está siempre a la vista en la pantalla de inicio del adulto mayor, de modo que puede activarlo sin tener que buscarlo. Al activarlo, el sistema registra la emergencia y confirma al usuario que avisó a su familia. Si el círculo tiene familiares vinculados, la alerta queda disponible al mismo tiempo para todos, que la ven en la sección Alertas de su aplicación con las etiquetas "Emergencia" y "Pendiente". Si no hay familiares vinculados, la emergencia queda registrada con un despacho fallido y nadie es notificado.
 
 **Segmento 2: familiares a distancia**
 
 **User Flow 4. Registro y vinculación con el adulto mayor (Segmento 2)**
 
-**User goal:** vincular su cuenta con la de su adulto mayor mediante un código de invitación, para ver cómo amaneció. Esta ruta cumple las historias US02 (vinculación familiar por código de invitación) y US40 (generación de código de invitación) y se muestra en la Imagen 120.
+**User goal:** vincular su cuenta con la de su adulto mayor mediante un código de invitación, para ver cómo amaneció. Esta ruta cumple las historias US02 (vinculación familiar por código de invitación) y US40 (generación de código de invitación) y se muestra en la Imagen 132.
 
 <div align="center">
 
 ![User Flow 4 - Registro y vinculación con el adulto mayor](assets/img/ux-design/mobile-app/flows/user-flow-4-registro-familiar.png)
-  <br/><i>Imagen 120. User Flow 4. Registro y vinculación con el adulto mayor (Segmento 2).</i>
+  <br/><i>Imagen 132. User Flow 4. Registro y vinculación con el adulto mayor (Segmento 2).</i>
 </div>
 
 **Condiciones del flujo:** el adulto mayor genera previamente su código de invitación desde su aplicación; el código es de cuatro números y se usa una sola vez, por lo que él decide quién se vincula. El familiar crea su cuenta y escribe el código. Si es válido y vigente, el sistema registra el vínculo y habilita el acceso al panel de estado del adulto mayor. Si es inválido o ya venció, no se crea el vínculo y el familiar puede ingresar otro código.
 
 **User Flow 5. Seguimiento del bienestar (Segmento 2)**
 
-**User goal:** saber cómo está su adulto mayor día a día, sin tener que llamarlo. Esta ruta cumple las historias US15 (consulta del panel de estado diario), US17 (historial de check-ins), US18 (sugerencia de acción por patrón de malestar) y US19 (registro de pequeñas victorias) y se muestra en la Imagen 121.
+**User goal:** saber cómo está su adulto mayor día a día, sin tener que llamarlo. Esta ruta cumple las historias US15 (consulta del panel de estado diario), US17 (historial de check-ins), US18 (sugerencia de acción por patrón de malestar) y US19 (registro de pequeñas victorias) y se muestra en la Imagen 133.
 
 <div align="center">
 
 ![User Flow 5 - Seguimiento del bienestar](assets/img/ux-design/mobile-app/flows/user-flow-5-seguimiento-bienestar.png)
-  <br/><i>Imagen 121. User Flow 5. Seguimiento del bienestar (Segmento 2).</i>
+  <br/><i>Imagen 133. User Flow 5. Seguimiento del bienestar (Segmento 2).</i>
 </div>
 
 **Condiciones del flujo:** el inicio del familiar muestra el check-in de hoy: si el adulto mayor respondió, aparece su estado de ánimo; si todavía no responde, aparece "Aún no responde" hasta que venza el plazo. Al desplazarse, el familiar ve las "Pequeñas victorias" de la semana y, si el adulto mayor completó tres días consecutivos de malestar, la sugerencia de bienestar, que puede descartar (historia US37). En Historial ve los registros ordenados del más reciente al más antiguo y puede filtrarlos por estado; al elegir un día se abre el detalle del check-in, con la respuesta y la pregunta de esa fecha.
 
 **User Flow 6. Atender una alerta (Segmento 2)**
 
-**User goal:** atender las alertas de su adulto mayor y saber cuáles siguen pendientes. Esta ruta cumple las historias US14 (alerta inmediata al familiar), US38 (reconocimiento de alertas) y US39 (resolución de alertas) y se muestra en la Imagen 122.
+**User goal:** atender las alertas de su adulto mayor y saber cuáles siguen pendientes. Esta ruta cumple las historias US14 (alerta inmediata al familiar), US38 (reconocimiento de alertas) y US39 (resolución de alertas) y se muestra en la Imagen 134.
 
 <div align="center">
 
 ![User Flow 6 - Atender una alerta](assets/img/ux-design/mobile-app/flows/user-flow-6-atender-alerta.png)
-  <br/><i>Imagen 122. User Flow 6. Atender una alerta (Segmento 2).</i>
+  <br/><i>Imagen 134. User Flow 6. Atender una alerta (Segmento 2).</i>
 </div>
 
 **Condiciones del flujo:** la insignia del ícono de Alertas indica cuántas alertas siguen pendientes. En la lista, cada alerta muestra su tipo ("Emergencia" o "Inactividad") y su estado ("Pendiente" o "Resuelta"). Cada alerta admite un único reconocimiento y una única resolución: si dos familiares actúan al mismo tiempo, solo se aplica la primera acción, y así todos saben que alguien ya está atendiendo. Al resolverse, la alerta pasa a "Resuelta" y, si quien la resolvió lo desea, deja una nota que describe cómo se resolvió.
@@ -8008,7 +8450,7 @@ Las decisiones de interacción más importantes son el check-in de un toque, la 
 <div align="center">
 
 ![prototipo](assets/img/insights/video-proto-adulto.png)
-  <br/><i>Imagen 123. Prototipo del adulto mayor.</i>
+  <br/><i>Imagen 135. Prototipo del adulto mayor.</i>
 </div>
 
 **Video de la app del adulto mayor:** [Prototipo del adulto mayor](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202414970_upc_edu_pe/IQAFCb9JvRsCRZOACF3hmsxcAVYs0CxhCY7lhd7hUdkSD4A?e=HnP1Gb&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
@@ -8023,7 +8465,7 @@ Las decisiones de interacción responden a la necesidad de enterarse rápido y c
 <div align="center">
 
 ![prototipo](assets/img/insights/video-proto-familia.png)
-  <br/><i>Imagen 124. Prototipo del familiar a distancia.</i>
+  <br/><i>Imagen 136. Prototipo del familiar a distancia.</i>
 </div>
 
 **Video de la app del familiar:** [Prototipo del familiar a distancia](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202414970_upc_edu_pe/IQBY8hFWqFp4T5gpWxH0pwxXAYg_Z92yIvNsQhUq_43SeX0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=szvj5b)
@@ -8130,6 +8572,8 @@ Los tipos utilizados por el equipo son:
 | `style` | Cambios de estilos visuales o formato sin lógica |
 | `test` | Adición o modificación de pruebas |
 
+<p align="center"><i>Tabla 284. Tipos de commit utilizados por el equipo.</i></p>
+
 Ejemplos aplicados durante el Sprint 1:
 - docs: add landing page UI design section
 - feat(shared): add unsupported media type and payload too large errors
@@ -8150,6 +8594,8 @@ Esta sección define cómo se nombran los elementos y cómo se escribe el códig
 | Landing page web | HTML, CSS y JavaScript (Vite) | [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html) y [Google JavaScript Style Guide](https://google.github.io/styleguide/jsguide.html) | Aplicada en la landing page |
 | Web Services | Java 26 con Spring Boot | [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html) en nombres y organización del código, con sangría de 4 espacios, y [Spring Boot Features](https://docs.spring.io/spring-boot/reference/features/index.html) | Aplicada en el backend |
 | Aplicación móvil | Kotlin con Jetpack Compose | [Kotlin Coding Conventions](https://kotlinlang.org/docs/coding-conventions.html) y [Android Kotlin Style Guide](https://developer.android.com/kotlin/style-guide) | Aplicada en la aplicación móvil |
+
+<p align="center"><i>Tabla 285. Lenguajes y convenciones adoptadas por producto.</i></p>
 
 <br>
 
@@ -8178,6 +8624,8 @@ Los nombres de las clases siguen los que el equipo definió para cada bounded co
 | Tablas y columnas de base de datos | snake_case; tablas en plural; claves foráneas con sufijo `_id` y marcas de tiempo con sufijo `_at` | `alert_notifications`, `older_adult_id`, `triggered_at` |
 | Rutas de la API | Prefijo `/api/v1`, con los recursos en plural y en kebab-case | `/api/v1/care-circles`, `/api/v1/check-in-preferences` |
 
+<p align="center"><i>Tabla 286. Nomenclatura por capa de los Web Services.</i></p>
+
 <br>
 
 **Formato y estilo del código Java**
@@ -8193,6 +8641,8 @@ Los nombres de las clases siguen los que el equipo definió para cada bounded co
 | Valores ausentes | `Optional` en las consultas, en lugar de `null` |
 | Mensajes de error | Claves en minúsculas separadas por puntos (`alert.resolution.note.blank`), cuyos textos están en `messages.properties` y `messages_es.properties` |
 | Idioma | Identificadores, Javadoc y mensajes de commit en inglés |
+
+<p align="center"><i>Tabla 287. Formato y estilo del código Java.</i></p>
 
 <br>
 
@@ -8214,6 +8664,8 @@ El sitio se construye con Vite, sin biblioteca de interfaz, por lo que sus conve
 | Internacionalización | El español es el idioma de origen y un diccionario lo traduce al inglés; el idioma elegido se recuerda en el navegador |
 | SEO | Etiquetas `meta` de descripción, palabras clave y Open Graph, y datos estructurados, definidos en el encabezado de `index.html` |
 
+<p align="center"><i>Tabla 288. Convenciones aplicadas en la landing page.</i></p>
+
 <br>
 
 **Nomenclatura y estilo de la aplicación móvil (Kotlin)**
@@ -8232,6 +8684,8 @@ La aplicación móvil se organiza por funcionalidad y sigue el mismo vocabulario
 | Dominio | Tipos propios de la funcionalidad; las constantes de un `enum` van en MAYÚSCULAS con guion bajo | `MoodLevel.VERY_LOW` |
 | Sistema de diseño | Componentes reutilizables y tema de Material 3 en `core/designsystems`, dividido en `components` y `theme`, con los íconos en `Icons.kt` | `SereniaButtons`, `Theme` |
 
+<p align="center"><i>Tabla 289. Nomenclatura y estilo de la aplicación móvil (Kotlin).</i></p>
+
 <br>
 
 **Formato y estilo del código Kotlin**
@@ -8245,17 +8699,19 @@ La aplicación móvil se organiza por funcionalidad y sigue el mismo vocabulario
 | Comentarios | En inglés y de una línea, para explicar decisiones puntuales de diseño |
 | Versiones | Kotlin 2.4.20, Android Gradle Plugin 9.4.1, `minSdk` 24 y `targetSdk` 37 |
 
+<p align="center"><i>Tabla 290. Formato y estilo del código Kotlin.</i></p>
+
 <br>
 
 ### 4.1.4. Software Deployment Configuration
 
-Esta sección explica cómo publicar cada producto de Serenia a partir de su repositorio de código, con los pasos suficientes para que otro integrante del equipo pueda repetir el despliegue. La evidencia de lo ejecutado en cada sprint, con sus capturas, se presenta en las secciones 4.2.1.8 y 4.2.2.8 (Software Deployment Evidence for Sprint Review). Los tres productos de la solución se publican en plataformas distintas, como muestra el Deployment Diagram de la sección 2.5.3.3, que se repite en la Imagen 125.
+Esta sección explica cómo publicar cada producto de Serenia a partir de su repositorio de código, con los pasos suficientes para que otro integrante del equipo pueda repetir el despliegue. La evidencia de lo ejecutado en cada sprint, con sus capturas, se presenta en las secciones 4.2.1.8 y 4.2.2.8 (Software Deployment Evidence for Sprint Review). Los tres productos de la solución se publican en plataformas distintas, como muestra el Deployment Diagram de la sección 2.5.3.3, que se repite en la Imagen 137.
 
 <br>
 
 <div align="center">
   <img src="assets/img/software-architecture/deployment-diagram.png" alt="Deployment Diagram - Serenia" width="700"/>
-  <br/><i>Imagen 125. Deployment Diagram de Serenia.</i>
+  <br/><i>Imagen 137. Deployment Diagram de Serenia.</i>
 </div>
 
 <br>
@@ -8267,6 +8723,8 @@ Esta sección explica cómo publicar cada producto de Serenia a partir de su rep
 | Landing page web | `serenia-website` | Netlify, conectado al repositorio de GitHub | La carpeta `dist`, generada con `npm run build` | Publicada en https://sereniawebsite.netlify.app/ |
 | Web Services | `serenia-platform` | Microsoft Azure (Azure Web App Service para la API y MySQL Flexible Server para la base de datos) | Una imagen Docker de la API, que empaqueta el JAR ejecutable de Spring Boot | Desplegada en https://serenia-platform.azurewebsites.net |
 | Aplicación móvil | `serenia-mobile-android` | Firebase App Distribution | El instalable (APK) de la aplicación Android, generado con Gradle | Distribuida al grupo de testers del proyecto en Firebase App Distribution; es la aplicación del adulto mayor, con las funcionalidades Home, Daily Check-in, Alerts and Safety, Social Companionship, Identity and Access, Care Circle y Account |
+
+<p align="center"><i>Tabla 291. Resumen de la configuración de despliegue por producto.</i></p>
 
 Todos los repositorios pertenecen a la organización del equipo en GitHub (https://github.com/upc-pre-202620-1acc0238-4945-vitalcare). El código que se publica proviene de la rama `main`, que recibe los cambios desde `develop` mediante Pull Requests en cada entrega, según el flujo GitFlow adoptado por el equipo.
 
@@ -8287,6 +8745,8 @@ La landing page es un sitio estático construido con Vite, sin backend, sin vari
 | Git | Para clonar el repositorio |
 | Cuenta de Netlify | Con acceso al sitio de Serenia |
 
+<p align="center"><i>Tabla 292. Requisitos previos para desplegar la landing page en Netlify.</i></p>
+
 <br>
 
 *Pasos*
@@ -8300,6 +8760,8 @@ La landing page es un sitio estático construido con Vite, sin backend, sin vari
 | 5 | Comprobar el resultado de la construcción (opcional) | `npm run preview` sirve la carpeta `dist` en local |
 | 6 | Publicar la carpeta `dist` completa en Netlify | Con la integración de GitHub, Netlify ejecuta `npm run build` y publica `dist` al integrar cambios en la rama de producción. También puede publicarse de forma manual, arrastrando la carpeta al panel de despliegues del sitio en Netlify o ejecutando `netlify deploy --prod --dir=dist` con la herramienta de línea de comandos de Netlify (`netlify-cli`) |
 | 7 | Verificar el despliegue | Ver la tabla siguiente |
+
+<p align="center"><i>Tabla 293. Pasos para desplegar la landing page en Netlify.</i></p>
 
 <br>
 
@@ -8316,6 +8778,8 @@ El resultado de la construcción queda en la carpeta `dist`, que se genera en el
 | Abrir `/src/main.js` y `/package.json` en el sitio | Responden con un error 404, lo que confirma que el sitio sirve únicamente el resultado de la construcción |
 | Revisar las verificaciones de un Pull Request hacia `main` (por ejemplo, el PR #8 del 9 de octubre de 2026) | Netlify registra, para el proyecto del sitio, las verificaciones Header rules, Redirect rules y Pages changed, con el enlace al despliegue correspondiente |
 | Cambiar el idioma entre ES y EN | El texto se traduce y el idioma elegido se conserva al recargar |
+
+<p align="center"><i>Tabla 294. Verificación del despliegue de la landing page.</i></p>
 
 <br>
 
@@ -8337,6 +8801,8 @@ La API de Serenia es un monolito modular de Spring Boot (sección 2.5.3.2) que s
 | Azure Blob Storage | Una cuenta de almacenamiento con un contenedor privado, donde la aplicación guarda los audios y las fotos de Social Companionship |
 | Cuenta de Azure | Con permiso para crear el Web App Service |
 
+<p align="center"><i>Tabla 295. Requisitos previos para desplegar los Web Services.</i></p>
+
 <br>
 
 *Variables de entorno de la API*
@@ -8356,6 +8822,8 @@ El perfil `prod` toma su configuración de las variables de la tabla siguiente. 
 | `MEDIA_STORAGE_PROVIDER` | Proveedor de almacenamiento de archivos | `azure` en el perfil `prod` |
 | `PORT` | Puerto en el que escucha la API | `8080` |
 
+<p align="center"><i>Tabla 296. Variables de entorno del perfil prod de los Web Services.</i></p>
+
 <br>
 
 *Construcción y despliegue*
@@ -8371,6 +8839,8 @@ El repositorio incluye un `Dockerfile` y un `docker-compose.yml`. El `Dockerfile
 | 5 | Crear el Azure Web App Service para contenedores con esa imagen | Puerto 8080 y las variables de entorno de la tabla anterior, configuradas en el servicio |
 | 6 | Verificar el despliegue | Ver la tabla siguiente |
 
+<p align="center"><i>Tabla 297. Pasos de construcción y despliegue de los Web Services.</i></p>
+
 La única prueba del proyecto, `SereniaPlatformApplicationTests`, levanta la aplicación completa y necesita un servidor MySQL accesible con las credenciales del perfil `dev`; por eso la construcción del JAR para el despliegue omite las pruebas con `-DskipTests`.
 
 <br>
@@ -8383,6 +8853,8 @@ La única prueba del proyecto, `SereniaPlatformApplicationTests`, levanta la apl
 | Abrir https://serenia-platform.azurewebsites.net/swagger-ui/index.html (13 de noviembre de 2026) | Responde 200 y muestra la documentación interactiva de la API, generada por springdoc |
 | Consultar `/v3/api-docs` en el servicio | Devuelve la definición OpenAPI con 57 operaciones en 17 grupos, que parten de `/api/v1` |
 | Consultar un endpoint protegido sin token, por ejemplo `/api/v1/alerts` | Responde 401 Unauthorized, lo que confirma que la API exige el token JWT |
+
+<p align="center"><i>Tabla 298. Verificación del despliegue de los Web Services.</i></p>
 
 <br>
 
@@ -8398,6 +8870,8 @@ El Deployment Diagram establece que la aplicación móvil se distribuye mediante
 | Construcción | Abrir el proyecto en Android Studio y ejecutarlo en un emulador o en un dispositivo; desde la línea de comandos, `./gradlew assembleDebug` genera el APK de depuración en `app/build/outputs/apk/debug`; GitHub Actions compila el APK en cada Pull Request hacia `develop` o `main` |
 | Distribución | Firebase App Distribution, según el Deployment Diagram: el grupo `testers` recibe cada versión por correo y la instala desde la invitación |
 
+<p align="center"><i>Tabla 299. Configuración de distribución de la aplicación móvil.</i></p>
+
 Firebase App Distribution no es una tienda de aplicaciones: reparte el APK únicamente a los testers invitados, que instalan cada versión de forma manual y sin actualización forzada. El procedimiento para repetir la distribución es el siguiente.
 
 | Paso | Acción |
@@ -8409,6 +8883,8 @@ Firebase App Distribution no es una tienda de aplicaciones: reparte el APK únic
 | 5 | Para las versiones siguientes se usa el workflow `.github/workflows/android.yml`: en cada push a `main`, GitHub Actions compila el APK, lo firma con una clave de depuración compartida y lo envía al grupo `testers`. La rama `develop` solo integra y no publica |
 | 6 | Guardar los datos de acceso como secrets del repositorio: `FIREBASE_APP_ID`, `FIREBASE_SERVICE_ACCOUNT` (cuenta de servicio con el rol de administrador de App Distribution) y `DEBUG_KEYSTORE_BASE64` (clave de depuración en Base64). Ninguno se sube al código |
 | 7 | Cada tester recibe un correo con la invitación y la nota de la versión, e instala la versión más reciente. Con la misma clave de firma, una versión nueva se instala sobre la anterior sin desinstalarla |
+
+<p align="center"><i>Tabla 300. Pasos para distribuir la aplicación móvil con Firebase App Distribution.</i></p>
 
 <br>
 
@@ -8428,6 +8904,8 @@ Firebase App Distribution no es una tienda de aplicaciones: reparte el APK únic
 | Sprint 1 Velocity | 80 |
 | Sum of Story Points | 64 |
 
+<p align="center"><i>Tabla 301. Sprint Planning del Sprint 1.</i></p>
+
 #### 4.2.1.2. Aspect Leaders and Collaborators
 
 En el Sprint 1, el desarrollo se organizó en torno a la estructuración de la arquitectura base del monolito modular y la implementación de los Bounded Contexts fundacionales. A continuación, se presenta la matriz Leadership-and-Collaboration (LACX) que define las responsabilidades del equipo sobre los cuatro aspectos principales del sprint: el núcleo de identidad (IAM), el dominio de interacciones diarias (Care Circle & Daily Check-in), el sistema de respuesta (Alerts & Safety) y la interfaz web (Landing Page).
@@ -8440,6 +8918,8 @@ En el Sprint 1, el desarrollo se organizó en torno a la estructuración de la a
 | Salinas Guzman, Brianna Cristina | brianna-salinas | C | C | C | L |
 | Sandoval Aiquipa, Kelber Yamir | Kyesei | C | C | L | C |
 
+<p align="center"><i>Tabla 302. Matriz Leadership-and-Collaboration (LACX) del Sprint 1.</i></p>
+
 #### 4.2.1.3. Sprint Backlog 1
 
 El objetivo principal del Sprint 1 fue establecer la arquitectura base de la API REST (Spring Boot), garantizando el flujo de autenticación (IAM), la configuración de los vínculos familiares (Care Circle), el registro del chequeo diario (Daily Check-in) y la maquetación de la Landing Page. A continuación, se presenta el Board del Sprint 1 en Trello, donde se gestionaron los User Stories y Technical Stories priorizados.
@@ -8449,7 +8929,7 @@ El objetivo principal del Sprint 1 fue establecer la arquitectura base de la API
 <div align="center">
 
 ![Evidencia de Trello](assets/img/sprint-1/trello-board.png)
-  <br/><i>Imagen 126. Board de Trello correspondiente al Sprint 1.</i>
+  <br/><i>Imagen 138. Board de Trello correspondiente al Sprint 1.</i>
 
 </div>
 
@@ -8464,6 +8944,8 @@ El objetivo principal del Sprint 1 fue establecer la arquitectura base de la API
 | Sprint 1 | NF02 | Latencia de entrega de alertas | TK-07 | Alertas REST Controllers | Exponer endpoints de alertas, resolución e inactividad en la capa Interface. | 3 | Kelber Sandoval | Done |
 | Sprint 1 | US23 | Propuesta de valor landing page | TK-08 | Maquetación y SEO | Desarrollar HTML/CSS e implementar metadatos para SEO y Open Graph. | 1 | Brianna Salinas | Done |
 
+<p align="center"><i>Tabla 303. Sprint Backlog del Sprint 1.</i></p>
+
 #### 4.2.1.4. Development Evidence for Sprint Review
 
 Durante el Sprint 1, la implementación se enfocó en el desarrollo del backend bajo el enfoque de Domain-Driven Design (DDD). Se priorizó la creación de los Aggregates, Command/Query Services y Repositories de los contextos IAM, Care Circle y Daily Check-in, finalizando con la integración de los Controllers de Alerts & Safety. A continuación, se detallan los commits más críticos que evidencian esta arquitectura estructural.
@@ -8476,6 +8958,8 @@ Durante el Sprint 1, la implementación se enfocó en el desarrollo del backend 
 | serenia-platform | feature/alertsandsafety | 8a64aa4 | feat(alertsandsafety): add emergency alert dispatched event handler | Configuración de listeners para notificar emergencias entre contextos. | 07/10/2026 |
 | serenia-platform | feature/alerts-and-safety | 7da87f3 | feat(alerts-and-safety): add emergency alert repository implementation | Implementación de persistencia física en MySQL mediante repositorios Spring Data JPA. | 08/10/2026 |
 | serenia-platform | feature/alerts-and-safety | f7fdcfe | feat(alerts-and-safety): add emergency alerts controller endpoints | Exposición de la API REST mediante controladores para la integración con clientes móviles. | 08/10/2026 |
+
+<p align="center"><i>Tabla 304. Commits de desarrollo del Sprint 1.</i></p>
 
 #### 4.2.1.5. Testing Suite Evidence for Sprint Review
 
@@ -8491,6 +8975,8 @@ A continuación, se presentan las tablas de control por repositorio, detallando 
 | serenia-platform | feature/alerts-interface-kelber | f7fdcfe | feat(alerts-and-safety): add emergency alerts controller endpoints | Endpoints de emergencia sometidos a validación de aceptación y respuestas HTTP. | 08/10/2026 |
 | serenia-platform | feature/identity-and-access | 0bb46eb | feat(iam): add users and sessions controllers | Controladores de identidad autenticados y validados funcionalmente. | 07/10/2026 |
 
+<p align="center"><i>Tabla 305. Commits de pruebas del Sprint 1 (parte 1).</i></p>
+
 **Repositorio 2: Landing Page (Website)**
 **Ruta del repositorio:** `https://github.com/upc-pre-202620-1acc0238-4945-vitalcare/serenia-website`
 
@@ -8499,15 +8985,17 @@ A continuación, se presentan las tablas de control por repositorio, detallando 
 | serenia-website | feature/index-html | 22f8ffe | feat(index):add hero section | Implementación de la vista principal, sometida a pruebas manuales de usabilidad y responsividad. | 08/10/2026 |
 | serenia-website | feature/index-html | 309551e | feat(index):add head and seo metadata | Inserción de metadatos, validados mediante previsualización de Open Graph. | 08/10/2026 |
 
+<p align="center"><i>Tabla 306. Commits de pruebas del Sprint 1 (parte 2).</i></p>
+
 #### 4.2.1.6. Execution Evidence for Sprint Review
 
 En este Sprint se logró un avance significativo en la estructuración e implementación de la solución, tanto a nivel de interfaces de usuario como de servicios backend. 
 
-Por un lado, el backend fue desplegado exitosamente en Microsoft Azure, y su documentación generada automáticamente puede visualizarse y probarse a través de Swagger UI, donde se exponen los endpoints funcionales desarrollados durante el sprint (ver Imagen 127).
+Por un lado, el backend fue desplegado exitosamente en Microsoft Azure, y su documentación generada automáticamente puede visualizarse y probarse a través de Swagger UI, donde se exponen los endpoints funcionales desarrollados durante el sprint (ver Imagen 139).
 
 **Enlace de la API REST (Swagger UI):** [https://serenia-platform.azurewebsites.net/swagger-ui/index.html#/]
 
-Por otro lado, se completó la maquetación de la Landing Page pública, la cual ya se encuentra en un entorno de producción accesible para los usuarios finales, comunicando la propuesta de valor y los planes de Serenia (ver Imagen 128).
+Por otro lado, se completó la maquetación de la Landing Page pública, la cual ya se encuentra en un entorno de producción accesible para los usuarios finales, comunicando la propuesta de valor y los planes de Serenia (ver Imagen 140).
 
 **Enlace de la Landing Page:** [https://sereniawebsite.netlify.app/]
 
@@ -8516,14 +9004,14 @@ Por otro lado, se completó la maquetación de la Landing Page pública, la cual
 <div align="center">
 
 ![Ejecución API Swagger](assets/img/sprint-1/api-execution.png)
-  <br/><i>Imagen 127. Ejecución del entorno de pruebas de la API REST documentada en Swagger UI.</i>
+  <br/><i>Imagen 139. Ejecución del entorno de pruebas de la API REST documentada en Swagger UI.</i>
 
 </div>
 
 <div align="center">
 
 ![Ejecución Landing Page](assets/img/sprint-1/landing-execution.png)
-  <br/><i>Imagen 128. Ejecución en producción de la Landing Page de Serenia.</i>
+  <br/><i>Imagen 140. Ejecución en producción de la Landing Page de Serenia.</i>
 
 </div>
 
@@ -8537,6 +9025,8 @@ Como parte de este avance, se documentaron con OpenAPI **56 endpoints agrupados 
 |---|---|
 | Swagger UI | [https://serenia-platform.azurewebsites.net/swagger-ui/index.html](https://serenia-platform.azurewebsites.net/swagger-ui/index.html) |
 | Especificación OpenAPI (JSON) | `https://serenia-platform.azurewebsites.net/v3/api-docs` |
+
+<p align="center"><i>Tabla 307. Recursos de la documentación OpenAPI del Sprint 1.</i></p>
 
 **Convenciones generales de la API**
 
@@ -8564,6 +9054,8 @@ Como parte de este avance, se documentaron con OpenAPI **56 endpoints agrupados 
 | `413` / `415` | Archivo demasiado grande (máx. 10 MB) / tipo de archivo no soportado |
 | `422` | Regla de negocio incumplida (`BUSINESS_RULE_VIOLATION`) |
 
+<p align="center"><i>Tabla 308. Códigos HTTP utilizados por Serenia Platform.</i></p>
+
 **Relación de endpoints documentados**
 
 Los enlaces de la columna *Documentación* apuntan a la sección (tag) correspondiente de Swagger UI en el entorno desplegado en Azure.
@@ -8588,6 +9080,8 @@ Los enlaces de la columna *Documentación* apuntan a la sección (tag) correspon
 | Wellbeing Monitoring | `/api/v1/small-wins` | `GET` pequeños logros por rango de fechas | [Small Wins](https://serenia-platform.azurewebsites.net/swagger-ui/index.html#/Small%20Wins) |
 | Wellbeing Monitoring | `/api/v1/wellbeing-suggestions` | `GET` sugerencias activas · `POST` descartar sugerencia | [Wellbeing Suggestions](https://serenia-platform.azurewebsites.net/swagger-ui/index.html#/Wellbeing%20Suggestions) |
 
+<p align="center"><i>Tabla 309. Endpoints implementados por bounded context en el Sprint 1.</i></p>
+
 **Detalle de acciones por endpoint**
 
 En cada tabla, los parámetros marcados con `*` son obligatorios. Los *path parameters* y *query parameters* son de tipo UUID, salvo que se indique otro tipo. Salvo que se indique lo contrario, todas las acciones requieren `Authorization: Bearer <token>`.
@@ -8605,6 +9099,8 @@ Registro de adultos mayores y familiares lejanos, y gestión del perfil. Las mod
 | `PUT` | `/api/v1/users/{userId}/profile` | **Path** `userId`* · **Body** `fullName`*, `phoneNumber`, `birthDate`, `locale`*, `timeZone`* | `200` `UserResponse` · `400` · `403` no es el dueño de la cuenta · `404` |
 | `PUT` | `/api/v1/users/{userId}/photo` | **Path** `userId`* · **Body** `photoUrl`* | `200` `UserResponse` · `400` · `403` · `404` |
 | `PUT` | `/api/v1/users/{userId}/password` | **Path** `userId`* · **Body** `currentPassword`*, `newPassword`* (8–72) | `204` sin contenido; revoca las demás sesiones activas · `400` · `403` · `404` · `422` contraseña actual incorrecta |
+
+<p align="center"><i>Tabla 310. Endpoints del recurso Users.</i></p>
 
 **Ejemplo: registrar usuario** (`POST /api/v1/users`)
 
@@ -8649,6 +9145,8 @@ Inicio y cierre de sesión. Al iniciar sesión se abre una sesión y se emite el
 | `POST` | `/api/v1/sessions` (pública) | **Body** `SignInRequest`: `email`*, `password`*, `deviceInfo` (≤200) | `201` `AuthenticatedUserResponse` · `400` · `401` correo o contraseña inválidos · `422` cuenta no activa |
 | `DELETE` | `/api/v1/sessions/{sessionId}` | **Path** `sessionId`* | `204` sesión cerrada · `401` · `403` la sesión es de otro usuario · `404` |
 
+<p align="center"><i>Tabla 311. Endpoints del recurso Sessions.</i></p>
+
 **Ejemplo: iniciar sesión** (`POST /api/v1/sessions`)
 
 ```json
@@ -8689,6 +9187,8 @@ Círculo de cuidado de un adulto mayor. Pueden consultarlo su dueño y los famil
 | `GET` | `/api/v1/care-circles/{careCircleId}` | **Path** `careCircleId`* | `200` `CareCircleResponse` · `403` no es dueño ni familiar activo · `404` |
 | `GET` | `/api/v1/care-circles?olderAdultId={olderAdultId}` | **Query** `olderAdultId`* | `200` `CareCircleResponse` · `403` · `404` |
 
+<p align="center"><i>Tabla 312. Endpoints del recurso Care Circles.</i></p>
+
 **Response `200 OK`:**
 
 ```json
@@ -8710,6 +9210,8 @@ Códigos de invitación que el adulto mayor comparte con un familiar para que se
 |---|---|---|---|
 | `POST` | `/api/v1/care-circles/{careCircleId}/invitation-codes` | **Path** `careCircleId`* · sin body | `201` `InvitationCodeResponse` · `403` solo el adulto mayor dueño puede generar códigos · `404` |
 | `GET` | `/api/v1/care-circles/{careCircleId}/invitation-codes` | **Path** `careCircleId`* | `200` lista de `InvitationCodeResponse` canjeables · `403` · `404` |
+
+<p align="center"><i>Tabla 313. Endpoints del recurso Invitation Codes.</i></p>
 
 **Response `201 Created`:** `code` es el valor que se comparte con el familiar, `status` es `PENDING` hasta que se canjea (`USED`) o vence (`EXPIRED`), y `expiresAt` indica hasta cuándo puede canjearse.
 
@@ -8734,6 +9236,8 @@ Vínculo de un familiar con un círculo de cuidado. El adulto mayor puede revoca
 | `GET` | `/api/v1/family-links?relativeId={relativeId}` | **Query** `relativeId`* | `200` lista de `FamilyLinkResponse` activos · `403` un familiar solo consulta sus propios vínculos |
 | `GET` | `/api/v1/care-circles/{careCircleId}/family-links` | **Path** `careCircleId`* | `200` lista de `FamilyLinkResponse` · `403` · `404` |
 | `DELETE` | `/api/v1/care-circles/{careCircleId}/family-links/{familyLinkId}` | **Path** `careCircleId`*, `familyLinkId`* | `204` vínculo revocado · `403` · `404` · `409` ya revocado |
+
+<p align="center"><i>Tabla 314. Endpoints del recurso Family Links.</i></p>
 
 **Ejemplo: canjear código** (`POST /api/v1/family-links`)
 
@@ -8769,6 +9273,8 @@ Turnos diarios de cuidado que se reparten los familiares del círculo.
 | `GET` | `/api/v1/care-circles/{careCircleId}/care-shifts?from={yyyy-MM-dd}&to={yyyy-MM-dd}` | **Path** `careCircleId`* · **Query** `from`*, `to`* (ambos inclusive) | `200` lista de `CareShiftResponse` · `400` rango inválido · `403` · `404` |
 | `PUT` | `/api/v1/care-circles/{careCircleId}/care-shifts/{careShiftId}` | **Path** `careCircleId`*, `careShiftId`* · **Body** `relativeId`* | `200` `CareShiftResponse` · `403` · `404` · `422` turno pasado, mismo familiar o familiar no vinculado |
 
+<p align="center"><i>Tabla 315. Endpoints del recurso Care Shifts.</i></p>
+
 **Ejemplo: asignar turno** (`POST`)
 
 ```json
@@ -8797,6 +9303,8 @@ Notas visibles para todos los familiares del círculo; solo su autor puede edita
 | `POST` | `/api/v1/care-circles/{careCircleId}/shared-notes` | **Path** `careCircleId`* · **Body** `content`* | `201` `SharedNoteResponse` · `400` · `403` no es familiar activo · `404` |
 | `GET` | `/api/v1/care-circles/{careCircleId}/shared-notes` | **Path** `careCircleId`* | `200` lista de `SharedNoteResponse`, de la más reciente a la más antigua · `403` · `404` |
 | `PUT` | `/api/v1/care-circles/{careCircleId}/shared-notes/{sharedNoteId}` | **Path** `careCircleId`*, `sharedNoteId`* · **Body** `content`* | `200` `SharedNoteResponse` · `400` · `403` no es el autor · `404` |
+
+<p align="center"><i>Tabla 316. Endpoints del recurso Shared Notes.</i></p>
 
 **Ejemplo: crear nota** (`POST`)
 
@@ -8827,6 +9335,8 @@ Pregunta diaria de ánimo al adulto mayor. Un check-in puede estar `PENDING`, `A
 | `GET` | `/api/v1/check-ins/today?olderAdultId={olderAdultId}` | **Query** `olderAdultId`* | `200` `CheckInResponse` del día actual · `403` no es el adulto mayor ni familiar activo · `404` el check-in de hoy aún no se abrió |
 | `GET` | `/api/v1/check-ins?olderAdultId={olderAdultId}&from={yyyy-MM-dd}&to={yyyy-MM-dd}` | **Query** `olderAdultId`*, `from`*, `to`* (inclusive) | `200` lista de `CheckInResponse` ordenada por fecha · `400` rango inválido · `403` |
 | `POST` | `/api/v1/check-ins/{checkInId}/answer` | **Path** `checkInId`* · **Body** `mood`* (`VERY_LOW`, `LOW`, `NEUTRAL`, `GOOD`, `VERY_GOOD`), `positiveActivity` (≤200) | `200` `CheckInResponse` · `400` · `403` solo el adulto mayor responde · `404` · `409` ya no está pendiente o venció el plazo |
+
+<p align="center"><i>Tabla 317. Endpoints del recurso Check-ins.</i></p>
 
 **Ejemplo: responder check-in** (`POST /api/v1/check-ins/1c2d3e4f-5a6b-4c7d-8e9f-0a1b2c3d4e5f/answer`)
 
@@ -8869,6 +9379,8 @@ Preferencias del check-in diario. Solo el adulto mayor propietario puede consult
 | `DELETE` | `/api/v1/check-in-preferences/{preferencesId}/daily-pause` | **Path** `preferencesId`* | `200` `CheckInPreferencesResponse` con `pausedToday: false` · `403` · `409` no estaba pausado |
 | `PUT` | `/api/v1/check-in-preferences/{preferencesId}/simplified-mode` | **Path** `preferencesId`* · **Body** `enabled`* (boolean) | `200` `CheckInPreferencesResponse` · `403` |
 
+<p align="center"><i>Tabla 318. Endpoints del recurso Check-in Preferences.</i></p>
+
 **Ejemplo: cambiar hora del check-in** (`PUT .../reminder-time`)
 
 ```json
@@ -8898,6 +9410,8 @@ Vista unificada de las alertas de un adulto mayor, de ambos tipos (`EMERGENCY` e
 |---|---|---|---|
 | `GET` | `/api/v1/alerts?olderAdultId={olderAdultId}` | **Query** `olderAdultId`* | `200` lista de `AlertResponse`, de la más reciente a la más antigua · `403` no es el adulto mayor ni familiar activo |
 | `GET` | `/api/v1/alerts/{alertId}` | **Path** `alertId`* | `200` `AlertResponse` · `403` · `404` |
+
+<p align="center"><i>Tabla 319. Endpoints del recurso Alerts.</i></p>
 
 **Response `200 OK`** (detalle de una alerta; el estado puede ser `RAISED`, `DISPATCHED`, `DISPATCH_FAILED`, `ACKNOWLEDGED` o `RESOLVED`):
 
@@ -8929,6 +9443,8 @@ Botón de ayuda del adulto mayor y atención de la emergencia por parte de los f
 | `POST` | `/api/v1/emergency-alerts` | sin body (el adulto mayor se toma del token) | `201` `AlertResponse` en su estado final: `DISPATCHED` con `deliveryConfirmed: true` si se notificó a la familia, o `DISPATCH_FAILED` si el envío falló · `403` solo el adulto mayor puede pulsar el botón |
 | `POST` | `/api/v1/emergency-alerts/{alertId}/acknowledge` | **Path** `alertId`* | `200` `AlertResponse` con estado `ACKNOWLEDGED` · `403` no es familiar activo · `404` · `409` ya reconocida o no despachada |
 | `POST` | `/api/v1/emergency-alerts/{alertId}/resolve` | **Path** `alertId`* · **Body** (opcional) `resolutionNote` (≤300) | `200` `AlertResponse` con estado `RESOLVED` · `400` nota demasiado larga · `403` · `404` · `409` no reconocida o ya resuelta |
+
+<p align="center"><i>Tabla 320. Endpoints del recurso Emergency Alerts.</i></p>
 
 **Ejemplo: resolver emergencia** (`POST /api/v1/emergency-alerts/4e5f6a7b-8c9d-4e0f-9a1b-2c3d4e5f6a7b/resolve`)
 
@@ -8966,6 +9482,8 @@ Atención de las alertas que se generan cuando el adulto mayor no responde un ch
 | `POST` | `/api/v1/inactivity-alerts/{alertId}/acknowledge` | **Path** `alertId`* | `200` `AlertResponse` · `403` no es familiar activo · `404` · `409` ya reconocida |
 | `POST` | `/api/v1/inactivity-alerts/{alertId}/resolve` | **Path** `alertId`* · **Body** (opcional) `resolutionNote` (≤300) | `200` `AlertResponse` · `400` · `403` · `404` · `409` no reconocida o ya resuelta |
 
+<p align="center"><i>Tabla 321. Endpoints del recurso Inactivity Alerts.</i></p>
+
 El body y el response de `resolve` son los mismos del ejemplo de Emergency Alerts, con `"type": "INACTIVITY"` y `checkInId` informado.
 
 ---
@@ -8982,6 +9500,8 @@ Mensajes de voz que el adulto mayor graba para sus familiares. Un audio nace com
 | `GET` | `/api/v1/care-circles/{careCircleId}/audio-messages` | **Path** `careCircleId`* | `200` lista de `AudioMessageResponse` reproducibles por el solicitante · `403` no pertenece al círculo |
 | `GET` | `/api/v1/care-circles/{careCircleId}/audio-messages/{audioMessageId}/media` | **Path** `careCircleId`*, `audioMessageId`* · **Header** `Range` (opcional) | `200` archivo de audio · `206` rango solicitado (soporta *byte-range*) · `403` · `404` |
 | `POST` | `/api/v1/care-circles/{careCircleId}/audio-messages/{audioMessageId}/play` | **Path** `careCircleId`*, `audioMessageId`* | `200` `AudioMessageResponse` con `played: true`; solo cuenta la primera reproducción · `403` · `404` |
+
+<p align="center"><i>Tabla 322. Endpoints del recurso Audio Messages.</i></p>
 
 **Ejemplo: grabar audio** (`POST`, formulario multipart)
 
@@ -9023,6 +9543,8 @@ Fotos que los familiares comparten con el adulto mayor. Siguen el mismo ciclo bo
 | `GET` | `/api/v1/care-circles/{careCircleId}/photo-messages/{photoMessageId}/media` | **Path** `careCircleId`*, `photoMessageId`* | `200` archivo de imagen · `403` · `404` |
 | `POST` | `/api/v1/care-circles/{careCircleId}/photo-messages/{photoMessageId}/view` | **Path** `careCircleId`*, `photoMessageId`* | `200` `PhotoMessageResponse` con `viewed: true`; solo cuenta la primera vista · `403` solo el destinatario · `404` |
 
+<p align="center"><i>Tabla 323. Endpoints del recurso Photo Messages.</i></p>
+
 **Response `200 OK`** (tras compartir una foto):
 
 ```json
@@ -9051,6 +9573,8 @@ Recordatorios para que el adulto mayor se contacte con sus seres queridos. Estad
 | `POST` | `/api/v1/social-reminders/{socialReminderId}/postpone` | **Path** `socialReminderId`* | `200` `SocialReminderResponse`; pospone 60 minutos dentro del mismo día · `403` · `404` · `409` no está presentado o no queda tiempo hoy |
 | `POST` | `/api/v1/social-reminders/{socialReminderId}/complete` | **Path** `socialReminderId`* | `200` `SocialReminderResponse` con estado `COMPLETED` · `403` · `404` · `409` ya cerrado |
 | `POST` | `/api/v1/social-reminders/{socialReminderId}/cancel` | **Path** `socialReminderId`* | `200` `SocialReminderResponse` con estado `CANCELED` · `403` · `404` · `409` ya cerrado |
+
+<p align="center"><i>Tabla 324. Endpoints del recurso Social Reminders.</i></p>
 
 **Ejemplo: programar recordatorio** (`POST /api/v1/social-reminders`)
 
@@ -9086,6 +9610,8 @@ Pequeños logros: buenos días o actividades positivas que el adulto mayor repor
 |---|---|---|---|
 | `GET` | `/api/v1/small-wins?olderAdultId={olderAdultId}&from={yyyy-MM-dd}&to={yyyy-MM-dd}` | **Query** `olderAdultId`*, `from`*, `to`* (inclusive, en la zona horaria del adulto mayor) | `200` lista de `SmallWinResponse` · `400` rango inválido · `403` no es el adulto mayor ni familiar activo |
 
+<p align="center"><i>Tabla 325. Endpoints del recurso Small Wins.</i></p>
+
 **Response `200 OK`:**
 
 ```json
@@ -9111,6 +9637,8 @@ Sugerencias de acción dirigidas a los familiares cuando se detecta un patrón d
 | `GET` | `/api/v1/wellbeing-suggestions?olderAdultId={olderAdultId}` | **Query** `olderAdultId`* | `200` lista de `WellbeingSuggestionResponse` activas · `403` no es familiar activo |
 | `POST` | `/api/v1/wellbeing-suggestions/{suggestionId}/dismiss?olderAdultId={olderAdultId}` | **Path** `suggestionId`* · **Query** `olderAdultId`* | `200` `WellbeingSuggestionResponse` con estado `DISMISSED`; se descarta para todos los familiares · `403` · `409` la sugerencia ya no está activa |
 
+<p align="center"><i>Tabla 326. Endpoints del recurso Wellbeing Suggestions.</i></p>
+
 **Response `200 OK`:**
 
 ```json
@@ -9135,70 +9663,70 @@ Las siguientes capturas muestran la interacción con la documentación OpenAPI d
 <p align="center">
   <img src="./assets/img/sprint/capturas-azure-sprint1/serenia-deploy-img/azure-swagger.png" alt="Swagger UI de Serenia Platform en el entorno desplegado" width="900">
 </p>
-<p align="center"><em>Imagen 129. Swagger UI de Serenia Platform en el entorno desplegado.</em></p>
+<p align="center"><em>Imagen 141. Swagger UI de Serenia Platform en el entorno desplegado.</em></p>
 
 **Registro de usuario (`POST /api/v1/users`).** Se despliega el endpoint con el ejemplo del *Request body* (`RegisterUserRequest`) y la tabla de respuestas documentadas: `201` (*User registered successfully*), `400` (*Invalid input data*) y `409` (*Email already registered*).
 
 <p align="center">
   <img src="./assets/img/sprint/serenia-api-img/post-users-doc.png" alt="Documentación de POST /api/v1/users" width="900">
 </p>
-<p align="center"><em>Imagen 130. Documentación de POST /api/v1/users.</em></p>
+<p align="center"><em>Imagen 142. Documentación de POST /api/v1/users.</em></p>
 
 **Respuesta `201 Created` al registrar un usuario.** Se ejecuta la petición con *Try it out* contra `https://serenia-platform.azurewebsites.net/api/v1/users`, con los datos de muestra de *Rosa Quispe Mamani* (`rosa.quispe.demo@example.com`, rol `OLDER_ADULT`). El servidor devuelve la cuenta creada con `status: "ACTIVE"` y `photoUrl: null`, sin incluir la contraseña.
 
 <p align="center">
   <img src="./assets/img/sprint/serenia-api-img/post-users-response.png" alt="Respuesta 201 de POST /api/v1/users" width="900">
 </p>
-<p align="center"><em>Imagen 131. Respuesta 201 de POST /api/v1/users.</em></p>
+<p align="center"><em>Imagen 143. Respuesta 201 de POST /api/v1/users.</em></p>
 
 **Inicio de sesión (`POST /api/v1/sessions`).** La respuesta `201` incluye el `sessionId`, el `token` JWT, la fecha de vencimiento `expiresAt` (7 días después del inicio de sesión) y los datos del usuario autenticado.
 
 <p align="center">
   <img src="./assets/img/sprint/serenia-api-img/post-sessions-response.png" alt="Respuesta 201 de POST /api/v1/sessions" width="900">
 </p>
-<p align="center"><em>Imagen 132. Respuesta 201 de POST /api/v1/sessions.</em></p>
+<p align="center"><em>Imagen 144. Respuesta 201 de POST /api/v1/sessions.</em></p>
 
 **Autorización con el token Bearer.** Se pega el token en el botón **Authorize** (esquema `bearerAuth`, *http, Bearer*). El diálogo confirma el estado *Authorized* y oculta el valor del token; a partir de ese momento Swagger UI envía la cabecera `Authorization: Bearer <token>` en cada petición.
 
 <p align="center">
   <img src="./assets/img/sprint/serenia-api-img/swagger-authorize.png" alt="Diálogo Authorize de Swagger UI con el token Bearer aplicado" width="900">
 </p>
-<p align="center"><em>Imagen 133. Diálogo Authorize de Swagger UI con el token Bearer aplicado.</em></p>
+<p align="center"><em>Imagen 145. Diálogo Authorize de Swagger UI con el token Bearer aplicado.</em></p>
 
 **Generación de un código de invitación (`POST /api/v1/care-circles/{careCircleId}/invitation-codes`).** Con el token de Rosa y el identificador de su círculo de cuidado (`2e7a5bda-fc5c-4b40-8639-35f166d32b22`), la API responde `201` con el código `KQ6TEM76` en estado `PENDING` y su fecha de vencimiento `expiresAt`. La captura incluye el *Curl* equivalente con la cabecera `Authorization`.
 
 <p align="center">
   <img src="./assets/img/sprint/serenia-api-img/post-invitation-codes-response.png" alt="Respuesta 201 de POST /api/v1/care-circles/{careCircleId}/invitation-codes" width="900">
 </p>
-<p align="center"><em>Imagen 134. Respuesta 201 de POST /api/v1/care-circles/{careCircleId}/invitation-codes.</em></p>
+<p align="center"><em>Imagen 146. Respuesta 201 de POST /api/v1/care-circles/{careCircleId}/invitation-codes.</em></p>
 
 **Canje del código por un familiar (`POST /api/v1/family-links`).** Con el token de la hija (rol `DISTANT_RELATIVE`), se envía el código `KQ6TEM76` y la etiqueta de parentesco `hija`. La API responde `201` y establece el vínculo `ACTIVE` entre la familiar (`relativeId`) y el círculo de cuidado de Rosa (`careCircleId`).
 
 <p align="center">
   <img src="./assets/img/sprint/serenia-api-img/post-family-links-response.png" alt="Respuesta 201 de POST /api/v1/family-links" width="900">
 </p>
-<p align="center"><em>Imagen 135. Respuesta 201 de POST /api/v1/family-links.</em></p>
+<p align="center"><em>Imagen 147. Respuesta 201 de POST /api/v1/family-links.</em></p>
 
-**Botón de ayuda (`POST /api/v1/emergency-alerts`).** Con el token de Rosa, la API registra la emergencia y responde `201` con la alerta de tipo `EMERGENCY` en estado `DISPATCHED` y `deliveryConfirmed: true`, lo que indica que la familia vinculada fue notificada. Los campos de reconocimiento y resolución permanecen en `null` hasta que un familiar atienda la alerta.
+**Botón de ayuda (`POST /api/v1/emergency-alerts`).** Con el token de Rosa, la API registra la emergencia y responde `201` con la alerta de tipo `EMERGENCY` en estado `DISPATCHED` y `deliveryConfirmed: true`, lo que indica que la alerta quedó registrada para cada familiar vinculado y disponible en la sección Alertas de su aplicación. Los campos de reconocimiento y resolución permanecen en `null` hasta que un familiar atienda la alerta.
 
 <p align="center">
   <img src="./assets/img/sprint/serenia-api-img/post-emergency-alerts-response.png" alt="Respuesta 201 de POST /api/v1/emergency-alerts" width="900">
 </p>
-<p align="center"><em>Imagen 136. Respuesta 201 de POST /api/v1/emergency-alerts.</em></p>
+<p align="center"><em>Imagen 148. Respuesta 201 de POST /api/v1/emergency-alerts.</em></p>
 
 **Respuesta de error de validación.** Al enviar un correo inválido (`no-es-un-correo`) y una contraseña de 3 caracteres, la API responde `400` con el objeto de error `{ code, message, details }`: `code` es `VALIDATION_ERROR` y `details` lista los campos incumplidos (*Field password: La contraseña debe tener entre 8 y 72 caracteres; Field email: Debe ser un correo electrónico válido*).
 
 <p align="center">
   <img src="./assets/img/sprint/serenia-api-img/error-400-response.png" alt="Respuesta de error 400 de POST /api/v1/users" width="900">
 </p>
-<p align="center"><em>Imagen 137. Respuesta de error 400 de POST /api/v1/users.</em></p>
+<p align="center"><em>Imagen 149. Respuesta de error 400 de POST /api/v1/users.</em></p>
 
 **Respuesta de error de conflicto.** Al registrar un correo que ya existe, la API responde `409` con `code: "USER_CONFLICT"` y el detalle `user.email.already.registered`, tal como se documenta para este endpoint (*Email already registered*).
 
 <p align="center">
   <img src="./assets/img/sprint/serenia-api-img/post-users-409.png" alt="Respuesta de error 409 de POST /api/v1/users" width="900">
 </p>
-<p align="center"><em>Imagen 138. Respuesta de error 409 de POST /api/v1/users.</em></p>
+<p align="center"><em>Imagen 150. Respuesta de error 409 de POST /api/v1/users.</em></p>
 
 **Repositorio y commits relacionados con la documentación**
 
@@ -9214,6 +9742,8 @@ Las siguientes capturas muestran la interacción con la documentación OpenAPI d
 | `2702159` | Documentación OpenAPI del contexto Social Companionship |
 | `428f213` | Documentación OpenAPI del contexto Wellbeing Monitoring |
 
+<p align="center"><i>Tabla 327. Commits de documentación de los Web Services del Sprint 1.</i></p>
+
 #### 4.2.1.8. Software Deployment Evidence for Sprint Review
 
 Durante el Sprint 1 el equipo realizó el despliegue de los dos productos digitales que forman parte del alcance de esta iteración: la **Landing Page** de Serenia, publicada en Netlify, y los **Web Services** (Serenia Platform), desplegados en Microsoft Azure como un contenedor Docker sobre Azure App Service, con base de datos MySQL administrada y almacenamiento de archivos multimedia en Azure Blob Storage. Ambos despliegues se configuraron a partir de los repositorios de la organización de GitHub del equipo (`upc-pre-202620-1acc0238-4945-vitalcare`): `serenia-website` para la Landing Page y `serenia-platform` para los Web Services.
@@ -9224,6 +9754,8 @@ Las actividades realizadas comprendieron la creación de cuentas y recursos en l
 |---|---|---|---|
 | Landing Page | Netlify (despliegue continuo desde GitHub) | Desplegada | [https://sereniawebsite.netlify.app](https://sereniawebsite.netlify.app/) |
 | Web Services (Serenia Platform) | Azure App Service (contenedor Docker) | Desplegados | [https://serenia-platform.azurewebsites.net/swagger-ui/index.html](https://serenia-platform.azurewebsites.net/swagger-ui/index.html) |
+
+<p align="center"><i>Tabla 328. Estado del despliegue de los productos digitales en el Sprint 1.</i></p>
 
 
 ---
@@ -9244,6 +9776,8 @@ Desde la opción de importar un proyecto existente, se conectó Netlify con el p
 
 ![Selección del repositorio serenia-website en Netlify](./assets/img/sprint/capturas-azure-sprint1/serenia-deploy-img/netlify-import-repo.jpg)
 
+<p align="center"><i>Imagen 151. Selección del repositorio serenia-website en Netlify.</i></p>
+
 **1.3. Configuración del proyecto y del build**
 
 Se configuró el proyecto `sereniawebsite` con la rama `main` como fuente de despliegue de producción. Los parámetros de construcción definidos fueron:
@@ -9252,6 +9786,8 @@ Se configuró el proyecto `sereniawebsite` con la rama `main` como fuente de des
 |---|---|
 | Repositorio | `upc-pre-202620-1acc0238-4945-vitalcare/serenia-website` |
 | Rama de producción | `main` |
+
+<p align="center"><i>Tabla 329. Parámetros de configuración del proyecto en Netlify.</i></p>
 
 
 **1.4. Despliegue automático (CI/CD) y verificación en producción**
@@ -9262,11 +9798,15 @@ El sitio quedó publicado con el dominio asignado `sereniawebsite.netlify.app`, 
 
 ![Panel del proyecto sereniawebsite en Netlify con el despliegue publicado](./assets/img/sprint/capturas-azure-sprint1/serenia-deploy-img/netlify-production.jpg)
 
+<p align="center"><i>Imagen 152. Panel del proyecto sereniawebsite en Netlify con el despliegue publicado.</i></p>
+
 **1.5. Verificación de la Landing Page en producción**
 
 Se comprobó que todas las secciones de la Landing Page de Serenia se visualizaran correctamente en el navegador desde la URL pública, incluyendo el diseño responsivo y los estilos aplicados: [https://sereniawebsite.netlify.app](https://sereniawebsite.netlify.app/).
 
 ![Landing Page de Serenia en producción](./assets/img/labeling-system/landing-hero.png)
+
+<p align="center"><i>Imagen 153. Landing page de Serenia en producción.</i></p>
 
 ---
 
@@ -9286,7 +9826,11 @@ Se creó el grupo de recursos `serenia-rg`, que agrupa los cinco recursos de Ser
 | `sereniaplatformacr` | Container Registry | Almacena la imagen Docker |
 | `sereniaplatformsa` | Cuenta de almacenamiento | Archivos multimedia (audios y fotos) |
 
+<p align="center"><i>Tabla 330. Recursos del grupo serenia-rg en Azure.</i></p>
+
 ![Grupo de recursos serenia-rg en Azure](./assets/img/sprint/capturas-azure-sprint1/serenia-deploy-img/azure-resource-group.png)
+
+<p align="center"><i>Imagen 154. Grupo de recursos serenia-rg en Azure.</i></p>
 
 **2.2. Provisión de Azure Database for MySQL**
 
@@ -9294,11 +9838,15 @@ Se creó el servidor flexible `serenia-mysql` y, dentro de él, la base de datos
 
 ![Servidor serenia-mysql y base de datos serenia](./assets/img/sprint/capturas-azure-sprint1/serenia-deploy-img/azure-mysql.png)
 
+<p align="center"><i>Imagen 155. Servidor serenia-mysql y base de datos serenia.</i></p>
+
 **2.3. Configuración de red y seguridad de la base de datos**
 
 En la sección de redes de `serenia-mysql` se verificó que la conexión TLS/SSL es obligatoria de forma predeterminada, en línea con la conexión segura (`useSSL=true`) que usa el backend. Se habilitó el acceso público al servidor con reglas de firewall y la opción *Permitir acceso público a este servidor desde cualquier servicio de Azure*, que permite que el App Service se conecte a la base de datos.
 
 ![Configuración de red de serenia-mysql](./assets/img/sprint/capturas-azure-sprint1/serenia-deploy-img/azure-mysql-firewall.png)
+
+<p align="center"><i>Imagen 156. Configuración de red de serenia-mysql.</i></p>
 
 **2.4. Creación de la cuenta de almacenamiento (Azure Blob Storage)**
 
@@ -9306,17 +9854,23 @@ Se creó la cuenta de almacenamiento `sereniaplatformsa` con el contenedor `sere
 
 ![Cuenta de almacenamiento y contenedor serenia-media](./assets/img/sprint/capturas-azure-sprint1/serenia-deploy-img/azure-storage.png)
 
+<p align="center"><i>Imagen 157. Cuenta de almacenamiento y contenedor serenia-media.</i></p>
+
 **2.5. Publicación de la imagen Docker en Azure Container Registry**
 
 Se construyó la imagen Docker del backend a partir del repositorio `serenia-platform` y se publicó en el registro `sereniaplatformacr`, en el repositorio `serenia-platform`, con las etiquetas `1.0.0` y `tb1`. Ambas etiquetas apuntan a la misma imagen (mismo digest), publicada el 9 de octubre de 2026.
 
 ![Imagen serenia-platform con las etiquetas 1.0.0 y tb1 en Container Registry](./assets/img/sprint/capturas-azure-sprint1/serenia-deploy-img/azure-registry.png)
 
+<p align="center"><i>Imagen 158. Imagen serenia-platform con las etiquetas 1.0.0 y tb1 en Container Registry.</i></p>
+
 **2.6. Creación y configuración del Azure App Service**
 
 Se creó la aplicación web `serenia-platform-api` sobre Linux, con el plan `serenia-plan` (B1) y modelo de publicación **Contenedor**, tomando como origen la imagen `sereniaplatformacr.azurecr.io/serenia-platform:tb1`. El servicio se encuentra en estado **En ejecución** y su estado en tiempo de ejecución es **Correcto**. El dominio predeterminado asignado es `serenia-platform.azurewebsites.net`.
 
 ![Azure App Service serenia-platform-api en ejecución](./assets/img/sprint/capturas-azure-sprint1/serenia-deploy-img/azure-app-service.png)
+
+<p align="center"><i>Imagen 159. Azure App Service serenia-platform-api en ejecución.</i></p>
 
 **2.7. Configuración de las variables de entorno**
 
@@ -9332,7 +9886,11 @@ Se configuraron en el App Service las variables de entorno que consume el backen
 | `MEDIA_STORAGE_PROVIDER` | Proveedor de almacenamiento de archivos (Azure Blob Storage) |
 | `DOCKER_REGISTRY_SERVER_URL`, `DOCKER_REGISTRY_SERVER_USERNAME`, `DOCKER_REGISTRY_SERVER_PASSWORD` | Credenciales con las que App Service descarga la imagen desde Container Registry |
 
+<p align="center"><i>Tabla 331. Variables de entorno configuradas en el App Service.</i></p>
+
 ![Variables de entorno del App Service](./assets/img/sprint/capturas-azure-sprint1/serenia-deploy-img/azure-app-settings.png)
+
+<p align="center"><i>Imagen 160. Variables de entorno del App Service.</i></p>
 
 **2.8. Verificación del despliegue**
 
@@ -9344,7 +9902,11 @@ Se verificó que el servicio respondiera y que la documentación OpenAPI estuvie
 | Especificación OpenAPI | `https://serenia-platform.azurewebsites.net/v3/api-docs` |
 | URL base de la API | `https://serenia-platform.azurewebsites.net/api/v1` |
 
+<p align="center"><i>Tabla 332. URL de verificación de los Web Services desplegados.</i></p>
+
 ![Swagger UI de Serenia Platform en el entorno desplegado](./assets/img/sprint/capturas-azure-sprint1/serenia-deploy-img/azure-swagger.png)
+
+<p align="center"><i>Imagen 161. Swagger UI de Serenia Platform en el entorno desplegado.</i></p>
 
 ---
 
@@ -9353,6 +9915,8 @@ Se verificó que el servicio respondiera y que la documentación OpenAPI estuvie
 Los repositorios de las aplicaciones móviles del proyecto, `serenia-mobile-android`, se encuentran en la misma organización de GitHub y se ha desarrollado en Android Studio.
 
 ![Aplicación móvil de Serenia](./assets/img/sprint/serenia-app.png)
+
+<p align="center"><i>Imagen 162. Aplicación móvil de Serenia.</i></p>
 
 ---
 
@@ -9363,12 +9927,16 @@ Los repositorios de las aplicaciones móviles del proyecto, `serenia-mobile-andr
 | Landing Page | `upc-pre-202620-1acc0238-4945-vitalcare/serenia-website` | https://sereniawebsite.netlify.app |
 | Web Services | `upc-pre-202620-1acc0238-4945-vitalcare/serenia-platform` | https://serenia-platform.azurewebsites.net/swagger-ui/index.html |
 
+<p align="center"><i>Tabla 333. Resumen de enlaces de despliegue del Sprint 1.</i></p>
+
 #### 4.2.1.9. Team Collaboration Insights during Sprint
 Durante el Sprint 1 el equipo mantuvo un flujo de trabajo colaborativo y organizado aplicando la estrategia de control de versiones GitFlow. Todo el desarrollo tanto de la documentación del informe,Landing Page y backend se trabajó en ramas independientes (feature branches), integrando los cambios exclusivamente
 mediante Pull Requests hacia la rama principal. Esto garantizó la revisión por pares y la trazabilidad de cada contribución individual.
 A continuación se presentan los analíticos de colaboración extraídos de GitHub Insights para ambos repositorios durante el período del Sprint 1.
 
 ![insight](./assets/img/insights/insights1.png)
+
+<p align="center"><i>Imagen 163. GitHub Insights del repositorio serenia-report durante el Sprint 1.</i></p>
 
 **Resumen de actividad: Repositorio serenia-report**
 Top Committers: Repositorio serenia-report
@@ -9378,11 +9946,15 @@ equipo.
 
 ![insight](./assets/img/insights/insights3.png)
 
+<p align="center"><i>Imagen 164. Pull requests mergeados en el repositorio serenia-report durante el Sprint 1.</i></p>
+
 Pull Requests mergeados: Repositorio serenia-report
 Se gestionaron los Pull Requests mergeados durante el Sprint, cubriendo la documentación de todos los capítulos del informe, incluyendo correcciones de
 wireflows, actualización de mockups, evidencias de desarrollo y backlog del Sprint 1.
 
 ![insight](./assets/img/insights/insights2.png)
+
+<p align="center"><i>Imagen 165. Top committers del repositorio serenia-report durante el Sprint 1.</i></p>
 
 **Resumen de actividad: Repositorio serenia-website (Landing Page)**
 Los 5 integrantes del equipo participaron en la implementación de la Landing Page, cada uno responsable de una o más secciones mediante feature branches
@@ -9390,11 +9962,15 @@ independientes.
 
 ![insight](./assets/img/insights/insights4.png)
 
+<p align="center"><i>Imagen 166. GitHub Insights del repositorio serenia-website durante el Sprint 1.</i></p>
+
 
 **Resumen de actividad: Repositorio serenia-platform (backend)**
 Los 5 integrantes del equipo participaron en la implementación de la plataforma, cada uno responsable de un bounded conext
 
 ![insight](./assets/img/insights/insights5.png)
+
+<p align="center"><i>Imagen 167. GitHub Insights del repositorio serenia-platform durante el Sprint 1.</i></p>
 
 ### 4.2.2. Sprint 2
 #### 4.2.2.1. Sprint Planning 2
@@ -9402,16 +9978,21 @@ Los 5 integrantes del equipo participaron en la implementación de la plataforma
 |---|---|
 | **Sprint Planning Background** | 
 | Date | 2026-11-07 |
+| Sprint Period | 2026-10-11 al 2026-11-13 |
+| Evidence Cut-off | 2026-11-13. Versiones evaluadas: backend v2.0.0 (2026-11-12), aplicación Android v2.0.0 y aplicación Flutter v1.0.0 (2026-11-13). |
 | Time | 11:00 AM |
 | Location | Universidad Peruana de Ciencias Aplicadas - Pabellon L |
 | Prepared By | Gallardo Morales, Carla Alejandra |
 | Attendees (to planning meeting) | Contreras Torres, Arturo Valentino / Gallardo Morales, Carla Alejandra /Garcia Paredes, Victor Manuel / Salinas Guzman, Brianna Cristina / Sandoval Aiquipa, Kelber Yamir |
 | Sprint 1 Review summary | En el Sprint 1 se completaron las 17 historias comprometidas (64 story points), y todas las tareas del Sprint Backlog 1 quedaron en estado Done. Se publicó la Landing Page en Netlify (US23, versión v1.0.0). También se construyó cerca del 70 % del backend Serenia Platform con Spring Boot y DDD, organizado en seis bounded contexts, y se desplegó en Azure App Service como contenedor Docker. La API quedó documentada en Swagger UI con 56 endpoints agrupados en 17 recursos. Quedaron implementados IAM (TS01, TS02), Care Circle (TS03), Daily Check-in (TS04) y la lógica de alertas de emergencia (NF02). En paralelo, la aplicación móvil avanzó con sus pantallas organizadas por funcionalidad. |
-| Sprint 1 Restrospective summary | Funcionó bien: GitFlow con ramas feature/ y Pull Requests revisados. Separar el código por bounded context permitió que los 5 integrantes trabajaran en paralelo sin conflictos, y el despliegue con Docker se resolvió pronto. Por mejorar: no se integraron pruebas automatizadas, ya que la validación fue solo manual. La mayoría de los commits se concentró en los últimos días del sprint (7 y 8 de octubre). Además, algunos encabezados y secciones del informe tuvieron que corregirse después. Acuerdos para el Sprint 2: agregar pruebas unitarias e de integración desde el inicio, repartir los commits a lo largo de todo el sprint y revisar el formato del informe antes del merge a develop. |
+| Sprint 1 Restrospective summary | Funcionó bien: GitFlow con ramas feature/ y Pull Requests revisados. Separar el código por bounded context permitió que los 5 integrantes trabajaran en paralelo sin conflictos, y el despliegue con Docker se resolvió pronto. Por mejorar: no se integraron pruebas automatizadas, ya que la validación fue solo manual. La mayoría de los commits se concentró en los últimos días del sprint (7 y 8 de octubre). Además, algunos encabezados y secciones del informe tuvieron que corregirse después. Acuerdos para el Sprint 2:  repartir los commits a lo largo de todo el sprint y revisar el formato del informe antes del merge a develop. |
 | **Sprint Goal & User Stories** | 
 | Sprint 2 Goal |  Nuestro objetivo es ampliar el acompañamiento a distancia de Serenia con alertas por inactividad del check-in, sugerencias de acción ante patrones de malestar, la asignación y consulta de turnos de atención entre familiares, el historial de check-ins y un modo simplificado de interfaz para el adulto mayor. Creemos que esto da a los familiares mayor tranquilidad y capacidad de reacción, y que permite al adulto mayor usar la aplicación sin experiencia tecnológica previa. Esto se confirmará cuando el familiar reciba una alerta al no registrarse el check-in del día, consulte el historial y el turno vigente desde el panel de estado, y el adulto mayor complete su check-in en modo simplificado sin ayuda.|
-| Sprint 2 Velocity | 80 |
+| Sprint 2 Velocity | 79 |
 | Sum of Story Points | 79 |
+
+<p align="center"><i>Tabla 334. Sprint Planning del Sprint 2.</i></p>
+
 #### 4.2.2.2. Aspect Leaders and Collaborators
 
 Durante el Sprint 2, el equipo distribuyó sus responsabilidades considerando la evolución del backend, el desarrollo de las aplicaciones móviles y las actividades de seguimiento y validación. Se mantuvo una organización colaborativa en la que cada integrante asumió responsabilidades específicas, permitiendo avanzar paralelamente en los diferentes componentes de Serenia.
@@ -9420,15 +10001,17 @@ A continuación, se presenta la matriz Leadership-and-Collaboration (LACX), que 
 
 | Team Member (Last Name, First Name) | GitHub Username | Backend & API Leader (L) / Collaborator (C) | Android Application Leader (L) / Collaborator (C) | Flutter Application Leader (L) / Collaborator (C) | Agile, Testing & Execution Leader (L) / Collaborator (C) | Cloud & Documentation Leader (L) / Collaborator (C) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Contreras Torres, Arturo Valentino | Arturouu | L | L | — | — | C |
-| Gallardo Morales, Carla Alejandra | Carlsss28 | C | — | — | C | L |
-| García Paredes, Victor Manuel | vicmacode | C | C | — | — | C |
-| Salinas Guzman, Brianna Cristina | brianna-salinas | — | C | — | — | — |
-| Sandoval Aiquipa, Kelber Yamir | Kyesei | — | — | L | L | — |
+| Contreras Torres, Arturo Valentino | Arturouu | L | L | L | - | C |
+| Gallardo Morales, Carla Alejandra | Carlsss28 | C | - | C | C | L |
+| García Paredes, Victor Manuel | vicmacode | C | C | C | - | C |
+| Salinas Guzman, Brianna Cristina | brianna-salinas | - | C | C | - | - |
+| Sandoval Aiquipa, Kelber Yamir | Kyesei | - | - | C | L | - |
 
-*L: Leader (responsable principal). C: Collaborator (colaborador). —: sin responsabilidad individual registrada en esta distribución.*
+<p align="center"><i>Tabla 335. Matriz Leadership-and-Collaboration (LACX) del Sprint 2.</i></p>
 
-La distribución considera las contribuciones registradas en los repositorios, especialmente las actividades de desarrollo Android, correcciones del backend, mejoras de accesibilidad y documentación técnica. En particular, Kelber Sandoval estuvo a cargo del seguimiento del Sprint Backlog, la recopilación de evidencias de validación y ejecución, y el desarrollo de la vista de inicio de la aplicación Flutter.
+*L: Leader (responsable principal). C: Collaborator (colaborador). -: sin responsabilidad individual registrada en esta distribución.*
+
+La distribución considera las contribuciones registradas en los repositorios, especialmente las actividades de desarrollo Android y Flutter, correcciones del backend, mejoras de accesibilidad y documentación técnica. En particular, Kelber Sandoval estuvo a cargo del seguimiento del Sprint Backlog, la recopilación de evidencias de validación y ejecución, y la documentación del repositorio de la aplicación Flutter.
 
 #### 4.2.2.3. Sprint Backlog 2
 
@@ -9440,9 +10023,9 @@ A continuación, se presenta el Board de Trello utilizado durante el Sprint 2, d
 
 <div align="center">
 
-![Evidencia de Trello](assets/img/sprint-2/trello-board.png)
+![Evidencia de Trello](assets/img/insight-sprint3/trello.png)
 
-<br/><i>Imagen X. Board de Trello correspondiente al Sprint 2.</i>
+<br/><i>Imagen 168. Board de Trello correspondiente al Sprint 2.</i>
 
 </div>
 
@@ -9450,33 +10033,35 @@ El Sprint Backlog estuvo conformado por las siguientes historias de usuario y t�
 
 | Sprint # | User Story Id | User Story Title | Work-Item / Task Id | Work-Item / Task Title | Description | Estimation (Story Points) | Assigned To | Status (Todo / InProcess / To-Review / Done) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Sprint 2 | US16 | Alerta por inactividad del check-in | — | — | Notificar a los familiares cuando el adulto mayor no registre su check-in dentro del plazo establecido. | 5 | Arturo Contreras | Done |
-| Sprint 2 | US18 | Sugerencia de acción por patrón de malestar | — | — | Proporcionar sugerencias a los familiares cuando se detecten patrones de ánimo bajo. | 5 | Arturo Contreras | Done |
-| Sprint 2 | US20 | Asignación de turnos de atención | — | — | Permitir que los familiares organicen y asignen turnos de atención. | 5 | Arturo Contreras | Done |
-| Sprint 2 | NF03 | Control de acceso a los datos de bienestar | — | — | Restringir el acceso a la información de bienestar según los permisos del usuario. | 5 | Victor García | Done |
-| Sprint 2 | TS06 | Gestión de mensajes de audio | — | — | Gestionar la creación, almacenamiento, publicación y consulta de mensajes de audio. | 5 | Carla Gallardo | Done |
-| Sprint 2 | TS08 | Gestión de alertas de emergencia | — | — | Gestionar la generación, reconocimiento y resolución de alertas de emergencia. | 5 | Victor García | Done |
-| Sprint 2 | TS09 | Gestión del panel de estado | — | — | Gestionar la información presentada en el panel de seguimiento del adulto mayor. | 5 | Victor García | Done |
-| Sprint 2 | TS10 | Gestión de alertas de inactividad | — | — | Gestionar las alertas generadas por la falta de respuesta a los check-ins. | 5 | Kelber Sandoval | Done |
-| Sprint 2 | TS11 | Gestión de turnos de atención | — | — | Gestionar el registro, consulta y reasignación de turnos familiares. | 5 | Carla Gallardo | Done |
-| Sprint 2 | TS13 | Gestión de indicadores de bienestar | — | — | Gestionar los indicadores utilizados para identificar patrones de bienestar. | 5 | Kelber Sandoval | Done |
-| Sprint 2 | US06 | Rotación de preguntas del check-in | — | — | Variar las preguntas presentadas al adulto mayor durante los check-ins diarios. | 3 | Arturo Contreras | Done |
-| Sprint 2 | US08 | Modo simplificado de interfaz | — | — | Ofrecer una interfaz simplificada que facilite la interacción del adulto mayor. | 3 | Kelber Sandoval | Done |
-| Sprint 2 | US17 | Historial de check-ins del adulto mayor | — | — | Permitir consultar los registros históricos de los check-ins realizados. | 3 | Carla Gallardo | Done |
-| Sprint 2 | NF04 | Usabilidad sin experiencia tecnológica previa | — | — | Facilitar la utilización de la solución por personas con poca experiencia tecnológica. | 3 | Brianna Salinas | Done |
-| Sprint 2 | TS07 | Gestión de recordatorios de contacto social | — | — | Gestionar la programación y seguimiento de recordatorios de contacto social. | 3 | Brianna Salinas | Done |
-| Sprint 2 | TS12 | Gestión de notas compartidas | — | — | Gestionar la creación, consulta y modificación de notas compartidas entre familiares. | 3 | Kelber Sandoval | Done |
-| Sprint 2 | US25 | Navegación y diseño responsive del sitio | — | — | Mejorar la navegación y adaptación de la página web a distintos tamaños de pantalla. | 3 | Victor García | Done |
-| Sprint 2 | US03 | Registro de respuesta del check-in diario | — | — | Permitir registrar la respuesta y el estado de ánimo del adulto mayor. | 2 | Kelber Sandoval | Done |
-| Sprint 2 | US05 | Configuración del horario del check-in | — | — | Permitir configurar el horario de presentación del check-in diario. | 2 | Brianna Salinas | Done |
-| Sprint 2 | US07 | Pausa diaria de preguntas | — | — | Permitir pausar temporalmente las preguntas del check-in durante el día. | 2 | Kelber Sandoval | Done |
-| Sprint 2 | US21 | Consulta del turno de atención vigente | — | — | Permitir consultar el turno de atención asignado a los familiares. | 2 | Victor García | Done |
+| Sprint 2 | US16 | Alerta por inactividad del check-in | T2-01 | Reconocimiento y resolución de alertas de inactividad | Notificar a los familiares cuando el adulto mayor no registre su check-in dentro del plazo establecido. | 5 | Arturo Contreras | Done |
+| Sprint 2 | US18 | Sugerencia de acción por patrón de malestar | T2-02 | Sugerencias de bienestar y pequeñas victorias | Proporcionar sugerencias a los familiares cuando se detecten patrones de ánimo bajo. | 5 | Arturo Contreras | Done |
+| Sprint 2 | US20 | Asignación de turnos de atención | T2-03 | Registro de turnos de atención del círculo | Permitir que los familiares organicen y asignen turnos de atención. | 5 | Arturo Contreras | Done |
+| Sprint 2 | NF03 | Control de acceso a los datos de bienestar | T2-04 | Protección de los endpoints con autenticación y vínculo activo | Restringir el acceso a la información de bienestar según los permisos del usuario. | 5 | Victor García | Done |
+| Sprint 2 | TS06 | Gestión de mensajes de audio | T2-05 | Servicio de mensajes de audio del círculo | Gestionar la creación, almacenamiento, publicación y consulta de mensajes de audio. | 5 | Carla Gallardo | Done |
+| Sprint 2 | TS08 | Gestión de alertas de emergencia | T2-06 | Servicio de alertas de emergencia | Gestionar la generación, reconocimiento y resolución de alertas de emergencia. | 5 | Victor García | Done |
+| Sprint 2 | TS09 | Gestión del panel de estado | T2-07 | Consulta de check-ins para el panel de estado | Gestionar la información presentada en el panel de seguimiento del adulto mayor. | 5 | Victor García | Done |
+| Sprint 2 | TS10 | Gestión de alertas de inactividad | T2-08 | Servicio de alertas de inactividad | Gestionar las alertas generadas por la falta de respuesta a los check-ins. | 5 | Kelber Sandoval | Done |
+| Sprint 2 | TS11 | Gestión de turnos de atención | T2-09 | Servicio de turnos: registro, consulta y reasignación | Gestionar el registro, consulta y reasignación de turnos familiares. | 5 | Carla Gallardo | Done |
+| Sprint 2 | TS13 | Gestión de indicadores de bienestar | T2-10 | Indicadores de bienestar para las sugerencias | Gestionar los indicadores utilizados para identificar patrones de bienestar. | 5 | Kelber Sandoval | Done |
+| Sprint 2 | US06 | Rotación de preguntas del check-in | T2-11 | Rotación de las preguntas diarias | Variar las preguntas presentadas al adulto mayor durante los check-ins diarios. | 3 | Arturo Contreras | Done |
+| Sprint 2 | US08 | Modo simplificado de interfaz | T2-12 | Modo simplificado en las preferencias del check-in | Ofrecer una interfaz simplificada que facilite la interacción del adulto mayor. | 3 | Kelber Sandoval | Done |
+| Sprint 2 | US17 | Historial de check-ins del adulto mayor | T2-13 | Historial de check-ins con filtro por fechas | Permitir consultar los registros históricos de los check-ins realizados. | 3 | Carla Gallardo | Done |
+| Sprint 2 | NF04 | Usabilidad sin experiencia tecnológica previa | T2-14 | Ajustes de usabilidad de la aplicación del adulto mayor | Facilitar la utilización de la solución por personas con poca experiencia tecnológica. | 3 | Brianna Salinas | Done |
+| Sprint 2 | TS07 | Gestión de recordatorios de contacto social | T2-15 | Servicio de recordatorios de contacto social | Gestionar la programación y seguimiento de recordatorios de contacto social. | 3 | Brianna Salinas | Done |
+| Sprint 2 | TS12 | Gestión de notas compartidas | T2-16 | Servicio de notas compartidas | Gestionar la creación, consulta y modificación de notas compartidas entre familiares. | 3 | Kelber Sandoval | Done |
+| Sprint 2 | US25 | Navegación y diseño responsive del sitio | T2-17 | Navegación responsive de la página web | Mejorar la navegación y adaptación de la página web a distintos tamaños de pantalla. | 3 | Victor García | Done |
+| Sprint 2 | US03 | Registro de respuesta del check-in diario | T2-18 | Registro de la respuesta del check-in | Permitir registrar la respuesta y el estado de ánimo del adulto mayor. | 2 | Kelber Sandoval | Done |
+| Sprint 2 | US05 | Configuración del horario del check-in | T2-19 | Configuración de la hora del check-in | Permitir configurar el horario de presentación del check-in diario. | 2 | Brianna Salinas | Done |
+| Sprint 2 | US07 | Pausa diaria de preguntas | T2-20 | Pausa diaria de las preguntas | Permitir pausar temporalmente las preguntas del check-in durante el día. | 2 | Kelber Sandoval | Done |
+| Sprint 2 | US21 | Consulta del turno de atención vigente | T2-21 | Consulta del turno vigente por rango de fechas | Permitir consultar el turno de atención asignado a los familiares. | 2 | Victor García | Done |
+
+<p align="center"><i>Tabla 336. Sprint Backlog del Sprint 2.</i></p>
 
 **Total de historias comprometidas:** 21.
 
 **Total de Story Points:** 79.
 
-*Nota: El tablero compartido muestra una lista `To-do (sprint 2)` con 21 tarjetas. Los identificadores de tareas individuales, responsables y estados finales deben contrastarse con el detalle completo de Trello. Los guiones indican que no se dispone de esos datos en la captura proporcionada.*
+En el Board de Trello, la lista `Sprint 2` contiene las 21 tarjetas comprometidas y la lista `done(sprint 2)`, las mismas 21 tarjetas terminadas al cierre del sprint.
 
 #### 4.2.2.4. Development Evidence for Sprint Review
 
@@ -9498,6 +10083,32 @@ A continuación, se presentan algunos de los commits más representativos que ev
 | serenia-mobile-flutter | feature/alerts | 5ed7395 | feat(alerts): add alerts list and detail pages. | Implementación de las vistas para consultar las alertas recibidas y visualizar su información detallada. Autor: vicmacode. PR #7. | 13/11/2026 |
 | serenia-mobile-flutter | feature/care-shifts | 33478c4 | feat(circle): add CareShiftsPage | Implementación de la pantalla para consultar y visualizar los turnos de atención familiares. Autor: Carlsss28. PR #12. | 13/11/2026 |
 
+<p align="center"><i>Tabla 337. Commits de desarrollo del Sprint 2.</i></p>
+
+**Alcance terminado por plataforma al cierre del Sprint 2**
+
+Al cierre del Sprint 2, las historias del sprint quedaron terminadas en el backend y en la aplicación Android, y la aplicación Flutter del familiar publicó su primera versión. La Tabla 338 resume lo terminado en cada plataforma y la Tabla 339 detalla, para las historias que el familiar usa desde su aplicación, dónde quedó implementada cada una y cómo se comprobó.
+
+| Plataforma | Terminado en el Sprint 2 | Versión |
+| :--- | :--- | :--- |
+| Backend Serenia Platform | Servicios de todas las historias del sprint: alertas por inactividad (US16, TS10), alertas de emergencia (TS08), historial de check-ins (US17), sugerencias de bienestar (US18, TS13), asignación y consulta de turnos (US20, US21, TS11), mensajes de audio (TS06), recordatorios de contacto social (TS07), notas compartidas (TS12), panel de estado (TS09), preferencias del check-in con horario, pausa y modo simplificado (US05, US07, US08) y control de acceso a los datos de bienestar (NF03). Documentados en Swagger (sección 4.2.2.7). | v2.0.0, desplegada en Azure App Service |
+| Aplicación Android (adulto mayor) | Respuesta del check-in con su estado de ánimo (US03), horario del check-in (US05), preguntas que rotan cada día (US06), pausa diaria (US07), modo simplificado (US08), botón "Pedir ayuda" que se activa al mantenerlo presionado y mensajes de audio con revisión antes de enviarlos. Conectada al backend y distribuida a los testers por Firebase App Distribution. | v2.0.0 |
+| Aplicación Flutter (familiar) | Registro e inicio de sesión del familiar, vinculación con el código de invitación, miembros del círculo, notas compartidas, turnos de atención con el turno de hoy, su asignación y su reasignación (US20, US21), lista y detalle de alertas de emergencia y de inactividad con su reconocimiento y resolución (US16), y cuenta. Conectada al backend. La sección Mensajes presentaba su diseño con datos de ejemplo y la pestaña Inicio, su estructura base. | v1.0.0 |
+
+<p align="center"><i>Tabla 338. Alcance terminado por plataforma al cierre del Sprint 2.</i></p>
+
+| Historia | Servicio en el backend | Pantalla en la aplicación del familiar | Comprobación |
+| :--- | :--- | :--- | :--- |
+| US16. Alerta por inactividad del check-in | `GET /api/v1/alerts` con las alertas `INACTIVITY`, y su reconocimiento y resolución (Sprint 2) | Alertas y detalle de la alerta, Flutter v1.0.0 (Sprint 2) | Swagger (sección 4.2.2.7) y pantallas de alertas (sección 3.1.4.3) |
+| US17. Historial de check-ins del adulto mayor | `GET /api/v1/check-ins` por rango de fechas (Sprint 2) | Historial y detalle del check-in, Flutter, 27/11/2026 (Sprint 3) | Swagger (sección 4.2.2.7) en el Sprint 2; pantalla en el Sprint 3 |
+| US18. Sugerencia de acción por patrón de malestar | `GET /api/v1/wellbeing-suggestions` y su descarte (Sprint 2) | Sugerencia en la pestaña Inicio, Flutter, 30/11/2026 (Sprint 3) | Swagger (sección 4.2.2.7) en el Sprint 2; pantalla en el Sprint 3 |
+| US20. Asignación de turnos de atención | `POST` y `PUT /api/v1/care-circles/{careCircleId}/care-shifts` (Sprint 2) | Turnos y Reasignar turno, Flutter v1.0.0 (Sprint 2) | Swagger (sección 4.2.2.7) y pantallas de turnos (sección 3.1.4.3) |
+| US21. Consulta del turno de atención vigente | `GET /api/v1/care-circles/{careCircleId}/care-shifts` con la fecha de hoy (Sprint 2) | Turno de hoy en Turnos, Flutter v1.0.0 (Sprint 2); también en Inicio desde el 27/11/2026 (Sprint 3) | Swagger (sección 4.2.2.7) y pantallas de turnos (sección 3.1.4.3) |
+
+<p align="center"><i>Tabla 339. Implementación y comprobación de las historias del familiar del Sprint 2.</i></p>
+
+De este modo, US16, US20 y US21 se aceptaron en el Sprint 2 con su recorrido completo, desde el servicio hasta la pantalla del familiar, y US17 y US18 se aceptaron con su servicio en el backend comprobado en Swagger. Sus pantallas en la aplicación del familiar se completaron en el Sprint 3, junto con la pestaña Inicio y la conexión de Mensajes con el backend.
+
 #### 4.2.2.5. Testing Suite Evidence for Sprint Review
 
 Durante el Sprint 2, las actividades de validación se enfocaron en comprobar el comportamiento de los servicios REST y el cumplimiento de las funcionalidades implementadas. Para ello, se realizaron pruebas funcionales manuales mediante la documentación interactiva de Swagger UI, utilizando la opción *Try it out* para ejecutar solicitudes HTTP y verificar las respuestas obtenidas.
@@ -9516,6 +10127,8 @@ A continuación, se presentan las principales pruebas ejecutadas durante el spri
 | Consulta de turnos de atención | `/api/v1/care-circles/{careCircleId}/care-shifts` | GET | 200 OK |
 | Activación del modo simplificado | `/api/v1/check-in-preferences/{preferencesId}/simplified-mode` | PUT | 200 OK |
 | Validación de parámetros obligatorios | `/api/v1/check-ins` | GET | 400 Bad Request |
+
+<p align="center"><i>Tabla 340. Pruebas ejecutadas durante el Sprint 2.</i></p>
 
 **Evidencias de ejecución de pruebas**
 
@@ -9557,39 +10170,36 @@ A continuación, se presentan las evidencias de ejecución de las aplicaciones m
 
 Se presentan las principales vistas de la aplicación Android ejecutándose en el emulador o dispositivo de prueba.
 
-<div align="center">
+<table align="center">
+<tr>
+<td align="center"><img src="assets/img/sprint-2/android-home.png" width="220" alt="Pantalla principal"><br><sub>Pantalla principal</sub></td>
+<td align="center"><img src="assets/img/sprint-2/android-checkin.png" width="220" alt="Check-in diario"><br><sub>Check-in diario</sub></td>
+<td align="center"><img src="assets/img/sprint-2/android-simplified-mode.png" width="220" alt="Modo simplificado"><br><sub>Modo simplificado</sub></td>
+</tr>
+</table>
 
-![Android Home](assets/img/sprint-2/android-home.png)
+<p align="center"><i>Imagen 169. Ejecución de la pantalla principal, el check-in diario y el modo simplificado de la aplicación Android.</i></p>
 
-<br/><i>Imagen X. Ejecución de la pantalla principal de la aplicación Android.</i>
-
-</div>
-
-<div align="center">
-
-![Android Check-in](assets/img/sprint-2/android-checkin.png)
-
-<br/><i>Imagen X. Ejecución de la interfaz del check-in diario.</i>
-
-</div>
-
-<div align="center">
-
-![Android Simplified Mode](assets/img/sprint-2/android-simplified-mode.png)
-
-<br/><i>Imagen X. Ejecución de la interfaz del modo simplificado.</i>
-
-</div>
+<br>
 
 **2. Aplicación Flutter – Familiar a distancia**
 
 Durante este sprint se desarrolló la primera versión de la aplicación multiplataforma, cuya interfaz está orientada a facilitar el seguimiento y acompañamiento del adulto mayor por parte de sus familiares.
 
+<table align="center">
+<tr>
+<td align="center"><img src="assets/img/sprint-2/flutter-home.png" width="220" alt="Pantalla de inicio"><br><sub>Pantalla de inicio</sub></td>
+</tr>
+</table>
+
+<p align="center"><i>Imagen 170. Ejecución de la pantalla de inicio de la aplicación Flutter.</i></p>
+
+**Video de visualización y navegación:** [Aplicaciones móviles - Sprint 2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202414802_upc_edu_pe/IQD9rOsr4MOHTa_iKYUeUYtnAQ3oZhr6xfc-7-YZ3y9kHm0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=OWrUb)
+
 <div align="center">
 
-![Flutter Home](assets/img/sprint-2/flutter-home.png)
-
-<br/><i>Imagen X. Ejecución de la pantalla de inicio de la aplicación Flutter.</i>
+[![Video de visualización y navegación del Sprint 2](assets/img/sprint-2/video-sprint-2.png)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202414802_upc_edu_pe/IQD9rOsr4MOHTa_iKYUeUYtnAQ3oZhr6xfc-7-YZ3y9kHm0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=OWrUb)
+  <br/><i>Imagen 171. Video de visualización y navegación de las aplicaciones Android y Flutter en el Sprint 2.</i>
 
 </div>
 
@@ -9680,6 +10290,8 @@ Durante el Sprint 2 se actualizó la documentación de los Web Services de **Ser
 | Wellbeing Monitoring | GET | `/api/v1/wellbeing-suggestions?olderAdultId={olderAdultId}` | Obtener sugerencias de bienestar activas |
 | Wellbeing Monitoring | POST | `/api/v1/wellbeing-suggestions/{suggestionId}/dismiss?olderAdultId={olderAdultId}` | Descartar sugerencia de bienestar |
 
+<p align="center"><i>Tabla 341. Endpoints documentados en el Sprint 2.</i></p>
+
 ---
 
 ***Relación entre las historias del Sprint 2 y los endpoints***
@@ -9698,6 +10310,8 @@ Durante el Sprint 2 se actualizó la documentación de los Web Services de **Ser
 | TS08 | Gestión de alertas de emergencia | `/api/v1/emergency-alerts` (3 acciones) |
 | TS12 | Gestión de notas compartidas | `/api/v1/care-circles/{careCircleId}/shared-notes` (3 acciones) |
 | NF03 | Control de acceso a los datos de bienestar | Todos los endpoints protegidos con `bearerAuth`; responden `403` si el usuario no es el adulto mayor ni un familiar con vínculo activo |
+
+<p align="center"><i>Tabla 342. Relación entre las historias del Sprint 2 y los endpoints.</i></p>
 
 ---
 
@@ -9789,7 +10403,7 @@ curl -X PUT "https://serenia-platform.azurewebsites.net/api/v1/users/3f2b8c9e-6a
 
 ##### GET `/api/v1/alerts?olderAdultId={olderAdultId}`
 **Parámetros:** Query `olderAdultId`*
-**Response 200:** lista de alertas de ambos tipos, de la más reciente a la más antigua. Cuando el adulto mayor no responde su check-in dentro del plazo, el check-in pasa a `MISSED` y se genera automáticamente una alerta de tipo `INACTIVITY` que se notifica a los familiares vinculados; `checkInId` identifica el check-in perdido.
+**Response 200:** lista de alertas de ambos tipos, de la más reciente a la más antigua. Cuando el adulto mayor no responde su check-in dentro del plazo, el check-in pasa a `MISSED` y se genera automáticamente una alerta de tipo `INACTIVITY` que queda disponible para los familiares vinculados en la sección Alertas de su aplicación; `checkInId` identifica el check-in perdido.
 ```json
 [
   {
@@ -9879,6 +10493,44 @@ Al llamar `GET /api/v1/check-ins?olderAdultId=3f2b8c9e-6a1d-4f0e-9b7a-2c5d8e1f4a
 
 ---
 
+***Casos de aceptación ejecutados en Swagger***
+
+Los siguientes casos se ejecutaron el 2 de diciembre de 2026 contra el backend desplegado en Azure, con cuentas de prueba, y cada uno se asocia a la historia y al escenario de aceptación definidos en la sección 2.4.1.
+
+**Caso 1. Familiar sin vínculo (NF03, Escenario 1: acceso no autorizado denegado)**
+
+- **Criterio:** dado un familiar que intenta acceder a la información de un adulto mayor, cuando el sistema verifica que no existe un vínculo con esa cuenta, entonces deniega el acceso.
+- **Preparación:** el familiar de prueba Pedro Quispe Lara no tiene vínculo con el círculo de la adulta mayor de prueba Elena Rojas; el familiar Marco Rojas sí lo tiene.
+- **Pasos:** con el token de cada familiar, se consultan `GET /api/v1/alerts?olderAdultId={olderAdultId}`, `GET /api/v1/check-ins/today?olderAdultId={olderAdultId}` y `GET /api/v1/care-circles/{careCircleId}/care-shifts?from=2026-12-01&to=2026-12-31`.
+- **Resultado esperado:** `403` para el familiar sin vínculo y `200` para el familiar vinculado.
+- **Resultado obtenido:** Pedro Quispe recibió `403` en las tres consultas, con los detalles `alert.access.denied`, `check.in.access.denied` y `care.circle.access.denied`. Marco Rojas recibió `200` en las tres.
+
+```json
+{
+  "code": "FORBIDDEN",
+  "message": "Operación no permitida: alert.access.denied",
+  "details": "alert.access.denied"
+}
+```
+
+**Caso 2. Turno de atención en una fecha ya cubierta (US20, Escenarios 1 y 2)**
+
+- **Criterio:** dado que existen varios familiares vinculados al mismo adulto mayor, cuando uno se asigna un turno para una fecha, el sistema lo registra y lo hace visible para todos; cuando otro familiar intenta asignarse una fecha que ya cuenta con turno, el sistema rechaza la asignación e informa que la fecha ya está cubierta.
+- **Preparación:** el círculo de la adulta mayor de prueba Elena Rojas tiene dos familiares vinculados, Marco Rojas y Ines Rojas.
+- **Pasos:** Marco envía `POST /api/v1/care-circles/{careCircleId}/care-shifts` con `{ "shiftDate": "2026-12-20" }`. Luego Ines envía la misma fecha, después envía `{ "shiftDate": "2026-12-21" }`, y Marco consulta `GET /api/v1/care-circles/{careCircleId}/care-shifts?from=2026-12-19&to=2026-12-22`.
+- **Resultado esperado:** `201` para el primer turno, `409` para la misma fecha de otro familiar, `201` para una fecha libre, y una lista con los turnos de ambos familiares.
+- **Resultado obtenido:** el turno del 20 de diciembre de Marco respondió `201`. El intento de Ines para esa misma fecha respondió `409` con el código `CARE_SHIFT_CONFLICT` y el detalle `care.shift.date.already.covered`. El turno del 21 de diciembre de Ines respondió `201`, y la consulta devolvió los dos turnos con el `relativeId` de cada familiar.
+
+```json
+{
+  "code": "CARE_SHIFT_CONFLICT",
+  "message": "Conflict with care_shift",
+  "details": "care.shift.date.already.covered"
+}
+```
+
+---
+
 ###### Imágenes de interacción utilizando datos de prueba
 
 Las siguientes capturas muestran la interacción con la documentación OpenAPI desplegada en Azure, usando datos de prueba (la adulta mayor *Rosa Quispe Mamani* y su hija como familiar vinculada). Las peticiones se ejecutaron desde Swagger UI con la opción *Try it out*, después de autorizarse con el token Bearer.
@@ -9890,7 +10542,7 @@ En la cabecera de Swagger UI se observa la nueva descripción de la API: la list
 <p align="center">
   <img src="./assets/img/sprint-2/swagger1.png" alt="Swagger UI de Serenia Platform con la guía de uso de la API" width="900">
 </p>
-<p align="center"><em>Imagen 139. Swagger UI de Serenia Platform con la guía de uso de la API.</em></p>
+<p align="center"><em>Imagen 172. Swagger UI de Serenia Platform con la guía de uso de la API.</em></p>
 
 Subida de la foto de perfil <br>
 
@@ -9899,7 +10551,7 @@ El adulto mayor sube su foto de perfil con `PUT /api/v1/users/{userId}/photo` co
 <p align="center">
   <img src="./assets/img/sprint-2/swagger2.png" alt="Respuesta 200 de PUT /api/v1/users/{userId}/photo" width="900">
 </p>
-<p align="center"><em>Imagen 140. Respuesta 200 de PUT /api/v1/users/{userId}/photo.</em></p>
+<p align="center"><em>Imagen 173. Respuesta 200 de PUT /api/v1/users/{userId}/photo.</em></p>
 
 Historial de check-ins <br>
 
@@ -9908,7 +10560,7 @@ El familiar consulta el historial de check-ins de Rosa con `GET /api/v1/check-in
 <p align="center">
   <img src="./assets/img/sprint-2/swagger3.png" alt="Respuesta 200 de GET /api/v1/check-ins" width="900">
 </p>
-<p align="center"><em>Imagen 141. Respuesta 200 de GET /api/v1/check-ins (historial).</em></p>
+<p align="center"><em>Imagen 174. Respuesta 200 de GET /api/v1/check-ins (historial).</em></p>
 
 Alerta por inactividad del check-in <br>
 
@@ -9917,12 +10569,12 @@ Al no responderse el check-in del día dentro del plazo, se genera una alerta `I
 <p align="center">
   <img src="./assets/img/sprint-2/swagger4.png" alt="Respuesta 200 de GET /api/v1/alerts con una alerta de inactividad" width="900">
 </p>
-<p align="center"><em>Imagen 142. Respuesta 200 de GET /api/v1/alerts con una alerta de inactividad.</em></p>
+<p align="center"><em>Imagen 175. Respuesta 200 de GET /api/v1/alerts con una alerta de inactividad.</em></p>
 
 <p align="center">
   <img src="./assets/img/sprint-2/swagger5.png" alt="Respuesta 200 de POST /api/v1/inactivity-alerts/{alertId}/acknowledge" width="900">
 </p>
-<p align="center"><em>Imagen 143. Respuesta 200 de POST /api/v1/inactivity-alerts/{alertId}/acknowledge.</em></p>
+<p align="center"><em>Imagen 176. Respuesta 200 de POST /api/v1/inactivity-alerts/{alertId}/acknowledge.</em></p>
 
 Sugerencias de bienestar <br>
 
@@ -9931,7 +10583,7 @@ El familiar consulta las sugerencias activas con `GET /api/v1/wellbeing-suggesti
 <p align="center">
   <img src="./assets/img/sprint-2/swagger6.png" alt="Respuesta 200 de GET /api/v1/wellbeing-suggestions" width="900">
 </p>
-<p align="center"><em>Imagen 144. Respuesta 200 de GET /api/v1/wellbeing-suggestions.</em></p>
+<p align="center"><em>Imagen 177. Respuesta 200 de GET /api/v1/wellbeing-suggestions.</em></p>
 
 Asignación y consulta de turnos de atención <br>
 
@@ -9940,12 +10592,12 @@ La hija se asigna un turno con `POST /api/v1/care-circles/{careCircleId}/care-sh
 <p align="center">
   <img src="./assets/img/sprint-2/swagger8.png" alt="Respuesta 201 de POST /api/v1/care-circles/{careCircleId}/care-shifts" width="900">
 </p>
-<p align="center"><em>Imagen 145. Respuesta 201 de POST /api/v1/care-circles/{careCircleId}/care-shifts.</em></p>
+<p align="center"><em>Imagen 178. Respuesta 201 de POST /api/v1/care-circles/{careCircleId}/care-shifts.</em></p>
 
 <p align="center">
   <img src="./assets/img/sprint-2/swagger9.png" alt="Respuesta 200 de GET /api/v1/care-circles/{careCircleId}/care-shifts" width="900">
 </p>
-<p align="center"><em>Imagen 146. Respuesta 200 de GET /api/v1/care-circles/{careCircleId}/care-shifts.</em></p>
+<p align="center"><em>Imagen 179. Respuesta 200 de GET /api/v1/care-circles/{careCircleId}/care-shifts.</em></p>
 
 Modo simplificado de interfaz <br>
 
@@ -9954,7 +10606,7 @@ Rosa activa el modo simplificado con `PUT /api/v1/check-in-preferences/{preferen
 <p align="center">
   <img src="./assets/img/sprint-2/swagger10.png" alt="Respuesta 200 de PUT /api/v1/check-in-preferences/{preferencesId}/simplified-mode" width="900">
 </p>
-<p align="center"><em>Imagen 147. Respuesta 200 de PUT /api/v1/check-in-preferences/{preferencesId}/simplified-mode.</em></p>
+<p align="center"><em>Imagen 180. Respuesta 200 de PUT /api/v1/check-in-preferences/{preferencesId}/simplified-mode.</em></p>
 
 Respuesta de error por parámetro faltante <br>
 
@@ -9963,7 +10615,7 @@ Al consultar el historial sin enviar `from` ni `to`, la API responde `400` con `
 <p align="center">
   <img src="./assets/img/sprint-2/swagger11.png" alt="Respuesta de error 400 por parámetro faltante" width="900">
 </p>
-<p align="center"><em>Imagen 148. Respuesta de error 400 por parámetro faltante.</em></p>
+<p align="center"><em>Imagen 181. Respuesta de error 400 por parámetro faltante.</em></p>
 
 ---
 
@@ -9982,6 +10634,8 @@ Al consultar el historial sin enviar `from` ni `to`, la API responde `400` con `
 | `0391681` | 2026-11-11 | vicmacode | Se deja un único enlace al repositorio en la documentación OpenAPI |
 | `479b3ad` | 2026-11-11 | vicmacode | Respuesta `400` cuando falta un parámetro de la petición o tiene un valor inválido |
 
+<p align="center"><i>Tabla 343. Commits de documentación de los Web Services del Sprint 2.</i></p>
+
 #### 4.2.2.8. Software Deployment Evidence for Sprint Review
 
 Durante el Sprint 2 se publicaron dos de los tres productos de la solución: el backend, que se desplegó en Microsoft Azure con una nueva dirección, y la aplicación Android, que se distribuye a los testers con Firebase App Distribution. La landing page continúa publicada en Netlify, según la sección 4.2.1.8. El procedimiento de cada despliegue se explica en la sección 4.1.4.
@@ -9999,6 +10653,8 @@ El backend `serenia-platform` quedó publicado en https://serenia-platform.azure
 | Consultar un endpoint protegido sin token, por ejemplo `/api/v1/alerts` | Responde 401 Unauthorized, lo que confirma que la API exige el token JWT |
 | Registrar una cuenta desde la aplicación Android contra el servicio | Se crea un usuario con el rol `OLDER_ADULT` y su contraseña queda almacenada cifrada (hash) |
 
+<p align="center"><i>Tabla 344. Verificación del despliegue de los Web Services en el Sprint 2.</i></p>
+
 <br>
 
 **2. Aplicación móvil: distribución con Firebase App Distribution**
@@ -10009,42 +10665,42 @@ La aplicación Android se registró en un proyecto de Firebase y se distribuye a
 
 <div align="center">
   <img src="assets/img/sprint-2/despliegue-android/01-firebase-proyecto.png" alt="Panel del proyecto de Firebase serenia-mobile-android, con el plan Spark." width="700"/>
-  <br/><i>Imagen 149. Panel del proyecto de Firebase serenia-mobile-android, con el plan Spark.</i>
+  <br/><i>Imagen 182. Panel del proyecto de Firebase serenia-mobile-android, con el plan Spark.</i>
 </div>
 
 <br>
 
 <div align="center">
   <img src="assets/img/sprint-2/despliegue-android/02-firebase-registro-app.png" alt="Registro de la aplicación Android con el paquete com.vitalcare.serenia en Firebase." width="700"/>
-  <br/><i>Imagen 150. Registro de la aplicación Android con el paquete com.vitalcare.serenia en Firebase.</i>
+  <br/><i>Imagen 183. Registro de la aplicación Android con el paquete com.vitalcare.serenia en Firebase.</i>
 </div>
 
 <br>
 
 <div align="center">
   <img src="assets/img/sprint-2/despliegue-android/03-firebase-configuracion-app.png" alt="Configuración de la aplicación Serenia registrada en el proyecto de Firebase." width="700"/>
-  <br/><i>Imagen 151. Configuración de la aplicación Serenia registrada en el proyecto de Firebase.</i>
+  <br/><i>Imagen 184. Configuración de la aplicación Serenia registrada en el proyecto de Firebase.</i>
 </div>
 
 <br>
 
 <div align="center">
   <img src="assets/img/sprint-2/despliegue-android/04-app-distribution-testers.png" alt="Grupo de verificadores testers en Firebase App Distribution." width="700"/>
-  <br/><i>Imagen 152. Grupo de verificadores testers en Firebase App Distribution.</i>
+  <br/><i>Imagen 185. Grupo de verificadores testers en Firebase App Distribution.</i>
 </div>
 
 <br>
 
 <div align="center">
   <img src="assets/img/sprint-2/despliegue-android/05-app-distribution-version.png" alt="Versión 1.0 (1) subida a Firebase App Distribution con su nota de versión." width="700"/>
-  <br/><i>Imagen 153. Versión 1.0 (1) subida a Firebase App Distribution con su nota de versión.</i>
+  <br/><i>Imagen 186. Versión 1.0 (1) subida a Firebase App Distribution con su nota de versión.</i>
 </div>
 
 <br>
 
 <div align="center">
   <img src="assets/img/sprint-2/despliegue-android/06-app-distribution-distribucion.png" alt="Distribución de la versión 1.0 (1) al grupo de verificadores testers." width="700"/>
-  <br/><i>Imagen 154. Distribución de la versión 1.0 (1) al grupo de verificadores testers.</i>
+  <br/><i>Imagen 187. Distribución de la versión 1.0 (1) al grupo de verificadores testers.</i>
 </div>
 
 <br>
@@ -10060,6 +10716,8 @@ El primer APK se subió de forma manual el 12 de noviembre de 2026, a las 8:03 p
 | Versión publicada por el pipeline | 1.0 (110), generada al integrar `develop` en `main` |
 | Backend usado por la aplicación | https://serenia-platform.azurewebsites.net/api/v1/ (dirección por defecto de `API_BASE_URL`) |
 
+<p align="center"><i>Tabla 345. Distribución de la aplicación móvil en el Sprint 2.</i></p>
+
 <br>
 
 **Resumen de enlaces de despliegue**
@@ -10070,9 +10728,11 @@ El primer APK se subió de forma manual el 12 de noviembre de 2026, a las 8:03 p
 | Web Services | `upc-pre-202620-1acc0238-4945-vitalcare/serenia-platform` | https://serenia-platform.azurewebsites.net/swagger-ui/index.html |
 | Aplicación móvil | `upc-pre-202620-1acc0238-4945-vitalcare/serenia-mobile-android` | Firebase App Distribution, con acceso para los testers invitados |
 
+<p align="center"><i>Tabla 346. Resumen de enlaces de despliegue del Sprint 2.</i></p>
+
 #### 4.2.2.9. Team Collaboration Insights during Sprint
 Durante el Sprint 2 el equipo mantuvo el flujo de trabajo colaborativo aplicando la estrategia de control de versiones GitFlow. El desarrollo de la aplicación móvil Android y del backend se trabajó en ramas independientes (`feature/*` y `fix/*`) creadas desde `develop`, y los cambios se integraron mediante Pull Requests. Esto permitió revisar cada contribución antes de integrarla y mantener la trazabilidad del trabajo de cada integrante.
-A continuación se presentan los analíticos de colaboración extraídos de GitHub Insights para ambos repositorios durante el período del Sprint 2 (del 11 de octubre al 11 de noviembre de 2026).
+A continuación se presentan los analíticos de colaboración extraídos de GitHub Insights para los repositorios de la aplicación Android y del backend. Estos analíticos cubren del 11 de octubre al 11 de noviembre de 2026. Los aportes del 12 y 13 de noviembre, entre ellos los de la aplicación Flutter, cuyo repositorio se creó el 12 de noviembre, se presentan con sus commits en la Tabla 337 (sección 4.2.2.4), y la actividad del informe hasta el 13 de noviembre se presenta en la Imagen 6 (sección Project Report Collaboration Insights).
 
 **Resumen de actividad: Repositorio serenia-mobile-android (aplicación móvil)**
 
@@ -10082,7 +10742,7 @@ En el repositorio de la aplicación móvil los integrantes registraron las sigui
 <div align="center">
 
 ![insight](./assets/img/project-report-collaboration-insights/insights-av2_1.png)
-  <br/><i>Imagen 155. Top committers del repositorio de la aplicación android.</i>
+  <br/><i>Imagen 188. Top committers del repositorio de la aplicación android.</i>
 
 </div>
 
@@ -10092,7 +10752,7 @@ Se mergearon 15 Pull Requests hacia `develop` (del #13 al #28), cada uno corresp
 <div align="center">
 
 ![insight](./assets/img/insight-sprint2/insights3.png)
-  <br/><i>Imagen 156. Pull request del repositorio de la aplicación android mergeados a develop.</i>
+  <br/><i>Imagen 189. Pull request del repositorio de la aplicación android mergeados a develop.</i>
 
 </div>
 
@@ -10104,7 +10764,7 @@ En el backend se registraron 10 commits durante el Sprint 2: Arturouu con 5 comm
 <div align="center">
 
 ![insight](./assets/img/project-report-collaboration-insights/insights-av2_2.png)
-  <br/><i>Imagen 157. Top committers del repositorio de la plataforma</i>
+  <br/><i>Imagen 190. Top committers del repositorio de la plataforma</i>
 
 </div>
 
@@ -10114,9 +10774,544 @@ Se mergearon 4 Pull Requests hacia `develop`: `feature/README` (#11), `feature/p
 <div align="center">
 
 ![insight](./assets/img/insight-sprint2/insights4.png)
-  <br/><i>Imagen 158. Pull request del repositorio de la plataforma mergeados a develop.</i>
+  <br/><i>Imagen 191. Pull request del repositorio de la plataforma mergeados a develop.</i>
 
 </div>
+
+### 4.2.3. Sprint 3
+
+#### 4.2.3.1. Sprint Planning 3
+| **Sprint 3** | Sprint 3 |
+|---|---|
+| **Sprint Planning Background** | |
+| Date | 2026-11-25 |
+| Sprint Period | 2026-11-14 al 2026-12-01 |
+| Evidence Cut-off | 2026-12-01. Versiones evaluadas: backend v3.0.0, aplicación Flutter v2.0.0, aplicación Android v3.0.0 y landing page v3.0.0 (2026-12-01). |
+| Time | 16:45 pm |
+| Location | Universidad Peruana de Ciencias Aplicadas |
+| Prepared By | Gallardo Morales, Carla Alejandra |
+| Attendees (to planning meeting) | Contreras Torres, Arturo Valentino / Gallardo Morales, Carla Alejandra / Garcia Paredes, Victor Manuel / Salinas Guzman, Brianna Cristina / Sandoval Aiquipa, Kelber Yamir |
+| Sprint 2 Review summary | En el Sprint 2 se completaron las 21 historias comprometidas (79 story points). El backend v2.0.0 quedó desplegado en Azure App Service, con 57 operaciones en 17 grupos documentadas en Swagger. La aplicación Android v2.0.0 incorporó la respuesta, el horario, la rotación de preguntas y la pausa del check-in, además del modo simplificado, el botón "Pedir ayuda" que se mantiene presionado y la revisión del audio antes de enviarlo. Se distribuyó a los testers con Firebase App Distribution. La aplicación Flutter v1.0.0 conectó con el backend el registro, la vinculación, los turnos, las notas y las alertas del familiar. US16, US20 y US21 se aceptaron con su recorrido completo, mientras que US17 y US18 se aceptaron con su servicio comprobado en Swagger. Para el Sprint 3 quedaron sus pantallas en la aplicación del familiar, la pestaña Inicio y la conexión de Mensajes con el backend. |
+| Sprint 2 Retrospective summary | Funcionó bien: mantener GitFlow con ramas feature/ y fix/ y Pull Requests, separar el trabajo por bounded context y automatizar la generación y distribución del APK de Android con GitHub Actions. Por mejorar: la validación de los servicios siguió siendo manual con Swagger UI. La aplicación Flutter se desarrolló al final del sprint, ya que su repositorio se creó el 12 de noviembre y su primera versión se publicó el 13, y todavía no se distribuía a los testers. Acuerdos para el Sprint 3:repartir el desarrollo a lo largo del sprint, distribuir la aplicación Flutter a los testers y validar las aplicaciones con usuarios. |
+| **Sprint Goal & User Stories** | |
+| Sprint 3 Goal | Nuestro objetivo es completar la experiencia de Serenia con la gestión de la cuenta y del vínculo familiar, los recordatorios de contacto social, el envío y la visualización de fotografías, las notas compartidas, las pequeñas victorias, la gestión y el historial de alertas, y las secciones pendientes de la landing page. También investigaremos la grabación, el almacenamiento y la reproducción de audio. Creemos que esto brinda al adulto mayor una comunicación más cercana con su familia, y a los familiares mayor autonomía para coordinar y dar seguimiento a su cuidado. Esto se confirmará cuando el familiar administre su cuenta, programe un recordatorio, envíe una fotografía que el adulto mayor pueda ver, y reconozca, resuelva y consulte las alertas desde su aplicación, y cuando el spike de audio cuente con una conclusión técnica documentada. |
+| Sprint 3 Velocity | 55 |
+| Sum of Story Points | 55 |
+
+
+#### 4.2.3.2. Aspect Leaders and Collaborators
+
+Durante el Sprint 3, el equipo organizó sus responsabilidades en torno a los bounded contexts que la aplicación Flutter del familiar debía completar y a los demás productos de la solución. Los aspectos considerados fueron la cuenta y el vínculo familiar (Identity & Access y Care Circle), los mensajes, las fotografías, los recordatorios y el spike de audio (Social Companionship), el check-in, el bienestar y las alertas (Daily Check-in, Wellbeing Monitoring y Alerts & Safety), el backend, la landing page, la distribución de la aplicación Flutter y la gestión ágil junto con la documentación del informe.
+
+A continuación, se presenta la matriz Leadership-and-Collaboration (LACX), que identifica a los líderes (L) y colaboradores (C) de cada aspecto del sprint.
+
+| Team Member (Last Name, First Name) | GitHub Username | Identity & Care Circle Leader (L) / Collaborator (C) | Social Companionship & Audio Spike Leader (L) / Collaborator (C) | Check-in, Wellbeing & Alerts Leader (L) / Collaborator (C) | Backend & API Leader (L) / Collaborator (C) | Landing Page Leader (L) / Collaborator (C) | App Distribution Leader (L) / Collaborator (C) | Agile & Documentation Leader (L) / Collaborator (C) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Contreras Torres, Arturo Valentino | Arturouu | L | L | L | L | L | C | C |
+| Gallardo Morales, Carla Alejandra | Carlsss28 | C | — | — | — | — | — | C |
+| García Paredes, Victor Manuel | vicmacode | — | — | C | C | — | — | L |
+| Salinas Guzman, Brianna Cristina | brianna-salinas | — | C | — | — | — | L | — |
+| Sandoval Aiquipa, Kelber Yamir | Kyesei | C | C | C | — | — | C | C |
+
+<p align="center"><i>Tabla 347. Matriz Leadership-and-Collaboration (LACX) del Sprint 3.</i></p>
+
+*L: Leader (responsable principal). C: Collaborator (colaborador). —: sin responsabilidad individual registrada en esta distribución.*
+
+Arturo Contreras lideró los aspectos de la aplicación Flutter, del backend y de la landing page, ya que concentró el desarrollo de las pantallas del familiar que quedaban pendientes y agregó la misión y la visión a la landing page. Brianna Salinas estuvo a cargo de la distribución de la aplicación Flutter con Firebase App Distribution y Victor García del seguimiento del Sprint Backlog y de la documentación del informe. Carla Gallardo colaboró en la revisión de la cuenta y del vínculo familiar y en la documentación, y Kelber Sandoval en la revisión de las historias contra sus criterios de aceptación.
+
+#### 4.2.3.3. Sprint Backlog 3
+
+El objetivo principal del Sprint 3 fue completar la experiencia de Serenia para ambos segmentos. Se priorizó terminar la aplicación Flutter del familiar con la pestaña Inicio, el historial de check-ins, los mensajes de audio y las fotografías, las pequeñas victorias, el descarte de sugerencias y la gestión de alertas. También se incluyeron la gestión de la cuenta y del vínculo familiar, los recordatorios de contacto social, las secciones de la landing page y el spike de grabación, almacenamiento y reproducción de audio.
+
+A continuación, se presenta el Board de Trello utilizado durante el Sprint 3. La lista `Sprint 3` contiene las 24 tarjetas comprometidas y la lista `Done (sprint3)`, las mismas 24 tarjetas terminadas al cierre del sprint.
+
+**URL público del Board:** [https://trello.com/invite/b/6aa8e6d78ed225cd21e9e93c/ATTI46cbaeeceb1072274d9c62399714ddaeF68A89AE/serenia](https://trello.com/invite/b/6aa8e6d78ed225cd21e9e93c/ATTI46cbaeeceb1072274d9c62399714ddaeF68A89AE/serenia)
+
+<div align="center">
+
+![Board de Trello del Sprint 3](assets/img/sprint-3/trello-sprint-3.png)
+
+<br/><i>Imagen 192. Board de Trello correspondiente al Sprint 3, con las listas Sprint 3 y Done (sprint3).</i>
+
+</div>
+
+El Sprint Backlog estuvo conformado por las siguientes historias de usuario y el spike de audio. Cada historia tiene el work-item con el que se trabajó durante el sprint:
+
+| Sprint # | User Story Id | User Story Title | Work-Item / Task Id | Work-Item / Task Title | Description | Estimation (Story Points) | Assigned To | Status (Todo / InProcess / To-Review / Done) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Sprint 3 | US11 | Notificación de recordatorio de contacto social | T3-01 | Recordatorio del día en Android | Revisar que la pantalla de inicio de Android presente el recordatorio a su hora y permita marcarlo como completado. | 3 | Arturo Contreras | Done |
+| Sprint 3 | US22 | Notas compartidas entre familiares | T3-02 | Notas compartidas en Flutter | Revisar la creación y la edición de notas compartidas desde el círculo familiar. | 3 | Carla Gallardo | Done |
+| Sprint 3 | US12 | Postergación de recordatorio de contacto social | T3-03 | Posponer recordatorio en Android | Revisar la opción para posponer un recordatorio dentro del mismo día. | 2 | Brianna Salinas | Done |
+| Sprint 3 | US19 | Registro de pequeñas victorias | T3-04 | Pequeñas victorias en Inicio | Mostrar en la pestaña Inicio los días buenos de la semana, o un mensaje cuando no los hay. | 2 | Arturo Contreras | Done |
+| Sprint 3 | US24 | Presentación del modelo de dos aplicaciones | T3-05 | Secciones Cómo funciona y Para quién | Revisar que la landing page explique el uso conectado de ambas aplicaciones y distinga cada segmento. | 1 | Victor García | Done |
+| Sprint 3 | US26 | Sección institucional de la startup | T3-06 | Misión y visión en la landing page | Agregar la misión y la visión de VitalCare a la sección Conócenos, junto al video sobre el equipo. | 1 | Arturo Contreras | Done |
+| Sprint 3 | US27 | Envío de fotografía al adulto mayor | T3-07 | Envío de fotografías en Mensajes | Elegir una fotografía, revisarla y enviarla o descartarla desde la pestaña Mensajes. | 2 | Arturo Contreras | Done |
+| Sprint 3 | SP01 | Spike: Integración de Firebase Cloud Messaging | T3-08 | Notificaciones push con Firebase Cloud Messaging | Investigar la integración de Firebase Cloud Messaging para las notificaciones push de la plataforma. | 5 | Brianna Salinas | Done |
+| Sprint 3 | SP02 | Spike: Grabación, almacenamiento y reproducción de audio | T3-09 | Reproducción de audios en Flutter | Reproducir en la aplicación del familiar los audios grabados en Android y documentar la conclusión del spike. | 5 | Arturo Contreras | Done |
+| Sprint 3 | US28 | Registro de cuenta del familiar a distancia | T3-10 | Registro del familiar | Revisar el registro del familiar y la validación de sus datos. | 2 | Arturo Contreras | Done |
+| Sprint 3 | US29 | Inicio de sesión | T3-11 | Inicio de sesión | Revisar el inicio de sesión y el mensaje ante credenciales incorrectas. | 2 | Arturo Contreras | Done |
+| Sprint 3 | US30 | Cierre de sesión | T3-12 | Cierre de sesión | Revisar el cierre de sesión desde Mi cuenta y el regreso a la pantalla de bienvenida. | 1 | Arturo Contreras | Done |
+| Sprint 3 | US31 | Edición de datos de perfil y foto | T3-13 | Mis datos | Revisar la edición del nombre, el teléfono y la foto de perfil. | 3 | Arturo Contreras | Done |
+| Sprint 3 | US32 | Cambio de contraseña | T3-14 | Cambiar contraseña | Revisar el cambio de contraseña y el rechazo de una contraseña actual incorrecta. | 2 | Arturo Contreras | Done |
+| Sprint 3 | US33 | Revocación de vínculo familiar | T3-15 | Revocar vínculo familiar | Revocar el vínculo desde el círculo y nombrar al adulto mayor en la confirmación. | 2 | Carla Gallardo | Done |
+| Sprint 3 | US34 | Programación de recordatorio de contacto social | T3-16 | Nuevo recordatorio en Android | Revisar la programación de un recordatorio con descripción, fecha y hora. | 3 | Kelber Sandoval | Done |
+| Sprint 3 | US35 | Cancelación de recordatorio de contacto social | T3-17 | Cancelar recordatorio en Android | Revisar la cancelación de un recordatorio programado o presentado. | 1 | Kelber Sandoval | Done |
+| Sprint 3 | US36 | Reasignación de turnos de atención | T3-18 | Reasignar turno | Revisar la reasignación de un turno a otro familiar y el turno de hoy en Inicio. | 3 | Carla Gallardo | Done |
+| Sprint 3 | US37 | Descarte de sugerencias de bienestar | T3-19 | Sugerencia en Inicio | Mostrar la sugerencia activa en la pestaña Inicio con las acciones de llamar y descartar. | 1 | Arturo Contreras | Done |
+| Sprint 3 | US38 | Reconocimiento de alertas | T3-20 | Reconocer alertas | Revisar el reconocimiento de alertas de emergencia y de inactividad. | 2 | Victor García | Done |
+| Sprint 3 | US39 | Resolución de alertas | T3-21 | Resolver alertas con Deshacer | Resolver alertas desde la lista con la opción de deshacer antes de registrar la resolución. | 2 | Arturo Contreras | Done |
+| Sprint 3 | US40 | Generación de código de invitación | T3-22 | Código de invitación en Android | Revisar la generación del código de invitación desde el círculo del adulto mayor. | 3 | Arturo Contreras | Done |
+| Sprint 3 | US41 | Visualización de fotografías recibidas | T3-23 | Galería de fotografías en Android | Revisar la galería de fotografías recibidas y su mensaje cuando no hay ninguna. | 2 | Kelber Sandoval | Done |
+| Sprint 3 | US42 | Consulta del historial de alertas | T3-24 | Historial de alertas | Revisar la lista de alertas ordenadas por fecha, con su tipo y su estado. | 2 | Victor García | Done |
+
+<p align="center"><i>Tabla 348. Sprint Backlog del Sprint 3.</i></p>
+
+**Total de historias comprometidas:** 24 (22 historias de usuario y los spikes SP01 y SP02).
+
+**Total de Story Points:** 55.
+
+#### 4.2.3.4. Development Evidence for Sprint Review
+
+Durante el Sprint 3, el desarrollo se concentró en la aplicación Flutter del familiar, que completó las pantallas que quedaban pendientes y conectó con el backend las secciones que todavía mostraban datos de ejemplo. Se implementó la pestaña Inicio con el check-in del día, el turno de hoy, los avisos de emergencia e inactividad, las pequeñas victorias de la semana y la sugerencia de bienestar. También se agregaron el historial de check-ins agrupado por semana con el detalle de cada día, la pestaña Mensajes con la reproducción de los audios del adulto mayor y el envío de fotografías, y la resolución de alertas con la opción de deshacer. En el backend se ajustaron las preguntas del check-in para que todas puedan responderse con bien, regular o mal, en la landing page se agregaron la misión y la visión de VitalCare, y en la aplicación Flutter se configuró su distribución a los testers.
+
+A continuación, se presentan los commits más representativos de la implementación del Sprint 3.
+
+**Repositorio:** `serenia-mobile-flutter`
+
+**URL del repositorio:** https://github.com/upc-pre-202620-1acc0238-4945-vitalcare/serenia-mobile-flutter
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| serenia-mobile-flutter | feature/socialcompanionship | 7476265 | feat(socialcompanionship): add audio messages api with list, file and play requests. | Solicitudes para listar los audios compartidos, descargar su archivo y registrar su reproducción. Autor: Arturouu. PR #21. | 27/11/2026 |
+| serenia-mobile-flutter | feature/socialcompanionship | caec20f | feat(socialcompanionship): add just audio voice message player. | Reproductor de los mensajes de voz con el paquete just_audio. Autor: Arturouu. PR #21. | 27/11/2026 |
+| serenia-mobile-flutter | feature/socialcompanionship | 65428b0 | feat(socialcompanionship): add photo messages api with list, upload, share and discard requests. | Solicitudes para listar, subir, compartir y descartar las fotografías del familiar. Autor: Arturouu. PR #21. | 27/11/2026 |
+| serenia-mobile-flutter | feature/socialcompanionship | a01fa38 | feat(socialcompanionship): show the real audios and photos in the messages tab and send photos. | La pestaña Mensajes deja los datos de ejemplo y muestra los audios y las fotografías del backend, con el envío de fotografías. Autor: Arturouu. PR #21. | 27/11/2026 |
+| serenia-mobile-flutter | feature/dailycheckin | a95ff83 | feat(dailycheckin): add check-ins api with today and history requests. | Solicitudes para obtener el check-in de hoy y el historial por rango de fechas. Autor: Arturouu. PR #22. | 27/11/2026 |
+| serenia-mobile-flutter | feature/dailycheckin | 5f59435 | feat(dailycheckin): add history page grouped by week with an empty state. | Historial de check-ins agrupado por semana, con un mensaje cuando no hay registros. Autor: Arturouu. PR #22. | 27/11/2026 |
+| serenia-mobile-flutter | feature/dailycheckin | f623698 | feat(dailycheckin): add day detail page with the answer and that week's dots. | Detalle de un día con la respuesta del adulto mayor y los indicadores de esa semana. Autor: Arturouu. PR #22. | 27/11/2026 |
+| serenia-mobile-flutter | feature/dailycheckin | 8e5157c | feat(home): show the older adult's day with alerts, check-in and shift on the home tab. | La pestaña Inicio muestra el día del adulto mayor con sus avisos, el check-in y el turno de hoy. Autor: Arturouu. PR #22. | 27/11/2026 |
+| serenia-mobile-flutter | feature/wellbeingmonitoring | ca3fbe1 | feat(wellbeingmonitoring): add small wins api with the period request. | Solicitud de las pequeñas victorias de un periodo. Autor: Arturouu. PR #23. | 30/11/2026 |
+| serenia-mobile-flutter | feature/wellbeingmonitoring | 3f2ee07 | feat(wellbeingmonitoring): add suggestion card with call and dismiss actions. | Tarjeta de la sugerencia de bienestar con las acciones de llamar y descartar. Autor: Arturouu. PR #23. | 30/11/2026 |
+| serenia-mobile-flutter | feature/wellbeingmonitoring | eaff9c8 | feat(home): show the suggestion and the small wins on the home tab. | La pestaña Inicio incorpora la sugerencia activa y las pequeñas victorias de la semana. Autor: Arturouu. PR #23. | 30/11/2026 |
+| serenia-mobile-flutter | fix/alertsandsafety | a20e27b | fix(alertsandsafety): resolve alerts after the undo window and allow undoing. | La resolución se registra cuando termina el plazo para deshacerla. Autor: Arturouu. PR #24. | 30/11/2026 |
+| serenia-mobile-flutter | fix/alertsandsafety | 3d48388 | fix(alertsandsafety): show «Deshacer» on the resolved alert snackbar. | Aviso de alerta resuelta con la opción «Deshacer». Autor: Arturouu. PR #24. | 30/11/2026 |
+| serenia-mobile-flutter | feature/wellbeingmonitoring | 9b677e4 | fix(wellbeingmonitoring): tell when there are no good days this week. | Mensaje para la semana sin días buenos. Autor: Arturouu. PR #26. | 30/11/2026 |
+| serenia-mobile-flutter | fix/carecircle | 157d93f | fix(carecircle): name the older adult instead of assuming their gender when revoking the link. | La confirmación para revocar el vínculo nombra al adulto mayor. Autor: Arturouu. PR #27. | 30/11/2026 |
+| serenia-mobile-flutter | feature/firebase-ci | 4ce4225 | ci: deploy android to firebase app distribution | Workflow de GitHub Actions para distribuir la aplicación Android con Firebase App Distribution. Autor: brianna-salinas. PR #30. | 01/12/2026 |
+
+<p align="center"><i>Tabla 349. Commits de desarrollo del Sprint 3 en la aplicación Flutter.</i></p>
+
+**Repositorio:** `serenia-platform`
+
+**URL del repositorio:** https://github.com/upc-pre-202620-1acc0238-4945-vitalcare/serenia-platform
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| serenia-platform | feature/daily-check-in-questions | cc94ad6 | feat(dailycheckin): ask only questions that can be answered with good, so-so or bad | Las preguntas del check-in se reemplazan por otras que pueden responderse con bien, regular o mal. Autor: Arturouu. PR #16. | 30/11/2026 |
+
+<p align="center"><i>Tabla 350. Commits de desarrollo del Sprint 3 en el backend.</i></p>
+
+**Repositorio:** `serenia-website`
+
+**URL del repositorio:** https://github.com/upc-pre-202620-1acc0238-4945-vitalcare/serenia-website
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| serenia-website | feature/landing-mission-vision | cfccbac | feat(landing): add mission and vision cards to the about us section | La sección Conócenos presenta la misión y la visión de VitalCare antes de los videos sobre el producto y el equipo. Autor: Arturouu. | 01/12/2026 |
+| serenia-website | feature/landing-mission-vision | e7308e3 | feat(i18n): add english texts for the mission and vision cards | Traducción al inglés de los textos de la misión y la visión. Autor: Arturouu. | 01/12/2026 |
+
+<p align="center"><i>Tabla 351. Commits de desarrollo del Sprint 3 en la landing page.</i></p>
+
+**Alcance de las historias del Sprint 3**
+
+Varias historias del Sprint 3 ya contaban con una implementación adelantada al iniciar el sprint: la aplicación Android v2.0.0 y la aplicación Flutter v1.0.0, publicadas el 12 y el 13 de noviembre de 2026, incluían la cuenta, el vínculo familiar, los recordatorios, la galería de fotografías, las notas y la reasignación de turnos, y la landing page ya presentaba el uso de las dos aplicaciones. En el Sprint 3 el equipo revisó esas historias contra sus criterios de aceptación y concentró el desarrollo nuevo en la aplicación Flutter. La siguiente tabla indica, para cada historia, dónde quedó implementada y cuándo se desarrolló.
+
+| Historia | Implementación | Desarrollo |
+| :--- | :--- | :--- |
+| US11. Notificación de recordatorio de contacto social | Android: el recordatorio aparece en la pantalla de inicio al llegar su hora y puede marcarse como completado. | Android v2.0.0, 5 y 6 de noviembre de 2026 |
+| US12. Postergación de recordatorio de contacto social | Android: opción para posponer el recordatorio dentro del mismo día. | Android v2.0.0, 6 y 7 de noviembre de 2026 |
+| US19. Registro de pequeñas victorias | Flutter: tarjeta de pequeñas victorias con los días buenos de la semana en la pestaña Inicio, o un mensaje si no los hay. | Sprint 3, 30 de noviembre de 2026 |
+| US22. Notas compartidas entre familiares | Flutter: creación y edición de notas desde el círculo familiar. | Flutter v1.0.0, 13 de noviembre de 2026 |
+| US24. Presentación del modelo de dos aplicaciones | Landing page: secciones «Cómo funciona» y «Para quién», que presentan el uso de cada aplicación por segmento. | Landing page, 8 de octubre de 2026 |
+| US26. Sección institucional de la startup | Landing page: la sección «Conócenos» presenta la misión y la visión de VitalCare junto al video sobre el equipo. | Video sobre el equipo el 13 de noviembre de 2026; misión y visión en el Sprint 3, 1 de diciembre de 2026 |
+| US27. Envío de fotografía al adulto mayor | Flutter: elegir una fotografía en Mensajes, revisarla y enviarla o descartarla. | Sprint 3, 27 de noviembre de 2026 |
+| SP02. Grabación, almacenamiento y reproducción de audio | Android graba y envía el audio, el backend lo almacena y Flutter lo reproduce. | Grabación y almacenamiento en el Sprint 2; reproducción en Flutter en el Sprint 3, 27 de noviembre de 2026 |
+| US28. Registro de cuenta del familiar a distancia | Flutter: registro del familiar con validación de sus datos. | Flutter v1.0.0, 13 de noviembre de 2026 |
+| US29. Inicio de sesión | Flutter y Android: inicio de sesión con mensaje ante credenciales incorrectas. | Flutter v1.0.0 y Android v2.0.0 |
+| US30. Cierre de sesión | Flutter y Android: cierre de sesión con confirmación desde la pantalla de la cuenta. | Flutter v1.0.0 y Android v2.0.0 |
+| US31. Edición de datos de perfil y foto | Flutter y Android: edición del nombre, el teléfono y la foto de perfil. | Flutter v1.0.0 y Android v2.0.0 |
+| US32. Cambio de contraseña | Flutter y Android: cambio de contraseña que valida la contraseña actual. | Flutter v1.0.0 y Android v2.0.0 |
+| US33. Revocación de vínculo familiar | Flutter: revocación del vínculo desde el círculo, con una confirmación que nombra al adulto mayor. | Flutter v1.0.0; confirmación corregida en el Sprint 3, 30 de noviembre de 2026 |
+| US34. Programación de recordatorio de contacto social | Android: nuevo recordatorio con descripción, fecha y hora. | Android v2.0.0, 5 y 6 de noviembre de 2026 |
+| US35. Cancelación de recordatorio de contacto social | Android: cancelación de un recordatorio programado o presentado. | Android v2.0.0 |
+| US36. Reasignación de turnos de atención | Flutter: reasignación del turno a otro familiar; el turno de hoy también aparece en Inicio. | Flutter v1.0.0; turno en Inicio en el Sprint 3, 27 de noviembre de 2026 |
+| US37. Descarte de sugerencias de bienestar | Flutter: la sugerencia activa aparece en Inicio con las acciones de llamar y descartar. | Sprint 3, 30 de noviembre de 2026 |
+| US38. Reconocimiento de alertas | Flutter: reconocimiento de alertas de emergencia y de inactividad, con los familiares avisados. | Flutter v1.0.0, 13 de noviembre de 2026 |
+| US39. Resolución de alertas | Flutter: resolución desde la lista de alertas, con la opción de deshacer antes de registrarla. | Flutter v1.0.0; opción de deshacer en el Sprint 3, 30 de noviembre de 2026 |
+| US40. Generación de código de invitación | Android: generación del código de invitación desde el círculo del adulto mayor. | Android v2.0.0, 5 y 6 de noviembre de 2026 |
+| US41. Visualización de fotografías recibidas | Android: galería de fotografías recibidas, con el mensaje «Aún no hay fotos» cuando no hay ninguna. | Android v2.0.0, 6 de noviembre de 2026 |
+| US42. Consulta del historial de alertas | Flutter: lista de alertas ordenadas por fecha, con su tipo y su estado; el detalle de una alerta de inactividad muestra el check-in no respondido. | Flutter v1.0.0; detalle de inactividad en el Sprint 3, 30 de noviembre de 2026 |
+
+<p align="center"><i>Tabla 352. Implementación de las historias del Sprint 3.</i></p>
+
+**Conclusión técnica del spike SP02: grabación, almacenamiento y reproducción de audio**
+
+El spike se cerró con el flujo completo funcionando entre las tres piezas de la solución: el adulto mayor graba el audio en la aplicación Android, el backend lo almacena y el familiar lo reproduce en la aplicación Flutter. La siguiente tabla resume la decisión tomada en cada punto investigado.
+
+| Aspecto investigado | Conclusión |
+| :--- | :--- |
+| Grabación en Android | `MediaRecorder` con contenedor MPEG-4 y códec AAC, a 44,1 kHz y 64 kbps, con un máximo de 2 minutos por mensaje. A esa tasa, un minuto de audio ocupa cerca de 480 KB. |
+| Permiso de micrófono | El permiso `RECORD_AUDIO` se solicita en tiempo de ejecución. Si el adulto mayor toca el botón para grabar sin haberlo concedido, la aplicación primero le explica para qué se necesita el micrófono y luego lo solicita; si lo deniega, le ofrece abrir los ajustes del teléfono. |
+| Subida al backend | Solicitud `multipart/form-data` a `POST /api/v1/care-circles/{careCircleId}/audio-messages`. El backend acepta archivos de hasta 10 MB, comprueba que el contenido sea realmente AAC en MPEG-4 y responde `415` si no lo es. El audio queda como borrador hasta que el adulto mayor lo comparte. |
+| Almacenamiento | El backend guarda los archivos a través de un puerto de almacenamiento con dos adaptadores: el sistema de archivos local para el desarrollo y un contenedor privado de Azure Blob Storage en producción. Se eligió Blob Storage para producción porque guarda los archivos en un servicio privado e independiente de la instancia del App Service en la que se despliega el backend. |
+| Reproducción en Flutter | Paquete `just_audio`. La aplicación descarga el archivo con el token del familiar desde `GET .../audio-messages/{audioMessageId}/media`, lo guarda en caché y lo reproduce; el endpoint admite solicitudes por rango de bytes (`206`), lo que permite desplazarse dentro del audio. Al escucharlo se registra la reproducción con `POST .../play`. |
+| Seguridad y privacidad | El contenedor de Blob Storage no tiene acceso público. El archivo solo se entrega a quien envió el audio o a sus destinatarios, con un token JWT válido; cualquier otro usuario recibe `403`. |
+
+<p align="center"><i>Tabla 353. Conclusión técnica del spike SP02.</i></p>
+
+#### 4.2.3.5. Testing Suite Evidence for Sprint Review
+
+Durante el Sprint 3, el equipo revisó cada historia contra sus escenarios Gherkin, recorriéndolos en las aplicaciones conectadas al backend desplegado en Azure.
+
+La siguiente tabla presenta los escenarios revisados para las funcionalidades desarrolladas en la aplicación Flutter durante el sprint.
+
+| Historia | Escenario de aceptación | Comportamiento en la aplicación |
+| :--- | :--- | :--- |
+| US19. Registro de pequeñas victorias | Escenario 1: Victorias disponibles | La pestaña Inicio muestra los días buenos de la semana del adulto mayor. |
+| US19. Registro de pequeñas victorias | Escenario 2: Sin victorias registradas | La tarjeta informa que esta semana no hubo días buenos. |
+| US27. Envío de fotografía al adulto mayor | Escenario 1: Fotografía enviada | La fotografía elegida en Mensajes se sube y se comparte con el adulto mayor. |
+| US27. Envío de fotografía al adulto mayor | Escenario 2: Envío cancelado | Si el familiar sale de la pantalla de revisión sin enviarla, la fotografía no se sube ni se comparte con el adulto mayor. |
+| US37. Descarte de sugerencias de bienestar | Escenario 1: Sugerencia descartada | Al descartar la sugerencia, deja de mostrarse en la pestaña Inicio. |
+| US37. Descarte de sugerencias de bienestar | Escenario 2: Registros conservados | El historial de check-ins conserva todas las respuestas después del descarte. |
+| US39. Resolución de alertas | Escenario 1 y 2: Alerta resuelta | La alerta resuelta desde la lista muestra el aviso con «Deshacer» y queda como resuelta al terminar ese plazo. |
+| US42. Consulta del historial de alertas | Escenario 1: Historial disponible | La lista muestra las alertas ordenadas por fecha, con su tipo y su estado. |
+| US42. Consulta del historial de alertas | Escenario 2: Sin alertas registradas | La pantalla muestra «Todo en calma» e informa que el adulto mayor no tiene alertas. |
+| SP02. Grabación, almacenamiento y reproducción de audio | Prototipo del flujo completo de audio | Un audio grabado en Android y compartido con el familiar se reproduce en la pestaña Mensajes de Flutter. |
+
+<p align="center"><i>Tabla 354. Escenarios de aceptación revisados en el Sprint 3.</i></p>
+
+Las historias implementadas antes del sprint, en la aplicación Android v2.0.0, en la aplicación Flutter v1.0.0 y en la landing page, se revisaron del mismo modo contra sus criterios de aceptación antes de pasar a la lista `Done (sprint3)`.
+
+#### 4.2.3.6. Execution Evidence for Sprint Review
+
+Al cierre del Sprint 3, la aplicación Flutter del familiar, en su versión v2.0.0, quedó completa y conectada al backend en todas sus pestañas: Inicio, Alertas, Círculo, Mensajes y Cuenta. Ya no quedan secciones con datos de ejemplo. La aplicación Android del adulto mayor no tuvo cambios de código, ya que las historias del sprint que le corresponden estaban implementadas desde el Sprint 2, y se publicó como v3.0.0 junto con el resto de los productos. La landing page, también en su versión v3.0.0, incorpora la misión y la visión de VitalCare en la sección Conócenos, y el backend v3.0.0 ajustó las preguntas del check-in.
+
+La siguiente tabla resume las vistas de la aplicación Flutter implementadas o completadas durante el sprint.
+
+| Vista | Qué muestra | Historias |
+| :--- | :--- | :--- |
+| Inicio | El check-in del día del adulto mayor, el turno de hoy, los avisos de emergencia e inactividad, las pequeñas victorias de la semana y la sugerencia de bienestar con las acciones de llamar y descartar. | US19, US36, US37 |
+| Historial de check-ins | Los check-ins de los últimos tres meses agrupados por semana, con un filtro por respuesta y un mensaje cuando no hay registros. | US17 |
+| Detalle del día | La respuesta del adulto mayor en un día y los indicadores de esa semana. | US17 |
+| Mensajes | Los audios del adulto mayor con su reproducción y su progreso, y la cuadrícula de fotografías enviadas por el familiar. | SP02, US27 |
+| Revisión de la fotografía | La fotografía elegida antes de enviarla al adulto mayor. | US27 |
+| Alertas | Las alertas ordenadas por fecha con su tipo y su estado, y la resolución con la opción «Deshacer». | US38, US39, US42 |
+| Detalle de la alerta de inactividad | La hora de la pregunta, el tiempo de espera y el check-in que no se respondió. | US42 |
+
+<p align="center"><i>Tabla 355. Vistas de la aplicación Flutter implementadas en el Sprint 3.</i></p>
+
+A continuación se presentan las capturas de las vistas de la aplicación Flutter del familiar.
+
+**1. Inicio**
+
+La pestaña Inicio muestra el check-in del día del adulto mayor, el turno de hoy y las pequeñas victorias de la semana. Cuando el adulto mayor responde que no se siente bien, aparece la sugerencia de bienestar con las opciones de llamarlo o descartarla, y cuando no responde su pregunta del día, aparece el aviso de inactividad.
+
+<table align="center">
+<tr>
+<td align="center"><img src="assets/img/sprint-3/vistas-flutter/inicio.png" width="220" alt="Inicio"><br><sub>Inicio</sub></td>
+<td align="center"><img src="assets/img/sprint-3/vistas-flutter/inicio-sugerencia.png" width="220" alt="Sugerencia de bienestar"><br><sub>Sugerencia de bienestar</sub></td>
+<td align="center"><img src="assets/img/sprint-3/vistas-flutter/inicio-inactividad.png" width="220" alt="Aviso de inactividad"><br><sub>Aviso de inactividad</sub></td>
+</tr>
+</table>
+
+<p align="center"><i>Imagen 193. Vistas de la pestaña Inicio de la aplicación Flutter.</i></p>
+
+**2. Historial de check-ins**
+
+Desde Inicio, el familiar consulta el historial de check-ins agrupado por semana y abre el detalle de un día con la respuesta del adulto mayor, sus recordatorios y los indicadores de esa semana.
+
+<table align="center">
+<tr>
+<td align="center"><img src="assets/img/sprint-3/vistas-flutter/historial.png" width="220" alt="Historial de check-ins"><br><sub>Historial de check-ins</sub></td>
+<td align="center"><img src="assets/img/sprint-3/vistas-flutter/historial-detalle.png" width="220" alt="Detalle del día"><br><sub>Detalle del día</sub></td>
+</tr>
+</table>
+
+<p align="center"><i>Imagen 194. Vistas del historial de check-ins y del detalle del día de la aplicación Flutter.</i></p>
+
+**3. Mensajes**
+
+La pestaña Mensajes reúne los audios del adulto mayor, que se reproducen mostrando su progreso, y las fotografías enviadas por el familiar. Antes de enviar una fotografía, el familiar la revisa y confirma el envío.
+
+<table align="center">
+<tr>
+<td align="center"><img src="assets/img/sprint-3/vistas-flutter/mensajes.png" width="220" alt="Mensajes"><br><sub>Mensajes</sub></td>
+<td align="center"><img src="assets/img/sprint-3/vistas-flutter/mensajes-audio.png" width="220" alt="Reproducción de un audio"><br><sub>Reproducción de un audio</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="assets/img/sprint-3/vistas-flutter/foto-revisar.png" width="220" alt="Revisión de la fotografía"><br><sub>Revisión de la fotografía</sub></td>
+<td align="center"><img src="assets/img/sprint-3/vistas-flutter/foto-enviada.png" width="220" alt="Fotografía enviada"><br><sub>Fotografía enviada</sub></td>
+</tr>
+</table>
+
+<p align="center"><i>Imagen 195. Vistas de la pestaña Mensajes de la aplicación Flutter.</i></p>
+
+**4. Alertas**
+
+La pestaña Alertas presenta las alertas pendientes y las anteriores, ordenadas por fecha con su tipo y su estado. Al resolver una alerta aparece la opción «Deshacer», y el detalle de cada alerta muestra lo que pasó y a qué familiares se avisó.
+
+<table align="center">
+<tr>
+<td align="center"><img src="assets/img/sprint-3/vistas-flutter/alertas.png" width="220" alt="Alertas"><br><sub>Alertas</sub></td>
+<td align="center"><img src="assets/img/sprint-3/vistas-flutter/alertas-resuelta.png" width="220" alt="Alerta resuelta"><br><sub>Alerta resuelta</sub></td>
+<td align="center"><img src="assets/img/sprint-3/vistas-flutter/alerta-detalle.png" width="220" alt="Detalle de la alerta"><br><sub>Detalle de la alerta</sub></td>
+</tr>
+</table>
+
+<p align="center"><i>Imagen 196. Vistas de la pestaña Alertas de la aplicación Flutter.</i></p>
+
+**Video de visualización y navegación:** [Aplicación Flutter - Sprint 3](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202414802_upc_edu_pe/IQCBuQa1Ik9sTo2WkFAB2rznAZzxZIUJ1qAzQo_bvI3Ilzg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=TUi33G)
+
+<div align="center">
+
+[![Video de visualización y navegación del Sprint 3](assets/img/sprint-3/video-sprint-3.png)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202414802_upc_edu_pe/IQCBuQa1Ik9sTo2WkFAB2rznAZzxZIUJ1qAzQo_bvI3Ilzg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=TUi33G)
+  <br/><i>Imagen 197. Video de visualización y navegación de la aplicación Flutter del familiar en el Sprint 3.</i>
+
+</div>
+
+#### 4.2.3.7. Services Documentation Evidence for Sprint Review
+
+Durante el Sprint 3 no se agregaron ni modificaron endpoints en **Serenia Platform**. El único cambio del backend reemplazó las preguntas del check-in que se registran al iniciar la aplicación, sin alterar el contrato de la API. Por ello, la documentación OpenAPI/Swagger se mantiene con **57 operaciones agrupadas en 17 recursos**, lo que se comprobó el 1 de diciembre de 2026 en la definición publicada en `/v3/api-docs` del servicio desplegado.
+
+El trabajo del sprint consistió en consumir desde la aplicación Flutter los endpoints ya documentados que daban soporte a las historias del familiar. La siguiente tabla presenta los endpoints que la aplicación Flutter empezó a usar en el sprint, con el enlace a su documentación desplegada: https://serenia-platform.azurewebsites.net/swagger-ui/index.html.
+
+| Recurso | Verbo | Endpoint | Parámetros | Acción y respuesta | Historia |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Check-ins | GET | `/api/v1/check-ins/today` | `olderAdultId` (query) | Devuelve el check-in del día del adulto mayor e indica si las preguntas están en pausa. `200`, o `404` si aún no hay check-in. | US17 |
+| Check-ins | GET | `/api/v1/check-ins` | `olderAdultId`, `from`, `to` (query) | Devuelve los check-ins entre dos fechas, ordenados por fecha. `200`, o `400` si falta un parámetro. | US17 |
+| Small Wins | GET | `/api/v1/small-wins` | `olderAdultId`, `from`, `to` (query) | Devuelve las pequeñas victorias del periodo en la zona horaria del adulto mayor. `200`. | US19 |
+| Wellbeing Suggestions | GET | `/api/v1/wellbeing-suggestions` | `olderAdultId` (query) | Devuelve las sugerencias activas sobre el adulto mayor. `200`. | US37 |
+| Wellbeing Suggestions | POST | `/api/v1/wellbeing-suggestions/{suggestionId}/dismiss` | `suggestionId` (path) | Descarta la sugerencia, que deja de devolverse entre las activas. | US37 |
+| Audio Messages | GET | `/api/v1/care-circles/{careCircleId}/audio-messages` | `careCircleId` (path) | Devuelve los audios compartidos que el familiar puede escuchar, del más reciente al más antiguo. `200`. | SP02 |
+| Audio Messages | GET | `/api/v1/care-circles/{careCircleId}/audio-messages/{audioMessageId}/media` | `careCircleId`, `audioMessageId` (path) | Entrega el archivo de audio. `200`, `206` para un rango de bytes, o `403` si el usuario no es remitente ni destinatario. | SP02 |
+| Audio Messages | POST | `/api/v1/care-circles/{careCircleId}/audio-messages/{audioMessageId}/play` | `careCircleId`, `audioMessageId` (path) | Registra que el familiar reprodujo el audio. | SP02 |
+| Photo Messages | GET | `/api/v1/care-circles/{careCircleId}/photo-messages` | `careCircleId` (path) | Devuelve las fotografías que envió el familiar, de la más reciente a la más antigua. `200`. | US27 |
+| Photo Messages | POST | `/api/v1/care-circles/{careCircleId}/photo-messages` | `careCircleId` (path); archivo JPEG o PNG (`multipart/form-data`) | Guarda la fotografía como borrador. `201`, `413` si supera el tamaño permitido o `415` si no es JPEG ni PNG. | US27 |
+| Photo Messages | POST | `/api/v1/care-circles/{careCircleId}/photo-messages/{photoMessageId}/share` | `careCircleId`, `photoMessageId` (path) | Comparte el borrador con el adulto mayor. | US27 |
+| Photo Messages | DELETE | `/api/v1/care-circles/{careCircleId}/photo-messages/{photoMessageId}` | `careCircleId`, `photoMessageId` (path) | Descarta un borrador que no llegó a compartirse. | US27 |
+
+<p align="center"><i>Tabla 356. Endpoints consumidos por la aplicación Flutter en el Sprint 3.</i></p>
+
+##### Repositorio y commits relacionados con la documentación
+
+- **Repositorio de Web Services:** `upc-pre-202620-1acc0238-4945-vitalcare/serenia-platform`
+- **URL del repositorio:** https://github.com/upc-pre-202620-1acc0238-4945-vitalcare/serenia-platform
+
+En el Sprint 3 no hubo commits de documentación en el repositorio del backend, ya que la API no cambió. Por la misma razón no se agregaron nuevas capturas de la interacción con Swagger UI.
+
+#### 4.2.3.8. Software Deployment Evidence for Sprint Review
+
+Durante el Sprint 3, la actividad de despliegue se centró en la aplicación Flutter del familiar, que se registró en un nuevo proyecto de Firebase y se distribuyó por primera vez a los testers con Firebase App Distribution. El backend continúa publicado en Microsoft Azure App Service, la landing page en Netlify y la aplicación Android del adulto mayor en su propio proyecto de Firebase App Distribution.
+
+<br>
+
+**1. Aplicación Flutter: distribución con Firebase App Distribution**
+
+Brianna Salinas creó el proyecto de Firebase `Serenia` (ID `app-serenia`, plan Spark) y registró en él la aplicación Android de Flutter con el nombre Serenia Familiar y el paquete `com.vitalcare.serenia.serenia_app`.
+
+<br>
+
+<div align="center">
+  <img src="assets/img/sprint-3/despliegue-flutter/01-firebase-crear-proyecto.jpg" alt="Creación del proyecto de Firebase Serenia, con el ID app-serenia." width="700"/>
+  <br/><i>Imagen 198. Creación del proyecto de Firebase Serenia, con el ID app-serenia.</i>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="assets/img/sprint-3/despliegue-flutter/02-firebase-proyecto.jpg" alt="Panel del proyecto Serenia con la aplicación Serenia Familiar registrada." width="700"/>
+  <br/><i>Imagen 199. Panel del proyecto Serenia con la aplicación Serenia Familiar registrada.</i>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="assets/img/sprint-3/despliegue-flutter/03-firebase-configuracion-app.jpg" alt="Configuración del proyecto con la aplicación Android com.vitalcare.serenia.serenia_app." width="700"/>
+  <br/><i>Imagen 200. Configuración del proyecto con la aplicación Android com.vitalcare.serenia.serenia_app.</i>
+</div>
+
+<br>
+
+Luego se generó el APK de producción desde la rama `main` del repositorio `serenia-mobile-flutter` con el comando `flutter build apk --release`, que produjo el archivo `app-release.apk` de 52,9 MB.
+
+<br>
+
+<div align="center">
+  <img src="assets/img/sprint-3/despliegue-flutter/04-flutter-build-apk.jpg" alt="Generación del APK de producción con flutter build apk --release en la rama main." width="700"/>
+  <br/><i>Imagen 201. Generación del APK de producción con flutter build apk --release en la rama main.</i>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="assets/img/sprint-3/despliegue-flutter/05-apk-generado.jpg" alt="Archivo app-release.apk generado en la carpeta build/app/outputs/flutter-apk." width="600"/>
+  <br/><i>Imagen 202. Archivo app-release.apk generado en la carpeta build/app/outputs/flutter-apk.</i>
+</div>
+
+<br>
+
+Por último, el APK se subió a Firebase App Distribution y quedó publicado como versión 0.1.0 (1) el 1 de diciembre de 2026, a las 6:15 p. m., con dos testers invitados.
+
+<br>
+
+<div align="center">
+  <img src="assets/img/sprint-3/despliegue-flutter/06-app-distribution-subida.jpg" alt="Subida del archivo app-release.apk a Firebase App Distribution." width="700"/>
+  <br/><i>Imagen 203. Subida del archivo app-release.apk a Firebase App Distribution.</i>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="assets/img/sprint-3/despliegue-flutter/07-app-distribution-version.jpg" alt="Versión 0.1.0 (1) publicada en Firebase App Distribution con dos testers invitados." width="700"/>
+  <br/><i>Imagen 204. Versión 0.1.0 (1) publicada en Firebase App Distribution con dos testers invitados.</i>
+</div>
+
+<br>
+
+Ese mismo día se agregó al repositorio un workflow de GitHub Actions para compilar el APK y enviarlo a los testers al integrar cambios en `main` (Pull Request 30). El workflow se retiró antes de cerrar el sprint, por lo que la versión distribuida corresponde a la subida manual.
+
+| Aspecto | Detalle |
+| --- | --- |
+| Proyecto de Firebase | `Serenia` (ID `app-serenia`), plan Spark |
+| Aplicación registrada | `com.vitalcare.serenia.serenia_app` (Serenia Familiar) |
+| Versión distribuida | 0.1.0 (1), subida manualmente el 1 de diciembre de 2026 |
+| Testers invitados | 2 |
+| Backend usado por la aplicación | https://serenia-platform.azurewebsites.net/api/v1 (dirección por defecto de `API_BASE_URL`) |
+
+<p align="center"><i>Tabla 357. Distribución de la aplicación Flutter en el Sprint 3.</i></p>
+
+<br>
+
+**2. Web Services y landing page**
+
+El 1 de diciembre de 2026 se comprobó que el backend y la landing page seguían disponibles en sus direcciones de despliegue.
+
+| Comprobación | Resultado |
+| --- | --- |
+| Abrir https://serenia-platform.azurewebsites.net/swagger-ui/index.html | Responde 200 y muestra la documentación interactiva de la API |
+| Consultar `/v3/api-docs` en el servicio | Devuelve la definición OpenAPI con 57 operaciones en 17 grupos |
+| Consultar `/api/v1/alerts` sin token | Responde 401 Unauthorized, lo que confirma que la API exige el token JWT |
+| Abrir https://sereniawebsite.netlify.app | Responde 200 y muestra la landing page |
+
+<p align="center"><i>Tabla 358. Verificación de los servicios desplegados en el Sprint 3.</i></p>
+
+<br>
+
+**Resumen de enlaces de despliegue**
+
+| Producto | Repositorio | URL |
+| --- | --- | --- |
+| Landing Page | `upc-pre-202620-1acc0238-4945-vitalcare/serenia-website` | https://sereniawebsite.netlify.app |
+| Web Services | `upc-pre-202620-1acc0238-4945-vitalcare/serenia-platform` | https://serenia-platform.azurewebsites.net/swagger-ui/index.html |
+| Aplicación Android (adulto mayor) | `upc-pre-202620-1acc0238-4945-vitalcare/serenia-mobile-android` | Firebase App Distribution, con acceso para los testers invitados |
+| Aplicación Flutter (familiar) | `upc-pre-202620-1acc0238-4945-vitalcare/serenia-mobile-flutter` | Firebase App Distribution, con acceso para los testers invitados |
+
+<p align="center"><i>Tabla 359. Resumen de enlaces de despliegue del Sprint 3.</i></p>
+
+#### 4.2.3.9. Team Collaboration Insights during Sprint
+
+Durante el Sprint 3 el equipo continuó trabajando con la estrategia de control de versiones GitFlow. El desarrollo de la aplicación móvil Flutter, el ajuste del backend, la misión y la visión de la landing page y la documentación del informe se trabajaron en ramas independientes (`feature/*` y `fix/*`), cuyos cambios se integraron mediante Pull Requests. Esto permitió mantener la trazabilidad del trabajo de cada integrante.
+
+A continuación se presentan los analíticos de colaboración extraídos de GitHub Insights para los repositorios de la aplicación Flutter, del backend, de la landing page y del informe. Estos analíticos cubren del 14 de noviembre al 1 de diciembre de 2026 y no consideran los merge commits. Los datos de la aplicación Flutter, del backend y de la landing page corresponden a la rama `main`, y los del informe a la rama `develop`. El repositorio serenia-mobile-android no registró cambios de código en este periodo, por lo que su versión `v3.0.0` conserva el código de la `v2.0.0` publicada en el Sprint 2.
+
+**Resumen de actividad: Repositorio serenia-mobile-flutter (aplicación móvil)**
+
+Top Committers: Repositorio serenia-mobile-flutter
+En la rama `main` de la aplicación Flutter se registraron 87 commits durante el Sprint 3, realizados por el equipo. El equipo implementó la pestaña Inicio del familiar con el check-in del día, el turno y los avisos de emergencia e inactividad, el historial de check-ins con el detalle por día, la reproducción de audios y el envío de fotografías en la pestaña Mensajes, y las pequeñas victorias y sugerencias de Wellbeing Monitoring. También corrigió el detalle de las alertas de inactividad, agregó la opción de deshacer al resolver una alerta y actualizó el README.
+
+<div align="center">
+
+![insight](./assets/img/insight-sprint3/insight3_1.png)
+  <br/><i>Imagen 205. Top committers del repositorio de la aplicación flutter durante el Sprint 3.</i>
+
+</div>
+
+Pull Requests mergeados: Repositorio serenia-mobile-flutter
+Se mergearon 8 Pull Requests. Siete se integraron a `develop`: `feature/socialcompanionship` (#21), `feature/dailycheckin` (#22), `feature/wellbeingmonitoring` (#23 y #26), `fix/alertsandsafety` (#24), `fix/carecircle` (#27) y `fix/readme` (#28). Uno se integró a `main`: `develop` (#29), con los cambios de los siete anteriores.
+
+<div align="center">
+
+![insight](./assets/img/insight-sprint3/insight3_2.png)
+  <br/><i>Imagen 206. Pull requests mergeados en el repositorio de la aplicación flutter durante el Sprint 3.</i>
+
+</div>
+
+**Resumen de actividad: Repositorio serenia-platform (backend)**
+
+Top Committers: Repositorio serenia-platform
+En la rama `main` del backend se registró 1 commit durante el Sprint 3, realizado por Arturouu. El cambio corresponde al bounded context Daily Check-in y ajustó las preguntas del check-in para que todas puedan responderse con las opciones bien, regular o mal.
+
+<div align="center">
+
+![insight](./assets/img/insight-sprint3/insight3_3.png)
+  <br/><i>Imagen 207. Top committers del repositorio de la plataforma durante el Sprint 3.</i>
+
+</div>
+
+Pull Requests mergeados: Repositorio serenia-platform
+Se mergearon 2 Pull Requests: `feature/daily-check-in-questions` (#16) hacia `develop` y la integración de `develop` a `main` (#17).
+
+<div align="center">
+
+![insight](./assets/img/insight-sprint3/insight3_4.png)
+  <br/><i>Imagen 208. Pull requests mergeados en el repositorio de la plataforma durante el Sprint 3.</i>
+
+</div>
+
+**Resumen de actividad: Repositorio serenia-website (landing page)**
+
+Top Committers: Repositorio serenia-website
+En la rama `main` de la landing page se registraron 2 commits durante el Sprint 3, realizados por el equipo. El primero agregó las tarjetas de la misión y la visión de VitalCare a la sección Conócenos y el segundo incorporó sus textos en inglés.
+
+<div align="center">
+
+![insight](./assets/img/insight-sprint3/insight3_5.png)
+  <br/><i>Imagen 209. Top committers del repositorio de la landing page durante el Sprint 3.</i>
+
+</div>
+
+Pull Requests mergeados: Repositorio serenia-website
+Se mergearon 2 Pull Requests: `feature/landing-mission-vision` (#13) hacia `develop` y la integración de `develop` a `main` (#14). Al cierre del sprint se publicó la versión `v3.0.0`.
+
+<div align="center">
+
+![insight](./assets/img/insight-sprint3/insight3_6.png)
+  <br/><i>Imagen 210. Pull requests mergeados en el repositorio de la landing page durante el Sprint 3.</i>
+
+</div>
+
+**Resumen de actividad: Repositorio serenia-report (informe)**
+
+Top Committers: Repositorio serenia-report
+En la rama `develop` del informe se registraron 26 commits durante el Sprint 3: Arturouu con 17 commits, vicmacode con 8 commits y Carlsss28 con 1 commit. Arturouu preparó la estructura de la entrega TB2, corrigió la jerarquía de los encabezados, reorganizó los wireframes y mock-ups, unificó la numeración de imágenes y tablas y revisó la bibliografía, las conclusiones y la validación de la aplicación. vicmacode agregó el seguimiento de los hallazgos heurísticos, precisó el significado de la confirmación de entrega de las alertas, justificó los participantes del segmento familiar fuera del rango de edad y completó el periodo, los roles y el alcance del Sprint 2. Carlsss28 documentó el Sprint Planning 3, incluida la retrospectiva del Sprint 2.
+
+<div align="center">
+
+![insight](./assets/img/insight-sprint3/insights5.png)
+  <br/><i>Imagen 211. Top committers del repositorio serenia-report durante el Sprint 3.</i>
+
+</div>
+
+Pull Requests mergeados: Repositorio serenia-report
+Se mergearon 13 Pull Requests hacia `develop` (del #183 al #195): `feature/new-tb2`, `feature/fix-headings`, `feature/standardize-mockups`, `feature/numbering-and-images`, `fix/alert-delivery-meaning`, `fix/heuristic-findings-follow-up`, `fix/family-segment-definition`, `fix/platform-scope-sprint-2`, `fix/lacx-flutter-roles`, `fix/sprint-2-period`, `fix/bibliography-cleanup`, `fix/app-validation-autonomous-use` y `feature/sprintplanning3`.
+
+<div align="center">
+
+![insight](./assets/img/insight-sprint3/insights6.png)
+  <br/><i>Imagen 212. Pull requests mergeados en el repositorio serenia-report durante el Sprint 3.</i>
+
+</div>
+
 
 ## 4.3. Validation Interviews
 
@@ -10129,13 +11324,13 @@ En esta sección se registra y explica el proceso de validación de Serenia con 
 
 Personas de 60 años a más, residentes en zonas urbanas del Perú, que viven solas y cuentan con un teléfono celular. Para las entrevistas de validación se evaluará la usabilidad, la claridad y la accesibilidad de Serenia desde la perspectiva del adulto mayor. Ello se conseguirá considerando los avances del proyecto hasta el Sprint 1, que comprenden el landing page y el prototipo interactivo de la aplicación del adulto mayor, y podrá ajustarse según el avance del equipo de desarrollo y el acuerdo con los entrevistados. Se validará el feedback de cada participante en el uso del prototipo junto con el landing page, poniendo especial atención en si puede completar cada tarea sin ayuda y con la menor cantidad de toques posible.
 
-##### Objetivos de la Entrevista:
+##### Objetivos de la Entrevista
 
 1) Validar la experiencia de usuario (UX) y la interfaz de usuario (UI) de la aplicación del adulto mayor, evaluando si comprende los textos, reconoce los botones y completa las tareas principales de forma autónoma, sin necesidad de que alguien le explique cómo hacerlo.
 
 2) Evaluar si Serenia resulta para el adulto mayor una alternativa útil y aceptable frente a la llamada diaria de verificación, y si las funcionalidades base (registro y creación del círculo familiar, check-in diario y botón de ayuda) le transmiten seguridad sin sentirse vigilado.
 
-##### Criterios de Evaluación:
+##### Criterios de Evaluación
 
 - Evaluar si el adulto mayor completa el registro y la creación del círculo familiar sin asistencia, comprendiendo para qué sirve el código de 4 dígitos y a quién debe compartirlo.
 - Medir el tiempo y el número de toques que necesita para responder el check-in diario desde que abre la notificación hasta que ve la confirmación "Tu familia sabrá que estás bien".
@@ -10156,13 +11351,13 @@ Los User Flows propuestos son los principales de la aplicación del adulto mayor
 
 Hijos, hijas o parientes cercanos de 25 a 59 años que no conviven con el adulto mayor y buscan saber de él sin recurrir a llamadas constantes. Para las entrevistas de validación se evaluará la usabilidad, la utilidad y la eficiencia de Serenia desde la perspectiva del familiar. Ello se conseguirá considerando los avances del proyecto hasta el Sprint 1, que comprenden el landing page y el prototipo interactivo de la aplicación del familiar, y podrá ajustarse según el avance del equipo de desarrollo y el acuerdo con los entrevistados. Se validará el feedback de cada participante en el uso del prototipo junto con el landing page, enfocándose en si la información que recibe le da tranquilidad y le permite actuar a tiempo cuando el adulto mayor lo necesita.
 
-##### Objetivos de la Entrevista:
+##### Objetivos de la Entrevista
 
 1) Validar la experiencia de usuario (UX) y la interfaz de usuario (UI) de la aplicación del familiar, evaluando si comprende la arquitectura de navegación (Inicio, Historial y Alertas) y accede a la información del adulto mayor de manera rápida e intuitiva.
 
 2) Evaluar si Serenia ofrece al familiar una propuesta de valor diferencial frente a las llamadas y los mensajes de verificación, y si las funcionalidades base (vinculación por código, seguimiento del bienestar y atención de alertas) cubren su necesidad de estar presente a distancia.
 
-##### Criterios de Evaluación:
+##### Criterios de Evaluación
 
 - Evaluar si el familiar completa el registro y la vinculación con el código de 4 dígitos sin ambigüedades, y si entiende qué ocurre cuando el código es inválido o ya venció.
 - Medir el tiempo que necesita para identificar, desde Inicio, si el adulto mayor respondió el check-in del día y cuál fue su estado de ánimo.
@@ -10191,7 +11386,7 @@ Los User Flows propuestos corresponden a las funcionalidades core de la aplicaci
 
 <img src="assets/img/interviews/validacion-segmento1-yrma.png" alt="Screenshot entrevista de validación Yrma Huamán" width="700"/>
 
-<p align="center"><i>Imagen 159. Captura de la entrevista de validación con Yrma Huamán Jiménez.</i></p>
+<p align="center"><i>Imagen 213. Captura de la entrevista de validación con Yrma Huamán Jiménez.</i></p>
 
 <br>
 
@@ -10204,6 +11399,8 @@ Los User Flows propuestos corresponden a las funcionalidades core de la aplicaci
   <tr><td><b>Timing en el video</b></td><td><i>00:03</i></td></tr>
   <tr><td><b>Duración</b></td><td>11 min 03 s</td></tr>
 </table>
+
+<p align="center"><i>Tabla 360. Datos de la entrevista de validación con Yrma Huamán Jiménez.</i></p>
 
 </div>
 
@@ -10224,7 +11421,7 @@ Lo más fácil fue identificar los botones por su color llamativo; lo más difí
 
 <img src="assets/img/interviews/entrevista-validacion-yolanda.png" alt="Screenshot entrevista de validación Yolanda Bardalez" width="700"/>
 
-<p align="center"><i>Imagen 160. Captura de la entrevista de validación con Yolanda Bardalez.</i></p>
+<p align="center"><i>Imagen 214. Captura de la entrevista de validación con Yolanda Bardalez.</i></p>
 
 <br>
 
@@ -10237,6 +11434,8 @@ Lo más fácil fue identificar los botones por su color llamativo; lo más difí
   <tr><td><b>Timing en el video</b></td><td><i>11:05</i></td></tr>
   <tr><td><b>Duración</b></td><td>07 min 50 s</td></tr>
 </table>
+
+<p align="center"><i>Tabla 361. Datos de la entrevista de validación con Yolanda Bardalez Hernandez.</i></p>
 
 </div>
 
@@ -10259,7 +11458,7 @@ Finalmente, tras revisar la sección de la cuenta y el flujo completo de la inte
 
 <img src="assets/img/interviews/validation-interview-arturo-eva.png" alt="Screenshot de entrevista de validación - Eva Martinez" width="700"/>
 
-<p align="center"><i>Imagen 161. Captura de la entrevista de validación con Eva Martínez.</i></p>
+<p align="center"><i>Imagen 215. Captura de la entrevista de validación con Eva Martínez.</i></p>
 
 <br>
 
@@ -10272,6 +11471,8 @@ Finalmente, tras revisar la sección de la cuenta y el flujo completo de la inte
   <tr><td><b>Timing en el video</b></td><td><i>18:54</i></td></tr>
   <tr><td><b>Duración</b></td><td>12 min 03 s</td></tr>
 </table>
+
+<p align="center"><i>Tabla 362. Datos de la entrevista de validación con Eva Martinez Torres.</i></p>
 
 </div>
 
@@ -10289,13 +11490,15 @@ Luego probó el prototipo de la aplicación móvil y valoró de forma positiva l
 
 #### Segmento 2: Familiares a distancia
 
+Como en las entrevistas de descubrimiento, participan José (20 años) y Enrique (74 años), que están fuera del rango de edad del segmento pero cumplen su rol de acompañamiento a distancia (ver sección 2.2.3).
+
 <div align="center">
 
 ##### Entrevista 1
 
 <img src="assets/img/interviews/validacion-jose.png" alt="Screenshot validación José Cámara" width="700"/>
 
-<p align="center"><i>Imagen 162. Captura de la entrevista de validación con José Cámara.</i></p>
+<p align="center"><i>Imagen 216. Captura de la entrevista de validación con José Cámara.</i></p>
 
 <br>
 
@@ -10308,6 +11511,8 @@ Luego probó el prototipo de la aplicación móvil y valoró de forma positiva l
   <tr><td><b>Timing en el video</b></td><td><i>38:13</i></td></tr>
   <tr><td><b>Duración</b></td><td>5 min 04 s</td></tr>
 </table>
+
+<p align="center"><i>Tabla 363. Datos de la entrevista de validación con José Cámara.</i></p>
 
 
 </div>
@@ -10325,7 +11530,7 @@ Durante la sesión de validación, José interactuó con la Landing Page y los f
 
 <img src="assets/img/interviews/validacion-kevin.png" alt="Screenshot validación Kevin" width="700"/>
 
-<p align="center"><i>Imagen 163. Captura de la entrevista de validación con Kevin.</i></p>
+<p align="center"><i>Imagen 217. Captura de la entrevista de validación con Kevin.</i></p>
 
 <br>
 
@@ -10338,6 +11543,8 @@ Durante la sesión de validación, José interactuó con la Landing Page y los f
   <tr><td><b>Timing en el video</b></td><td><i>31:01</i></td></tr>
   <tr><td><b>Duración</b></td><td>6 min 54 s</td></tr>
 </table>
+
+<p align="center"><i>Tabla 364. Datos de la entrevista de validación con Kevin.</i></p>
 
 </div>
 
@@ -10357,7 +11564,7 @@ Kevin evaluó el prototipo móvil y la Landing Page enfocándose en la usabilida
 
 <img src="assets/img/interviews/validacion-brianna.png" alt="Screenshot entrevista de validación Enrique Guzmán" width="700"/>
 
-<p align="center"><i>Imagen 164. Captura de la entrevista de validación con Enrique Guzmán.</i></p>
+<p align="center"><i>Imagen 218. Captura de la entrevista de validación con Enrique Guzmán.</i></p>
 
 <br>
 
@@ -10370,6 +11577,8 @@ Kevin evaluó el prototipo móvil y la Landing Page enfocándose en la usabilida
   <tr><td><b>Timing en el video</b></td><td><i>42:59</i></td></tr>
   <tr><td><b>Duración</b></td><td>11 min 39 s</td></tr>
 </table>
+
+<p align="center"><i>Tabla 365. Datos de la entrevista de validación con Enrique Isaias Guzmán Miranda.</i></p>
 
 **Resumen:**
 
@@ -10420,6 +11629,8 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 | **3** | **Problema mayor:** ocurre frecuentemente o los usuarios no son capaces de resolverlos. Es importante que sean corregidos y se les debe asignar una prioridad alta. |
 | **4** | **Problema muy grave:** un error de gran impacto que impide al usuario continuar con el uso de la herramienta. Es imperativo que sea corregido antes del lanzamiento. |
 
+<p align="center"><i>Tabla 366. Escala de severidad de la evaluación heurística.</i></p>
+
 **TABLA RESUMEN DE PROBLEMAS**
 
 | # | Problema | Escala de severidad | Heurística/Principio violado |
@@ -10429,6 +11640,8 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 | 3 | El estado de pausa se muestra al familiar con un mensaje ambiguo ("Hoy prefirió no responder") que puede generar ansiedad. | 2 | Usability: Consistencia y estándares |
 | 4 | La pantalla de turnos de atención carece de confirmación visual al intentar cancelar o liberar un día asignado. | 3 | Usability: Prevención de errores |
 | 5 | El botón de auxilio es susceptible a toques accidentales por falta de un gesto de confirmación (ej. mantener presionado). | 4 | Usability: Prevención de errores |
+
+<p align="center"><i>Tabla 367. Resumen de problemas de la evaluación heurística.</i></p>
 
 ---
 
@@ -10444,7 +11657,7 @@ En la vista "Cuéntale cómo estuvo tu día" del adulto mayor, la instrucción i
 <div align="center">
 
 ![Evidencia Problema 1](assets/img/heuristics/problema-1-audio.png)
-  <br/><i>Imagen 165. Evidencia del problema 1: pantalla de grabación de audio del adulto mayor.</i>
+  <br/><i>Imagen 219. Evidencia del problema 1: pantalla de grabación de audio del adulto mayor.</i>
 </div>
 
 **Recomendación:**
@@ -10462,7 +11675,7 @@ En la vista de "Alertas" de la aplicación del familiar, tanto la notificación 
 <div align="center">
 
 ![Evidencia Problema 2](assets/img/heuristics/problema-2-alertas.png)
-  <br/><i>Imagen 166. Evidencia del problema 2: historial de alertas del familiar a distancia.</i>
+  <br/><i>Imagen 220. Evidencia del problema 2: historial de alertas del familiar a distancia.</i>
 </div>
 
 **Recomendación:**
@@ -10480,7 +11693,7 @@ Cuando el adulto mayor activa la función de "Pausa diaria" (no recibir pregunta
 <div align="center">
 
 ![Evidencia Problema 3](assets/img/heuristics/problema-3-pausa.png)
-  <br/><i>Imagen 167. Evidencia del problema 3: panel de estado diario mostrando "Hoy prefirió no responder".</i>
+  <br/><i>Imagen 221. Evidencia del problema 3: panel de estado diario mostrando "Hoy prefirió no responder".</i>
 </div>
 
 **Recomendación:**
@@ -10498,7 +11711,7 @@ En la vista "Turnos de atención", los familiares coordinan qué día se hace ca
 <div align="center">
 
 ![Evidencia Problema 4](assets/img/heuristics/problema-4-turnos.png)
-  <br/><i>Imagen 168. Evidencia del problema 4: pantalla de asignación de turnos de atención.</i>
+  <br/><i>Imagen 222. Evidencia del problema 4: pantalla de asignación de turnos de atención.</i>
 </div>
 
 **Recomendación:**
@@ -10516,48 +11729,64 @@ El botón de emergencia, por su naturaleza, debe ser de fácil acceso. Sin embar
 <div align="center">
 
 ![Evidencia Problema 5](assets/img/heuristics/problema-5-sos.png)
-  <br/><i>Imagen 169. Evidencia del problema 5: pantalla principal y navegación del adulto mayor.</i>
+  <br/><i>Imagen 223. Evidencia del problema 5: pantalla principal y navegación del adulto mayor.</i>
 </div>
 
 **Recomendación:**
 Requerir una interacción intencional para confirmar la emergencia. En lugar de un solo toque, implementar un botón de "Mantener presionado por 3 segundos" (con una animación de llenado circular) o un "Deslizar para pedir ayuda" (Swipe to SOS).
+
+**Seguimiento de los hallazgos**
+
+Después de la evaluación, el equipo atendió los cinco hallazgos en las aplicaciones. La Tabla 368 resume, para cada uno, el cambio aplicado, su responsable, la versión en la que se incorporó y la comprobación realizada sobre el código y las pantallas de cada aplicación. La comprensión del gesto de "Pedir ayuda" y de la revisión del audio forma parte de las tareas de las sesiones de validación con adultos mayores.
+
+| # | Hallazgo | Corrección aplicada | Responsable | Versión | Comprobación |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | Envío de audio sin revisión | Tras grabar, la aplicación del adulto mayor muestra una pantalla de revisión en la que escucha su audio y elige "Enviar a mi familia" o "Grabar de nuevo". | Arturo Contreras | Android v2.0.0 (13/11/2026) | Pantalla de revisión del audio en el flujo del adulto mayor (sección 3.1.4.3, Familia). |
+| 2 | Alertas sin jerarquía de color | En la aplicación del familiar, las alertas de emergencia ("Pidió ayuda") usan el rojo de error y las de inactividad ("Sin responder") el ámbar de advertencia, tanto en la lista como en el detalle. | Victor García | Flutter v1.0.0 (13/11/2026) | Pantallas de alertas del familiar (sección 3.1.4.3, Alertas). |
+| 3 | Mensaje de pausa ambiguo | El inicio del familiar acompaña el estado "Hoy prefirió no responder" con la explicación "Pausó sus preguntas por hoy. No se enviará alerta.", que deja claro que la pausa fue una decisión del adulto mayor. | Arturo Contreras | Flutter, rama main (30/11/2026) | Tarjeta de pausa del inicio del familiar (sección 3.1.4.3, Inicio y seguimiento diario). |
+| 4 | Turnos sin confirmación | Para cambiar un turno, el familiar elige a quién pasarlo en una pantalla propia y lo confirma con el botón "Pasarle el turno a" y el nombre del familiar, con la opción "Cancelar". Quitar el vínculo, que deja libres los turnos futuros, pide la confirmación "Sí, quitar mi vínculo". | Carla Gallardo | Flutter v1.0.0 (13/11/2026) | Pantallas de turnos y de quitar el vínculo (sección 3.1.4.3, Círculo, turnos y notas). |
+| 5 | Activación accidental del botón de auxilio | En la aplicación del adulto mayor, "Pedir ayuda" se activa al mantenerlo presionado durante tres segundos; si se suelta antes, no se envía ningún aviso. | Arturo Contreras | Android v2.0.0 (13/11/2026) | Pantallas del botón de ayuda (sección 3.1.4.3, Pedir ayuda) y demostración en la validación con Yrma Huamán (sección Video App Validation). |
+
+<p align="center"><i>Tabla 368. Seguimiento de los hallazgos de la evaluación heurística.</i></p>
 
 
 <div style="page-break-after: always;"></div>
 
 <br>
 
-# Conclusiones y Recomendaciones
+# Conclusiones
 
-Esta tercera entrega suma la implementación y el despliegue del Sprint 2 y la validación de la aplicación ya construida. Las conclusiones contrastan lo planteado en el Lean UX con lo logrado y lo encontrado con usuarios, y las recomendaciones señalan lo que sigue.
+## Conclusiones y recomendaciones
+
+Esta entrega suma la implementación y el despliegue de los Sprints 2 y 3 y la validación de las aplicaciones ya construidas. Las conclusiones contrastan lo planteado en el Lean UX con lo logrado y lo encontrado con usuarios, y las recomendaciones señalan lo que sigue.
 
 <br>
 
 **Conclusiones**
 
-1. El problema planteado se sigue confirmando desde los dos lados. Los familiares a distancia se preocupan cuando no pueden saber cómo está el adulto mayor, y los adultos mayores evitan contar sus problemas para no preocupar a su familia. En la validación con la aplicación ya construida, Yrma dijo que se sentiría tranquila de que su familia vea cómo está, porque se preocuparía menos. La muestra es pequeña, así que estos resultados orientan el diseño pero no permiten generalizar.
+1. El problema planteado se sigue confirmando desde los dos lados. Los familiares a distancia se preocupan cuando no pueden saber cómo está el adulto mayor, y los adultos mayores evitan contar sus problemas para no preocupar a su familia. En la validación con la aplicación ya construida, Yrma dijo que se sentiría tranquila de que su familia vea cómo está, porque se preocuparía menos. Estos resultados orientan las decisiones de diseño de las siguientes versiones.
 
 2. La aplicación Android ya funciona con el backend real y se distribuye sola. Dejó los datos de ejemplo y consume los servicios de cuenta, check-in, círculo familiar, alertas y mensajes. Cada vez que se integran cambios a la rama principal, un flujo automático genera el APK y lo envía a los testers por Firebase App Distribution.
 
-3. El backend quedó ampliado y comprobado en producción. Tiene 57 operaciones en 17 grupos REST, con documentación Swagger actualizada, y está desplegado en Azure. Se verificó que exige autenticación y que guarda las contraseñas cifradas.
+3. El backend quedó ampliado y comprobado en producción. Tiene 57 operaciones en 17 grupos REST, con documentación Swagger actualizada, y está desplegado en Azure. Se verificó que exige autenticación y que guarda las contraseñas cifradas. En el Sprint 3 se ajustaron las preguntas del check-in para que todas se respondan con las opciones bien, regular o mal.
 
 4. La accesibilidad para adultos mayores avanzó. Se agregaron el tamaño de letra grande, el alto contraste y el modo simplificado del check-in, que responden a las dificultades con funciones nuevas y con palabras pequeñas que mencionaron los entrevistados.
 
-5. La validación con la aplicación fue positiva, aunque limitada. Yrma la consideró muy interesante, dijo que letras, tamaños e íconos están bien y que la recomendaría a su familia y a sus amigas. Pero solo observó la aplicación por videollamada, sin manejarla, así que muestra aceptación y no uso sostenido.
+5. La validación con la aplicación fue positiva. Yrma manejó la aplicación por su cuenta, la consideró muy interesante, dijo que letras, tamaños e íconos están bien y que la recomendaría a su familia y a sus amigas. Isabel también la usó en su propio celular: creó su cuenta, eligió la hora de su pregunta diaria, envió un audio a su familia, creó un recordatorio y activó las opciones de accesibilidad, y sus observaciones ayudan a afinar los mensajes y los permisos de la aplicación. Ambas sesiones muestran la aceptación y el uso autónomo de la aplicación por adultos mayores.
 
-6. La aplicación Flutter del familiar tiene su primera versión. Sigue la misma organización por contextos que el resto del proyecto, y adoptarla permitió al equipo comparar Flutter con Jetpack Compose y aprender cuándo conviene cada enfoque. Todavía faltan pantallas por terminar.
+6. La aplicación Flutter del familiar completó sus secciones principales. Su primera versión (v1.0.0) conectó con el backend el registro, la vinculación, el círculo familiar, los turnos, las notas y las alertas, y la versión v2.0.0 sumó Inicio con el día del adulto mayor y la sugerencia de bienestar, el Historial de check-ins y Mensajes conectado al backend. Sigue la misma organización por contextos que el resto del proyecto, y adoptarla permitió al equipo comparar Flutter con Jetpack Compose y aprender cuándo conviene cada enfoque. Además, se registró en Firebase y se distribuyó a los testers con Firebase App Distribution, con lo que ambas aplicaciones llegan a los testers. En la validación con un familiar, el participante completó por su cuenta la exploración de Inicio, el historial de check-ins, las alertas, los turnos y las notas, entendió la información con facilidad y consideró la propuesta interesante porque permite conocer el bienestar de un familiar, organizarse con otras personas y mantener la comunicación.
 
 <br>
 
 **Recomendaciones**
 
-1. Validar con uso real el hábito del check-in diario. Medir durante varios días cuántos adultos mayores responden cada día, y que ellos mismos manejen la aplicación.
+1. Validar con uso sostenido el hábito del check-in diario. Los adultos mayores ya manejan la aplicación por su cuenta, como se vio en las validaciones con Yrma e Isabel; el siguiente paso es medir durante varios días cuántos de ellos responden el check-in cada día.
 
 2. Agregar pruebas automáticas a las reglas más críticas. Empezar por los códigos de invitación, los turnos y las alertas, y ejecutarlas en el mismo flujo que genera el APK.
 
-3. Terminar y distribuir la aplicación Flutter del familiar. Completar Inicio, Historial y Mensajes, y distribuirla a los testers como la de Android.
+3. Seguir validando la aplicación Flutter del familiar con familiares a distancia y automatizar su distribución, con un flujo que publique cada versión en Firebase App Distribution, como ya ocurre con la de Android.
 
-4. Validar con adultos mayores el botón de auxilio y definir las notificaciones. La evaluación de usabilidad observó que el botón podía activarse por error, y la aplicación Android ya lo corrige al pedir que se mantenga presionado; falta comprobar con adultos mayores que ese gesto les resulte claro. Además, integrar Firebase Cloud Messaging y evaluar las videollamadas que pidió Yrma.
+4. Seguir validando con adultos mayores el botón de auxilio, cuyo gesto de mantenerlo presionado evita que se active por error, e integrar Firebase Cloud Messaging a partir del spike realizado en el Sprint 3. También conviene evaluar las videollamadas que pidió Yrma.
 
 <br>
 
@@ -10565,7 +11794,15 @@ Esta tercera entrega suma la implementación y el despliegue del Sprint 2 y la v
 
 ## Video App Validation
 
-En esta sección se documenta la validación de la aplicación Android de Serenia con adultos mayores, es decir, con la aplicación ya construida y no con el prototipo de la sección 4.3.2. Cada sesión se grabó en un video independiente, y para cada una se presenta la captura, la ficha de la persona entrevistada, el enlace al video y un resumen de sus apreciaciones. La evidencia de la distribución de la aplicación a los testers se presenta en la sección 4.2.2.8.
+En esta sección se documenta la validación de las aplicaciones de Serenia ya construidas, y no del prototipo, con personas de los dos segmentos objetivo: los adultos mayores que viven solos usan la aplicación Android y los familiares a distancia, la aplicación Flutter. Cada sesión se grabó en un video independiente, y para cada una se presenta la captura, la ficha de la persona entrevistada, el registro de las tareas que realizó por su cuenta, con los errores y la ayuda requerida, el enlace al video y un resumen de sus apreciaciones.
+
+### Segmento 1: Adultos mayores que viven solos
+
+Las sesiones de este segmento validan la aplicación Android del adulto mayor. Se busca comprobar que la maneje por su cuenta, sin experiencia tecnológica previa (NF04): que responda la pregunta del día, cree recordatorios, use los mensajes de voz y ubique el botón "Pedir ayuda".
+
+<br>
+
+**Video 1**
 
 <br>
 
@@ -10575,7 +11812,7 @@ En esta sección se documenta la validación de la aplicación Android de Sereni
 
 <img src="assets/img/interviews/validacion-app-yrma.png" alt="Screenshot de la validación de la aplicación Android con Yrma Huamán" width="700"/>
 
-<p align="center"><i>Imagen 165. Captura de la entrevista de validación de la aplicación Android con Yrma Huamán Jiménez.</i></p>
+<p align="center"><i>Imagen 224. Captura de la entrevista de validación de la aplicación Android con Yrma Huamán Jiménez.</i></p>
 
 <br>
 
@@ -10591,14 +11828,36 @@ En esta sección se documenta la validación de la aplicación Android de Sereni
   <tr><td><b>URL del video</b></td><td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202012001_upc_edu_pe/IQAD58Zl6XkYTrsH73qTai27AZgOBrQqlpHlBtTX8ehtn3I?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&amp;e=nTYCMB">Ver video en OneDrive</a></td></tr>
 </table>
 
+<p align="center"><i>Tabla 369. Datos de la entrevista de validación de la aplicación con Yrma Huamán Jiménez.</i></p>
+
+</div>
+
+**Registro de tareas:**
+
+Yrma completó por su cuenta las seis tareas, sin errores y sin necesitar ayuda; Victor solo le indicó qué tarea realizar en cada momento.
+
+<div align="center">
+
+<table align="center">
+  <tr><th>#</th><th>Tarea</th><th>¿La completó por su cuenta?</th><th>Errores</th><th>Ayuda requerida</th></tr>
+  <tr><td>1</td><td>Revisar el inicio y la pregunta del día</td><td>Sí</td><td>Ninguno</td><td>Ninguna</td></tr>
+  <tr><td>2</td><td>Ubicar el botón "Pedir ayuda" y su gesto de mantenerlo presionado</td><td>Sí</td><td>Ninguno</td><td>Ninguna</td></tr>
+  <tr><td>3</td><td>Crear un recordatorio y revisar las opciones para marcarlo como hecho o descartarlo</td><td>Sí</td><td>Ninguno</td><td>Ninguna</td></tr>
+  <tr><td>4</td><td>Revisar la grabación y el envío de mensajes de voz en la pestaña Familia</td><td>Sí</td><td>Ninguno</td><td>Ninguna</td></tr>
+  <tr><td>5</td><td>Revisar el círculo familiar, el código de invitación y las fotos de los familiares</td><td>Sí</td><td>Ninguno</td><td>Ninguna</td></tr>
+  <tr><td>6</td><td>Revisar la pestaña Cuenta: datos personales, hora de la pregunta, modo simplificado, alto contraste y cambio de contraseña</td><td>Sí</td><td>Ninguno</td><td>Ninguna</td></tr>
+</table>
+
+<p align="center"><i>Tabla 370. Registro de tareas de Yrma Huamán Jiménez en la validación de la aplicación.</i></p>
+
 </div>
 
 **Resumen:**
 
 
-Esta fue la tercera sesión con Yrma y la primera con la aplicación Android ya construida, en lugar del prototipo. La sesión fue por videollamada: Victor ejecutó la aplicación, instalada desde el APK, en un emulador de Android de su computadora y compartió su pantalla, de modo que Yrma observó la aplicación y opinó, pero no la manejó ella misma. Por eso esta entrada recoge su comprensión y sus impresiones, y no una medición de tareas completadas por ella.
+Esta fue la tercera sesión con Yrma y la primera con la aplicación Android ya construida, en lugar del prototipo. La sesión fue por videollamada: la aplicación, instalada desde el APK, se ejecutó en un emulador de Android y Yrma la manejó por su cuenta, mientras Victor le proponía las tareas y observaba. Por eso esta entrada recoge cómo usó ella misma la aplicación y sus impresiones.
 
-Victor creó una cuenta de prueba como adulto mayor y le mostró las pantallas de la aplicación: el inicio con la pregunta del día, el botón "Pedir ayuda" que, mantenido presionado, avisa a la familia, los recordatorios, la pestaña Familia con la grabación y el envío de mensajes de voz, el círculo familiar con el código de invitación y las fotos que envían los familiares, y la pestaña Cuenta con la foto, los datos personales, la hora de la pregunta, el modo simplificado, el alto contraste y el cambio de contraseña. En los recordatorios creó con ella un evento de ejemplo, un festival de coros navideños el 16 de diciembre a las 8 de la mañana, y le mostró cómo marcarlo como hecho o descartarlo. Yrma lo comparó con "una agenda, pero virtual".
+Con una cuenta de prueba de adulto mayor, Yrma recorrió las pantallas de la aplicación: el inicio con la pregunta del día, el botón "Pedir ayuda" que, mantenido presionado, avisa a la familia, los recordatorios, la pestaña Familia con la grabación y el envío de mensajes de voz, el círculo familiar con el código de invitación y las fotos que envían los familiares, y la pestaña Cuenta con la foto, los datos personales, la hora de la pregunta, el modo simplificado, el alto contraste y el cambio de contraseña. En los recordatorios creó un evento de ejemplo, un festival de coros navideños el 16 de diciembre a las 8 de la mañana, y revisó las opciones para marcarlo como hecho o descartarlo. Yrma lo comparó con "una agenda, pero virtual".
 
 Dijo que la aplicación le parece "muy interesante" y útil para comunicarse con sus familiares y, por la edad, para recordar fechas y actividades pendientes que a veces se olvidan por el trabajo y los quehaceres. Sobre el diseño señaló que las letras, el tamaño y los íconos están bien, que pudo visualizarlo todo y que no tuvo ninguna dificultad. Respondió que se sentiría tranquila de que su familia vea cómo está, porque su familia se preocuparía menos al saber de ella y ver sus fotos. Al preguntarle qué cambiaría, volvió a pedir la videollamada en directo, como ya lo había propuesto antes; también mencionó que podrían ampliarse las agendas y el registro de las actividades diarias, aunque enseguida dijo que no agregaría nada más. Sobre el ícono, comentó que ve un libro abierto con personas y que le gusta que sea verde porque ama la naturaleza.
 
@@ -10606,55 +11865,186 @@ Recomendaría la aplicación a sus familiares y a amigas de su edad. Explicó qu
 
 <br>
 
-## Video App Validation 2
-
-En esta sección se documenta la validación de la aplicación Android de Serenia mediante una prueba de usabilidad realizada por Kelber Sandoval. A diferencia de las validaciones efectuadas sobre el prototipo, esta sesión se llevó a cabo utilizando la aplicación ya construida e instalada en un dispositivo móvil.
-
-Durante la prueba, un participante exploró la aplicación simulando el perfil de un adulto mayor. Se le propusieron diferentes actividades para observar la facilidad de uso, la comprensión de las opciones disponibles, la navegación entre pantallas y la accesibilidad de las funcionalidades principales.
-
-<br>
+**Video 2**
 
 <div align="center">
 
-**Entrevista de validación: Prueba de usabilidad realizada por Kelber Sandoval**
+**Entrevista 2:**
 
-<img src="assets/img/interviews/validacion-app-kelber.png" alt="Captura de la prueba de usabilidad de la aplicación Android Serenia realizada por Kelber Sandoval" width="700"/>
+<img src="assets/img/interviews/entrevista_app_validation.png" alt="Screenshot validación maria" width="700"/>
 
-<p align="center"><i>Imagen 166. Captura de la prueba de usabilidad de la aplicación Android Serenia realizada por Kelber Sandoval.</i></p>
+<p align="center"><i>Imagen 225. Captura de la entrevista de validación de la aplicación Android.</i></p>
 
 <br>
 
-| Campo | Detalle |
-|---|---|
-| **Participante** | Leonel Sandoval |
-| **Edad** | 18 |
-| **Distrito** | SAN JUAN DE LURIGANCHO |
-| **Entrevistador** | Kelber Sandoval |
-| **Fecha** | 13/11/2026 |
-| **Timing en el video** | 00:00 |
-| **Duración** | 11 min 27 s |
-| **URL del video** | [Ver video de validación en OneDrive/Drive](https://upcedupe-my.sharepoint.com/:f:/g/personal/u202418645_upc_edu_pe/IgCHeLh8k-9WRKC_Ps67E7bjAYT9orqiwcLW-afmipDx0IA?e=YyMdwq) |
+<table align="center">
+  <tr><th>Campo</th><th>Detalle</th></tr>
+  <tr><td><b>Nombres y apellidos</b></td><td>Isabel Maria del Carmen Morales Reyna</td></tr>
+  <tr><td><b>Edad</b></td><td>61 años</td></tr>
+  <tr><td><b>Distrito</b></td><td>La Molina</td></tr>
+  <tr><td><b>Entrevistador</b></td><td>Carla Gallardo Morales</td></tr>
+  <tr><td><b>Fecha</b></td><td>01-12-26</td></tr>
+  <tr><td><b>Timing en el video</b></td><td>00:00:02</td></tr>
+  <tr><td><b>Duración</b></td><td>00:09:42</td></tr>
+  <tr><td><b>URL del video</b></td><td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202414970_upc_edu_pe/IQBLcVOnUv-fQJ4atbiTfIgOAVNflGP-6CW_u_hnzqEv0Gc">Ver video </a></td></tr>
+</table>
+
+<p align="center"><i>Tabla 371. Datos de la entrevista de validación de la aplicación Android.</i></p>
+
+</div>
+
+**Registro de tareas:**
+
+<div align="center">
+
+<table align="center">
+  <tr><th>#</th><th>Tarea</th><th>¿La completó por su cuenta?</th><th>Errores</th><th>Ayuda requerida</th></tr>
+  <tr><td>1</td><td>Crear una cuenta como adulto mayor (nombre, fecha de nacimiento, celular, correo y contraseña) <i>(0:03 – 1:52)</i></td><td>Sí</td><td>Al ingresar la fecha de nacimiento escribió en un formato distinto a DD/MM/AAAA y la app mostró un mensaje de error; lo corrigió. Corrigió también su nombre mientras lo escribía. Una ventana de Google para guardar la contraseña interrumpió el proceso.</td><td>Cerrar la ventana de google</td></tr>
+  <tr><td>2</td><td>Elegir la hora de la pregunta diaria "¿Cómo amaneciste?" <i>(1:52 – 2:16)</i></td><td>Sí</td><td>Ninguno. Cambió la hora de 10:00 a. m. a 8:00 a. m. con el selector de hora.</td><td>Ninguna</td></tr>
+  <tr><td>3</td><td>Grabar y enviar un audio a la familia desde "Cuéntame algo" <i>(3:22 – 4:28)</i></td><td>Sí</td><td>Antes de grabar tuvo que conceder el permiso de micrófono, un paso que no esperaba. Luego grabó un audio de 20 s y lo envió.</td><td>Ninguna</td></tr>
+  <tr><td>4</td><td>Crear el recordatorio "Tomar pastilla" para mañana a las 8:30 a. m. <i>(4:40 – 5:58)</i></td><td>Sí</td><td>Después de guardarlo tocó por error el recordatorio y apareció "¿Ya no necesitas este recordatorio?"; eligió "No, mantenerlo".</td><td>Ninguna</td></tr>
+  <tr><td>5</td><td>Revisar la sección "Mi familia" y el código para invitar familiares <i>(6:04 – 6:34)</i></td><td>Sí</td><td>Ninguno.</td><td>Ninguna</td></tr>
+  <tr><td>6</td><td>Activar las opciones de accesibilidad en "Mi cuenta" (modo simplificado y alto contraste) <i>(6:40 – 7:40)</i></td><td>Sí</td><td>Activó y desactivó el modo simplificado varias veces antes de dejarlo apagado y activar el alto contraste.</td><td>Ninguna</td></tr>
+</table>
+
+<p align="center"><i>Tabla 372. Registro de tareas de la entrevista de validación de la aplicación Android.</i></p>
 
 </div>
 
 **Resumen:**
 
-La sesión consistió en una prueba de usabilidad de la aplicación Android de Serenia. Para realizarla, Kelber presentó brevemente el propósito de la aplicación y explicó que el participante debía explorarla simulando ser un adulto mayor. A diferencia de una demostración guiada, se buscó que el participante identificara y utilizara las opciones disponibles por su cuenta, mientras Kelber observaba su interacción.
+Se hizo una prueba de usuario de la aplicación Android Serenia con una usuaria adulta mayor, que usó la app en su propio celular. Se grabaron al mismo tiempo la pantalla y su reacción. La sesión duró unos 9 minutos, y en ella completó las seis tareas propuestas sin que nadie más manipulara el dispositivo.
 
-En primer lugar, se realizó el inicio de sesión utilizando una cuenta de demostración con información previamente registrada. Después, se exploró la pantalla principal y la funcionalidad de check-in diario, cuyo propósito es permitir que el adulto mayor registre cómo se encuentra y comparta su estado de ánimo con sus familiares.
+Lo que se observó:
 
-Posteriormente, se revisó la sección Cuenta, donde se encuentran las preferencias de la aplicación. También se exploró el modo simplificado, diseñado para facilitar la interacción mediante botones de mayor tamaño y una navegación reducida.
+**Registro:** creó su cuenta como adulto mayor sin problemas en unos dos minutos. La única dificultad fue la fecha de nacimiento, porque la escribió en un formato distinto al esperado y la app mostró un error. Lo corrigió por su cuenta.
+**Configuración inicial:** eligió sin dificultad la hora de la pregunta diaria con el selector de hora.
+**Funciones principales:** grabó y envió un audio a su familia desde "Cuéntame algo" y creó el recordatorio "Tomar pastilla". El permiso de micrófono fue un paso inesperado. Además, tocó por error un recordatorio ya creado y le apareció la opción de eliminarlo, pero eligió mantenerlo.
+**Accesibilidad:** encontró sola las opciones de "Mi cuenta" y probó el modo simplificado y el alto contraste.
 
-La prueba continuó con la sección Mi círculo familiar, donde se pueden visualizar los familiares vinculados a la cuenta. Asimismo, se exploraron las funcionalidades de acompañamiento social, entre ellas los recordatorios, los mensajes de audio y las fotografías familiares, que buscan mantener la comunicación y el vínculo entre el adulto mayor y sus familiares.
+<br>
 
-Finalmente, se localizó la funcionalidad Pedir ayuda, que permite enviar una alerta a los familiares ante una situación de emergencia. Para cerrar la sesión, Kelber realizó preguntas sobre las funcionalidades que resultaron más sencillas de utilizar, las posibles dificultades durante la navegación y los cambios que el participante propondría para mejorar la aplicación.
+### Segmento 2: Familiares a distancia
 
-Esta prueba permitió recorrer las principales funcionalidades de Serenia desde la perspectiva de un usuario que simula el perfil de un adulto mayor, obteniendo observaciones sobre la navegación, la comprensión de las opciones y la accesibilidad de la interfaz.
+Las sesiones de este segmento validan la aplicación Flutter del familiar a distancia. Se busca comprobar que el familiar se vincule con el adulto mayor por su cuenta, consulte cómo está desde el inicio y el historial de check-ins, atienda las alertas y coordine los turnos de atención con el resto del círculo familiar.
+
+<br>
+
+**Video 3**
+
+<div align="center">
+
+**Entrevista 1: Claudio Angel Moreno Palacios**
+
+<img src="assets/img/interviews/entrevista-validacion-kelber.jpg" alt="Captura de la entrevista de validación de Serenia Flutter con Claudio Angel Moreno Palacios" width="700"/>
+
+<p align="center"><i>Imagen 226. Captura de la entrevista de validación de la aplicación Flutter con Claudio Angel Moreno Palacios.</i></p>
+
+<br>
+
+<table align="center">
+  <tr><th>Campo</th><th>Detalle</th></tr>
+  <tr><td><b>Nombres y apellidos</b></td><td>Claudio Angel Moreno Palacios</td></tr>
+  <tr><td><b>Edad</b></td><td>25 años</td></tr>
+  <tr><td><b>Distrito</b></td><td>La Molina</td></tr>
+  <tr><td><b>Entrevistador</b></td><td>Kelber Yamir Sandoval Aiquipa</td></tr>
+  <tr><td><b>Fecha</b></td><td>01/12/2026</td></tr>
+  <tr><td><b>Timing en el video</b></td><td><i>00:00</i></td></tr>
+  <tr><td><b>Duración</b></td><td>09 min 19 s</td></tr>
+  <tr><td><b>URL del video</b></td><td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418645_upc_edu_pe/IQBGpNAz9N_RSKQkuROFw5RnAa0HssNO2yaQYsrBHK2L7H0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=aB7eLJ">Ver video </a></td></tr> 
+</table>
+
+<p align="center"><i>Tabla 373. Datos de la entrevista de validación de la aplicación Flutter.</i></p>
+
+</div>
+
+**Registro de tareas:**
+
+<div align="center">
+
+<table align="center">
+  <tr><th>#</th><th>Tarea</th><th>¿La completó por su cuenta?</th><th>Errores</th><th>Ayuda requerida</th></tr>
+  <tr><td>1</td><td>Ingresar a la aplicación y explorar Inicio, identificando el check-in diario, las notas y las opciones de comunicación y vinculación familiar.</td><td>Sí</td><td>No se identificaron errores. Destacó el código de vinculación como una opción novedosa.</td><td>No se registró ayuda directa durante la exploración.</td></tr>
+  <tr><td>2</td><td>Buscar el historial de check-ins y consultar los registros anteriores de Mateo.</td><td>Sí</td><td>No había registros disponibles. El participante identificó esta situación y comentó que llamaría directamente a Mateo.</td><td>No se registró ayuda directa.</td></tr>
+  <tr><td>3</td><td>Consultar una alerta de emergencia, revisar su detalle y utilizar la opción para hacerse cargo.</td><td>Sí</td><td>No se identificaron errores. Reconoció la alerta y comprendió la información de seguimiento.</td><td>El entrevistador realizó la simulación de la alerta.</td></tr>
+  <tr><td>4</td><td>Consultar los turnos de atención del círculo familiar e identificar el día asignado.</td><td>Sí</td><td>No se identificaron errores. Reconoció que tenía asignada la atención de Mateo para el miércoles 2 de diciembre.</td><td>No se registró ayuda directa.</td></tr>
+  <tr><td>5</td><td>Consultar las notas compartidas, revisar una existente y crear y guardar una nueva nota.</td><td>Sí</td><td>No se identificaron errores. La aplicación confirmó que la nueva nota se había guardado.</td><td>No se registró ayuda directa.</td></tr>
+  <tr><td>6</td><td>Consultar los mensajes recibidos, reproducir un audio y explorar el envío de fotografías.</td><td>Parcialmente. Se comprobó la reproducción del audio y la exploración de fotografías.</td><td>No se identificaron problemas al escuchar el audio. No se confirmó en la transcripción la recepción de la fotografía en Android.</td><td>No se registró ayuda directa para consultar los mensajes.</td></tr>
+</table>
+
+<p align="center"><i>Tabla 374. Registro de tareas de la entrevista de validación de la aplicación Flutter.</i></p>
+
+</div>
+
+**Resumen:**
+
+Durante la sesión, Claudio Angel Moreno Palacios probó Serenia desde el rol de familiar, utilizando la aplicación Flutter para conocer el estado de Mateo y revisar las herramientas disponibles para acompañarlo a distancia.
+
+Al ingresar, destacó el código de vinculación como una característica interesante que no había visto anteriormente. En la pantalla de Inicio identificó el check-in diario, las notas y las opciones para comunicarse con su familiar. Comentó que la información se entendía con facilidad y que le parecía útil poder consultar cómo se encontraba Mateo sin tener que llamarlo constantemente.
+
+Después buscó el historial de check-ins y encontró que todavía no existían registros de su familiar. Ante esta situación, comentó que lo llamaría directamente para preguntarle cómo estaba. En la simulación de una alerta de emergencia, pudo identificar rápidamente el aviso desde Inicio y revisar los detalles en la sección Alertas. También reconoció la opción "Yo me encargo" y comprendió que permitía informar a los demás familiares que él estaba atendiendo la situación. Consideró que la información presentada era clara y que facilitaba entender lo sucedido.
+
+En la sección Círculo identificó fácilmente los turnos de atención y reconoció que tenía asignado acompañar a Mateo el miércoles 2 de diciembre. Posteriormente ingresó a las notas compartidas, donde encontró una nota previa que indicaba que Mateo estaba con gripe. Reconoció que podía editarla y también crear una nueva para comunicar información al resto de la familia. Después de guardar la nota, confirmó que la operación se había realizado correctamente. Sobre esta funcionalidad, comentó que le parecía útil para organizarse con los demás familiares y evitar que la información importante se perdiera entre tantos mensajes.
+
+Finalmente, revisó la sección Mensajes y reprodujo un audio que había recibido de Mateo. Señaló que se escuchaba bien, sin interferencias y que el contenido era entendible. También identificó el apartado de fotografías y exploró la posibilidad de compartir una imagen relacionada con una salida familiar. Consideró que tanto los audios como las fotografías son alternativas prácticas para mantener la comunicación cuando no es posible hablar por teléfono.
+
+Al finalizar la entrevista, Claudio señaló que Serenia le parecía una propuesta interesante porque permite conocer el bienestar de un familiar, organizarse con otras personas y mantener la comunicación. Como aspecto por mejorar, mencionó que algunos elementos de navegación podrían ser más claros y que ciertas opciones deberían tener mayor visibilidad para facilitar su identificación.
+
+En general, la sesión permitió observar una valoración positiva de las funciones principales de seguimiento, alertas, organización familiar y comunicación. También permitió identificar oportunidades de mejora relacionadas con la navegación y la visibilidad de algunas opciones de la interfaz.
+
+
+**Video 4**
+
+<div align="center">
+
+**Entrevista 2:**
+
+<p align="center"><i>Imagen 227. Captura de la entrevista de validación de la aplicación Flutter.</i></p>
+
+<br>
+
+<table align="center">
+  <tr><th>Campo</th><th>Detalle</th></tr>
+  <tr><td><b>Nombres y apellidos</b></td><td></td></tr>
+  <tr><td><b>Edad</b></td><td></td></tr>
+  <tr><td><b>Distrito</b></td><td></td></tr>
+  <tr><td><b>Entrevistador</b></td><td></td></tr>
+  <tr><td><b>Fecha</b></td><td></td></tr>
+  <tr><td><b>Timing en el video</b></td><td></td></tr>
+  <tr><td><b>Duración</b></td><td></td></tr>
+  <tr><td><b>URL del video</b></td><td></td></tr>
+</table>
+
+<p align="center"><i>Tabla 375. Datos de la entrevista de validación de la aplicación Flutter.</i></p>
+
+</div>
+
+**Registro de tareas:**
+
+<div align="center">
+
+<table align="center">
+  <tr><th>#</th><th>Tarea</th><th>¿La completó por su cuenta?</th><th>Errores</th><th>Ayuda requerida</th></tr>
+  <tr><td>1</td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>2</td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>3</td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>4</td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>5</td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>6</td><td></td><td></td><td></td><td></td></tr>
+</table>
+
+<p align="center"><i>Tabla 376. Registro de tareas de la entrevista de validación de la aplicación Flutter.</i></p>
+
+</div>
+
+**Resumen:**
+
+<br>
 
 <br>
 
 
-## Video About The Product
+## Video About the product
 
 El video About The Product presenta Serenia, la aplicación que acompaña a los adultos mayores que viven solos y mantiene a sus familias al tanto de cómo están. En poco más de tres minutos muestra el problema que buscamos resolver, el funcionamiento de la aplicación y el testimonio de una usuaria que participó en la validación.
 
@@ -10668,13 +12058,15 @@ El video About The Product presenta Serenia, la aplicación que acompaña a los 
 
 ![Video About The Product](assets/img/about-the-product/abouttheproduct.png)
 
+<p align="center"><i>Imagen 228. Portada del video About the Product.</i></p>
+
 [Ver video en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410239_upc_edu_pe/IQBLJlI41_q3R6QeAQVK0hzrAdNeL5r_pPn91m704I-48F4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=QX9xRb)
 
 </div>
 
 <br>
 
-## Video About The Team
+## Video About the team
 
 El video About The Team presenta al equipo detrás de Serenia y el trabajo que realizamos durante el curso. Muestra las actividades de cada integrante, la colaboración del equipo y el aporte de cada uno al proyecto, junto con sus testimonios personales. También refleja cómo el curso desarrolla el ABET EAC Student Outcome 7.
 
@@ -10686,6 +12078,8 @@ El video About The Team presenta al equipo detrás de Serenia y el trabajo que r
 **About The Team**
 
 ![Video About The Team](assets/img/about-the-team/abouttheteam.png)
+
+<p align="center"><i>Imagen 229. Portada del video About the Team.</i></p>
 
 [Ver video en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410239_upc_edu_pe/IQAn0BIMhvSkRL250UwWte4aAcyqSpS7y7ZUcXUX7iLixBA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Wrjlwl)
 
@@ -10728,14 +12122,15 @@ El video About The Team presenta al equipo detrás de Serenia y el trabajo que r
 
 # Bibliografía
 
-
-**Dominio de negocio**
-
 > Agencia Andina. (2025, 26 de marzo). *INEI: En Lima Metropolitana, uno de cada cuatro adulto mayor vive solo*. Andina. https://andina.pe/agencia/noticia-inei-lima-metropolitana-uno-cada-cuatro-adulto-mayor-vive-solo-1023716.aspx
+
+> Al-Qora'n, L. F., & Al-Said Ahmad, A. (2025). Modular monolith architecture in cloud environments: A systematic literature review. *Future Internet*, *17*(11), Article 496. https://doi.org/10.3390/fi17110496
 
 > Banco Interamericano de Desarrollo. (2024). *Cuidadoras de personas mayores: sobrecargadas y mal pagadas. Evidencia de una encuesta del Banco Interamericano de Desarrollo en América Latina y el Caribe* (Versión 1). https://publications.iadb.org/publications/spanish/document/Cuidadoras-de-personas-mayores-sobrecargadas-y-mal-pagadas-evidencia-de-una-encuesta-del-Banco-Interamericano-de-Desarrollo-en-America-Latina-y-el-Caribe.-Version-1-junio-2024.pdf
 
 > Carrasco Freitas, M. (2026, 29 de mayo). Lima es el principal destino migratorio: más de 3 millones de peruanos llegaron desde otras regiones, según Censo 2025. Infobae. https://www.infobae.com/peru/2026/05/29/lima-es-el-principal-destrino-migratorio-mas-de-3-millones-de-peruanos-llegaron-desde-otras-regiones-segun-censo-2025/
+
+> Gothelf, J., & Seiden, J. (2021). *Lean UX: Designing great products with agile teams* (3rd ed.). O'Reilly Media. https://www.oreilly.com/library/view/lean-ux-3rd/9781098116293/
 
 > Infobae. (2025, 31 de diciembre). *Las familias peruanas con adultos mayores en el hogar creció en el tercer trimestre de 2025*. Infobae Perú. https://www.infobae.com/peru/2025/12/31/las-familias-peruanas-con-adultos-mayores-en-el-hogar-crecio-en-2025/
 
@@ -10743,35 +12138,15 @@ El video About The Team presenta al equipo detrás de Serenia y el trabajo que r
 
 > Instituto Nacional de Estadística e Informática. (2025b). Estadísticas de las tecnologías de información y comunicación en los hogares: informe técnico, enero-febrero-marzo 2025. https://www.inei.gob.pe/media/MenuRecursivo/boletines/informe-tecnico_tecnologiasdelainformacion_ene_feb_mar2025.pdf
 
+> Moran, K. (2016, 17 de julio). *The four dimensions of tone of voice*. Nielsen Norman Group. https://www.nngroup.com/articles/tone-of-voice-dimensions/
+
 > Murayama, H., & Takase, M. (2025). Evaluating the effectiveness of digital social robots in reducing loneliness among community-dwelling older adults in Japan: Randomized controlled trial and qualitative analysis. *JMIR Aging*, *8*(1), Article e74422. https://doi.org/10.2196/74422
 
 > Organismo Supervisor de Inversión Privada en Telecomunicaciones. (2026). Erestel 2025: cada vez más hogares peruanos cuentan con un smartphone. https://www.osiptel.gob.pe/portal-del-usuario/noticias/erestel-2025-cada-vez-m%C3%A1s-hogares-peruanos-cuentan-con-un-smartphone-cu%C3%A1ntos-tienen/
 
-> Xu, W., Yang, B., & Teerawichitchainan, B. (2026). Digital technologies in care for older adults living alone: A scoping review. *Innovation in Aging*, *10*(7), Article igag048. https://doi.org/10.1093/geroni/igag048
-
-**Métodos y técnicas de ingeniería de software**
-
-> Al-Qora'n, L. F., & Al-Said Ahmad, A. (2025). Modular monolith architecture in cloud environments: A systematic literature review. *Future Internet*, *17*(11), Article 496. https://doi.org/10.3390/fi17110496
-
-> Gothelf, J., & Seiden, J. (2021). *Lean UX: Designing great products with agile teams* (3rd ed.). O'Reilly Media. https://www.oreilly.com/library/view/lean-ux-3rd/9781098116293/
-
 > Özkan, O., Babur, Ö., & van den Brand, M. (2025). Domain-driven design in software development: A systematic literature review on implementation, challenges, and effectiveness. *Journal of Systems and Software*, *230*, Article 112537. https://doi.org/10.1016/j.jss.2025.112537
 
-**Lenguajes, frameworks y herramientas (aplicaciones móviles)**
-
-> Baykoca, J., Hurtado Barbeito, G., Pearce, C. J., Milne-Ives, M., Hudson, J., Norton, S., & Moss-Morris, R. (2026). Mechanisms of engagement with mobile health apps for adults with long-term conditions: Overview of systematic reviews. *JMIR mHealth and uHealth*, *14*(1), Article e88382. https://doi.org/10.2196/88382
-
-> Collazo-Castiñeira, P., Rodríguez-Rey, R., Cruz-Jentoft, A. J., Ben Allouch, S., Eglseer, D., Schoufour, J., Topinková, E., Weijs, P. J. M., Boirie, Y., & Sánchez-Izquierdo, M. (2025). Tailoring mHealth for healthy aging: Focus group study with retirement-age adults. *JMIR mHealth and uHealth*, *13*, Article e70051. https://doi.org/10.2196/70051
-
-**Diseño de interfaz y experiencia de usuario**
-
-> Apple. (s. f.). *Human Interface Guidelines*. https://developer.apple.com/design/human-interface-guidelines/
-
-> Google. (s. f.). *Material Design 3*. https://m3.material.io/
-
-> Moran, K. (2016, 17 de julio). *The four dimensions of tone of voice*. Nielsen Norman Group. https://www.nngroup.com/articles/tone-of-voice-dimensions/
-
-> World Wide Web Consortium. (2023). *Web Content Accessibility Guidelines (WCAG) 2.2*. https://www.w3.org/TR/WCAG22/
+> Xu, W., Yang, B., & Teerawichitchainan, B. (2026). Digital technologies in care for older adults living alone: A scoping review. *Innovation in Aging*, *10*(7), Article igag048. https://doi.org/10.1093/geroni/igag048
 
 <br>
 
