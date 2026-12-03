@@ -10001,15 +10001,15 @@ A continuación, se presenta la matriz Leadership-and-Collaboration (LACX), que 
 
 | Team Member (Last Name, First Name) | GitHub Username | Backend & API Leader (L) / Collaborator (C) | Android Application Leader (L) / Collaborator (C) | Flutter Application Leader (L) / Collaborator (C) | Agile, Testing & Execution Leader (L) / Collaborator (C) | Cloud & Documentation Leader (L) / Collaborator (C) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Contreras Torres, Arturo Valentino | Arturouu | L | L | L | — | C |
-| Gallardo Morales, Carla Alejandra | Carlsss28 | C | — | C | C | L |
-| García Paredes, Victor Manuel | vicmacode | C | C | C | — | C |
-| Salinas Guzman, Brianna Cristina | brianna-salinas | — | C | C | — | — |
-| Sandoval Aiquipa, Kelber Yamir | Kyesei | — | — | C | L | — |
+| Contreras Torres, Arturo Valentino | Arturouu | L | L | L | - | C |
+| Gallardo Morales, Carla Alejandra | Carlsss28 | C | - | C | C | L |
+| García Paredes, Victor Manuel | vicmacode | C | C | C | - | C |
+| Salinas Guzman, Brianna Cristina | brianna-salinas | - | C | C | - | - |
+| Sandoval Aiquipa, Kelber Yamir | Kyesei | - | - | C | L | - |
 
 <p align="center"><i>Tabla 335. Matriz Leadership-and-Collaboration (LACX) del Sprint 2.</i></p>
 
-*L: Leader (responsable principal). C: Collaborator (colaborador). —: sin responsabilidad individual registrada en esta distribución.*
+*L: Leader (responsable principal). C: Collaborator (colaborador). -: sin responsabilidad individual registrada en esta distribución.*
 
 La distribución considera las contribuciones registradas en los repositorios, especialmente las actividades de desarrollo Android y Flutter, correcciones del backend, mejoras de accesibilidad y documentación técnica. En particular, Kelber Sandoval estuvo a cargo del seguimiento del Sprint Backlog, la recopilación de evidencias de validación y ejecución, y la documentación del repositorio de la aplicación Flutter.
 
