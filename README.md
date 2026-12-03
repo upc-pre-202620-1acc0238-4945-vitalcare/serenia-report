@@ -27,7 +27,7 @@
 </table>
 <br>
 <p align="center"><strong>Período 202620</strong></p>
-<p align="center"><strong>Noviembre 2026</strong></p>
+<p align="center"><strong>Diciembre 2026</strong></p>
 
 <br>
 
@@ -116,7 +116,7 @@
     </tr>
       <tr>
       <td><b>Cuarta Entrega (TB2)</b></td>
-      <td>1/12/2026</td>
+      <td>2/12/2026</td>
       <td>
         Contreras Torres, Arturo Valentino <br>
         <p></p>
@@ -9440,7 +9440,7 @@ Botón de ayuda del adulto mayor y atención de la emergencia por parte de los f
 
 | Verbo | Sintaxis de llamada | Parámetros | Response |
 |---|---|---|---|
-| `POST` | `/api/v1/emergency-alerts` | sin body (el adulto mayor se toma del token) | `201` `AlertResponse` en su estado final: `DISPATCHED` con `deliveryConfirmed: true` si se notificó a la familia, o `DISPATCH_FAILED` si el envío falló · `403` solo el adulto mayor puede pulsar el botón |
+| `POST` | `/api/v1/emergency-alerts` | sin body (el adulto mayor se toma del token) | `201` `AlertResponse` en su estado final: `DISPATCHED` con `deliveryConfirmed: true` si la alerta quedó registrada y disponible en la sección Alertas de cada familiar vinculado, o `DISPATCH_FAILED` si no pudo registrarse · `403` solo el adulto mayor puede pulsar el botón |
 | `POST` | `/api/v1/emergency-alerts/{alertId}/acknowledge` | **Path** `alertId`* | `200` `AlertResponse` con estado `ACKNOWLEDGED` · `403` no es familiar activo · `404` · `409` ya reconocida o no despachada |
 | `POST` | `/api/v1/emergency-alerts/{alertId}/resolve` | **Path** `alertId`* · **Body** (opcional) `resolutionNote` (≤300) | `200` `AlertResponse` con estado `RESOLVED` · `400` nota demasiado larga · `403` · `404` · `409` no reconocida o ya resuelta |
 
@@ -9977,7 +9977,7 @@ Los 5 integrantes del equipo participaron en la implementación de la plataforma
 | **Sprint 2** | Sprint 2 |
 |---|---|
 | **Sprint Planning Background** | 
-| Date | 2026-11-07 |
+| Date | 2026-10-11 |
 | Sprint Period | 2026-10-11 al 2026-11-13 |
 | Evidence Cut-off | 2026-11-13. Versiones evaluadas: backend v2.0.0 (2026-11-12), aplicación Android v2.0.0 y aplicación Flutter v1.0.0 (2026-11-13). |
 | Time | 11:00 AM |
@@ -10801,7 +10801,7 @@ Se mergearon 4 Pull Requests hacia `develop`: `feature/README` (#11), `feature/p
 | **Sprint 3** | Sprint 3 |
 |---|---|
 | **Sprint Planning Background** | |
-| Date | 2026-11-25 |
+| Date | 2026-11-14 |
 | Sprint Period | 2026-11-14 al 2026-12-01 |
 | Evidence Cut-off | 2026-12-01. Versiones evaluadas: backend v3.0.0, aplicación Flutter v2.0.0, aplicación Android v3.0.0 y landing page v3.0.0 (2026-12-01). |
 | Time | 16:45 pm |
