@@ -10882,14 +10882,14 @@ A continuación, se presenta la matriz Leadership-and-Collaboration (LACX), que 
 | Team Member (Last Name, First Name) | GitHub Username | Identity & Care Circle Leader (L) / Collaborator (C) | Social Companionship & Audio Spike Leader (L) / Collaborator (C) | Check-in, Wellbeing & Alerts Leader (L) / Collaborator (C) | Backend & API Leader (L) / Collaborator (C) | Landing Page Leader (L) / Collaborator (C) | App Distribution Leader (L) / Collaborator (C) | Agile & Documentation Leader (L) / Collaborator (C) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | Contreras Torres, Arturo Valentino | Arturouu | L | L | L | L | L | C | C |
-| Gallardo Morales, Carla Alejandra | Carlsss28 | C | — | — | — | — | — | C |
-| García Paredes, Victor Manuel | vicmacode | — | — | C | C | — | — | L |
-| Salinas Guzman, Brianna Cristina | brianna-salinas | — | C | — | — | — | L | — |
-| Sandoval Aiquipa, Kelber Yamir | Kyesei | C | C | C | — | — | C | C |
+| Gallardo Morales, Carla Alejandra | Carlsss28 | C | - | - | - | - | - | C |
+| García Paredes, Victor Manuel | vicmacode | - | - | C | C | - | - | L |
+| Salinas Guzman, Brianna Cristina | brianna-salinas | - | C | - | - | - | L | - |
+| Sandoval Aiquipa, Kelber Yamir | Kyesei | C | C | C | - | - | C | C |
 
 <p align="center"><i>Tabla 347. Matriz Leadership-and-Collaboration (LACX) del Sprint 3.</i></p>
 
-*L: Leader (responsable principal). C: Collaborator (colaborador). —: sin responsabilidad individual registrada en esta distribución.*
+*L: Leader (responsable principal). C: Collaborator (colaborador). -: sin responsabilidad individual registrada en esta distribución.*
 
 Arturo Contreras lideró los aspectos de la aplicación Flutter, del backend y de la landing page, ya que concentró el desarrollo de las pantallas del familiar que quedaban pendientes y agregó la misión y la visión a la landing page. Brianna Salinas estuvo a cargo de la distribución de la aplicación Flutter con Firebase App Distribution y Victor García del seguimiento del Sprint Backlog y de la documentación del informe. Carla Gallardo colaboró en la revisión de la cuenta y del vínculo familiar y en la documentación, y Kelber Sandoval en la revisión de las historias contra sus criterios de aceptación.
 
