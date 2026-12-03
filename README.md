@@ -11625,7 +11625,7 @@ Kevin evaluó el prototipo móvil y la Landing Page enfocándose en la usabilida
 <table align="center">
   <tr><th>Campo</th><th>Detalle</th></tr>
   <tr><td><b>Nombres y apellidos</b></td><td>Enrique Isaias Guzmán Miranda</td></tr>
-  <tr><td><b>Edad</b></td><td>58 años</td></tr>
+  <tr><td><b>Edad</b></td><td>74 años</td></tr>
   <tr><td><b>Distrito</b></td><td>Mollendo - Arequipa</td></tr>
   <tr><td><b>Entrevistador</b></td><td>Brianna Salinas Guzmán</td></tr>
   <tr><td><b>Timing en el video</b></td><td><i>42:59</i></td></tr>
@@ -11988,7 +11988,7 @@ Lo que se observó:
 
 ### Segmento 2: Familiares a distancia
 
-Las sesiones de este segmento validan la aplicación Flutter del familiar a distancia. Se busca comprobar que el familiar se vincule con el adulto mayor por su cuenta, consulte cómo está desde el inicio y el historial de check-ins, atienda las alertas y coordine los turnos de atención con el resto del círculo familiar.
+Las sesiones de este segmento validan la aplicación Flutter del familiar a distancia. Se busca comprobar que el familiar se vincule con el adulto mayor por su cuenta, consulte cómo está desde el inicio y el historial de check-ins, atienda las alertas y coordine los turnos de atención con el resto del círculo familiar. Enrique Guzmán Miranda, de 74 años, participa por su rol de acompañamiento a distancia, como se explica en la sección 2.2.3.
 
 <br>
 
@@ -12085,7 +12085,7 @@ En general, la sesión permitió observar una valoración positiva de las funcio
 <table align="center">
   <tr><th>Campo</th><th>Detalle</th></tr>
   <tr><td><b>Nombres y apellidos</b></td><td>Enrique Guzmán Miranda</td></tr>
-  <tr><td><b>Edad</b></td><td>58 años</td></tr>
+  <tr><td><b>Edad</b></td><td>74 años</td></tr>
   <tr><td><b>Distrito</b></td><td>Arequipa - Mollendo</td></tr>
   <tr><td><b>Entrevistador</b></td><td>Brianna Cristina Salinas Guzmán</td></tr>
   <tr><td><b>Fecha</b></td><td>30/11/2026</td></tr>
@@ -12113,7 +12113,7 @@ En general, la sesión permitió observar una valoración positiva de las funcio
   <tr><td>6</td><td>Consultar los mensajes recibidos, reproducir un audio y explorar el envío de fotografías.</td><td>Parcialmente. Se comprobó la reproducción del audio y la exploración de fotografías.</td><td>No se identificaron problemas al escuchar el audio. No se confirmó en la transcripción la recepción de la fotografía en Android.</td><td>No se registró ayuda directa para consultar los mensajes.</td></tr>
 </table>
 
-<p align="center"><i>Tabla 375. Registro de tareas de la entrevista de validación de la aplicación Flutter.</i></p>
+<p align="center"><i>Tabla 376. Registro de tareas de la entrevista de validación de la aplicación Flutter.</i></p>
 
 </div>
 
