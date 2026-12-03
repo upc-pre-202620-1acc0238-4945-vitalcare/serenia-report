@@ -10963,7 +10963,67 @@ La siguiente tabla resume las vistas de la aplicación Flutter implementadas o c
 
 <p align="center"><i>Tabla 355. Vistas de la aplicación Flutter implementadas en el Sprint 3.</i></p>
 
-<!-- Pendiente: capturas de las vistas de la aplicación Flutter (Inicio, Historial, Detalle del día, Mensajes, Revisión de la fotografía, Alertas) y enlace al video del sprint. -->
+A continuación se presentan las capturas de las vistas de la aplicación Flutter del familiar.
+
+**1. Inicio**
+
+La pestaña Inicio muestra el check-in del día del adulto mayor, el turno de hoy y las pequeñas victorias de la semana. Cuando el adulto mayor responde que no se siente bien, aparece la sugerencia de bienestar con las opciones de llamarlo o descartarla, y cuando no responde su pregunta del día, aparece el aviso de inactividad.
+
+<table align="center">
+<tr>
+<td align="center"><img src="assets/img/sprint-3/vistas-flutter/inicio.png" width="220" alt="Inicio"><br><sub>Inicio</sub></td>
+<td align="center"><img src="assets/img/sprint-3/vistas-flutter/inicio-sugerencia.png" width="220" alt="Sugerencia de bienestar"><br><sub>Sugerencia de bienestar</sub></td>
+<td align="center"><img src="assets/img/sprint-3/vistas-flutter/inicio-inactividad.png" width="220" alt="Aviso de inactividad"><br><sub>Aviso de inactividad</sub></td>
+</tr>
+</table>
+
+<p align="center"><i>Imagen 192. Vistas de la pestaña Inicio de la aplicación Flutter.</i></p>
+
+**2. Historial de check-ins**
+
+Desde Inicio, el familiar consulta el historial de check-ins agrupado por semana y abre el detalle de un día con la respuesta del adulto mayor, sus recordatorios y los indicadores de esa semana.
+
+<table align="center">
+<tr>
+<td align="center"><img src="assets/img/sprint-3/vistas-flutter/historial.png" width="220" alt="Historial de check-ins"><br><sub>Historial de check-ins</sub></td>
+<td align="center"><img src="assets/img/sprint-3/vistas-flutter/historial-detalle.png" width="220" alt="Detalle del día"><br><sub>Detalle del día</sub></td>
+</tr>
+</table>
+
+<p align="center"><i>Imagen 193. Vistas del historial de check-ins y del detalle del día de la aplicación Flutter.</i></p>
+
+**3. Mensajes**
+
+La pestaña Mensajes reúne los audios del adulto mayor, que se reproducen mostrando su progreso, y las fotografías enviadas por el familiar. Antes de enviar una fotografía, el familiar la revisa y confirma el envío.
+
+<table align="center">
+<tr>
+<td align="center"><img src="assets/img/sprint-3/vistas-flutter/mensajes.png" width="220" alt="Mensajes"><br><sub>Mensajes</sub></td>
+<td align="center"><img src="assets/img/sprint-3/vistas-flutter/mensajes-audio.png" width="220" alt="Reproducción de un audio"><br><sub>Reproducción de un audio</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="assets/img/sprint-3/vistas-flutter/foto-revisar.png" width="220" alt="Revisión de la fotografía"><br><sub>Revisión de la fotografía</sub></td>
+<td align="center"><img src="assets/img/sprint-3/vistas-flutter/foto-enviada.png" width="220" alt="Fotografía enviada"><br><sub>Fotografía enviada</sub></td>
+</tr>
+</table>
+
+<p align="center"><i>Imagen 194. Vistas de la pestaña Mensajes de la aplicación Flutter.</i></p>
+
+**4. Alertas**
+
+La pestaña Alertas presenta las alertas pendientes y las anteriores, ordenadas por fecha con su tipo y su estado. Al resolver una alerta aparece la opción «Deshacer», y el detalle de cada alerta muestra lo que pasó y a qué familiares se avisó.
+
+<table align="center">
+<tr>
+<td align="center"><img src="assets/img/sprint-3/vistas-flutter/alertas.png" width="220" alt="Alertas"><br><sub>Alertas</sub></td>
+<td align="center"><img src="assets/img/sprint-3/vistas-flutter/alertas-resuelta.png" width="220" alt="Alerta resuelta"><br><sub>Alerta resuelta</sub></td>
+<td align="center"><img src="assets/img/sprint-3/vistas-flutter/alerta-detalle.png" width="220" alt="Detalle de la alerta"><br><sub>Detalle de la alerta</sub></td>
+</tr>
+</table>
+
+<p align="center"><i>Imagen 195. Vistas de la pestaña Alertas de la aplicación Flutter.</i></p>
+
+<!-- Pendiente: enlace al video del sprint. -->
 
 #### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
@@ -11009,21 +11069,21 @@ Brianna Salinas creó el proyecto de Firebase `Serenia` (ID `app-serenia`, plan 
 
 <div align="center">
   <img src="assets/img/sprint-3/despliegue-flutter/01-firebase-crear-proyecto.jpg" alt="Creación del proyecto de Firebase Serenia, con el ID app-serenia." width="700"/>
-  <br/><i>Imagen 192. Creación del proyecto de Firebase Serenia, con el ID app-serenia.</i>
+  <br/><i>Imagen 196. Creación del proyecto de Firebase Serenia, con el ID app-serenia.</i>
 </div>
 
 <br>
 
 <div align="center">
   <img src="assets/img/sprint-3/despliegue-flutter/02-firebase-proyecto.jpg" alt="Panel del proyecto Serenia con la aplicación Serenia Familiar registrada." width="700"/>
-  <br/><i>Imagen 193. Panel del proyecto Serenia con la aplicación Serenia Familiar registrada.</i>
+  <br/><i>Imagen 197. Panel del proyecto Serenia con la aplicación Serenia Familiar registrada.</i>
 </div>
 
 <br>
 
 <div align="center">
   <img src="assets/img/sprint-3/despliegue-flutter/03-firebase-configuracion-app.jpg" alt="Configuración del proyecto con la aplicación Android com.vitalcare.serenia.serenia_app." width="700"/>
-  <br/><i>Imagen 194. Configuración del proyecto con la aplicación Android com.vitalcare.serenia.serenia_app.</i>
+  <br/><i>Imagen 198. Configuración del proyecto con la aplicación Android com.vitalcare.serenia.serenia_app.</i>
 </div>
 
 <br>
@@ -11034,14 +11094,14 @@ Luego se generó el APK de producción desde la rama `main` del repositorio `ser
 
 <div align="center">
   <img src="assets/img/sprint-3/despliegue-flutter/04-flutter-build-apk.jpg" alt="Generación del APK de producción con flutter build apk --release en la rama main." width="700"/>
-  <br/><i>Imagen 195. Generación del APK de producción con flutter build apk --release en la rama main.</i>
+  <br/><i>Imagen 199. Generación del APK de producción con flutter build apk --release en la rama main.</i>
 </div>
 
 <br>
 
 <div align="center">
   <img src="assets/img/sprint-3/despliegue-flutter/05-apk-generado.jpg" alt="Archivo app-release.apk generado en la carpeta build/app/outputs/flutter-apk." width="600"/>
-  <br/><i>Imagen 196. Archivo app-release.apk generado en la carpeta build/app/outputs/flutter-apk.</i>
+  <br/><i>Imagen 200. Archivo app-release.apk generado en la carpeta build/app/outputs/flutter-apk.</i>
 </div>
 
 <br>
@@ -11052,14 +11112,14 @@ Por último, el APK se subió a Firebase App Distribution y quedó publicado com
 
 <div align="center">
   <img src="assets/img/sprint-3/despliegue-flutter/06-app-distribution-subida.jpg" alt="Subida del archivo app-release.apk a Firebase App Distribution." width="700"/>
-  <br/><i>Imagen 197. Subida del archivo app-release.apk a Firebase App Distribution.</i>
+  <br/><i>Imagen 201. Subida del archivo app-release.apk a Firebase App Distribution.</i>
 </div>
 
 <br>
 
 <div align="center">
   <img src="assets/img/sprint-3/despliegue-flutter/07-app-distribution-version.jpg" alt="Versión 0.1.0 (1) publicada en Firebase App Distribution con dos testers invitados." width="700"/>
-  <br/><i>Imagen 198. Versión 0.1.0 (1) publicada en Firebase App Distribution con dos testers invitados.</i>
+  <br/><i>Imagen 202. Versión 0.1.0 (1) publicada en Firebase App Distribution con dos testers invitados.</i>
 </div>
 
 <br>
@@ -11118,7 +11178,7 @@ En la rama `main` de la aplicación Flutter se registraron 88 commits durante el
 <div align="center">
 
 ![insight](./assets/img/insight-sprint3/insight3_1.png)
-  <br/><i>Imagen 199. Top committers del repositorio de la aplicación flutter durante el Sprint 3.</i>
+  <br/><i>Imagen 203. Top committers del repositorio de la aplicación flutter durante el Sprint 3.</i>
 
 </div>
 
@@ -11128,7 +11188,7 @@ Se mergearon 9 Pull Requests. Siete se integraron a `develop`: `feature/socialco
 <div align="center">
 
 ![insight](./assets/img/insight-sprint3/insight3_2.png)
-  <br/><i>Imagen 200. Pull requests mergeados en el repositorio de la aplicación flutter durante el Sprint 3.</i>
+  <br/><i>Imagen 204. Pull requests mergeados en el repositorio de la aplicación flutter durante el Sprint 3.</i>
 
 </div>
 
@@ -11140,7 +11200,7 @@ En la rama `main` del backend se registró 1 commit durante el Sprint 3, realiza
 <div align="center">
 
 ![insight](./assets/img/insight-sprint3/insight3_3.png)
-  <br/><i>Imagen 201. Top committers del repositorio de la plataforma durante el Sprint 3.</i>
+  <br/><i>Imagen 205. Top committers del repositorio de la plataforma durante el Sprint 3.</i>
 
 </div>
 
@@ -11150,7 +11210,7 @@ Se mergearon 2 Pull Requests: `feature/daily-check-in-questions` (#16) hacia `de
 <div align="center">
 
 ![insight](./assets/img/insight-sprint3/insight3_4.png)
-  <br/><i>Imagen 202. Pull requests mergeados en el repositorio de la plataforma durante el Sprint 3.</i>
+  <br/><i>Imagen 206. Pull requests mergeados en el repositorio de la plataforma durante el Sprint 3.</i>
 
 </div>
 
@@ -11162,7 +11222,7 @@ En la rama `develop` del informe se registraron 26 commits durante el Sprint 3: 
 <div align="center">
 
 ![insight](./assets/img/insight-sprint3/insights5.png)
-  <br/><i>Imagen 203. Top committers del repositorio serenia-report durante el Sprint 3.</i>
+  <br/><i>Imagen 207. Top committers del repositorio serenia-report durante el Sprint 3.</i>
 
 </div>
 
@@ -11172,7 +11232,7 @@ Se mergearon 13 Pull Requests hacia `develop` (del #183 al #195): `feature/new-t
 <div align="center">
 
 ![insight](./assets/img/insight-sprint3/insights6.png)
-  <br/><i>Imagen 204. Pull requests mergeados en el repositorio serenia-report durante el Sprint 3.</i>
+  <br/><i>Imagen 208. Pull requests mergeados en el repositorio serenia-report durante el Sprint 3.</i>
 
 </div>
 
@@ -11250,7 +11310,7 @@ Los User Flows propuestos corresponden a las funcionalidades core de la aplicaci
 
 <img src="assets/img/interviews/validacion-segmento1-yrma.png" alt="Screenshot entrevista de validación Yrma Huamán" width="700"/>
 
-<p align="center"><i>Imagen 205. Captura de la entrevista de validación con Yrma Huamán Jiménez.</i></p>
+<p align="center"><i>Imagen 209. Captura de la entrevista de validación con Yrma Huamán Jiménez.</i></p>
 
 <br>
 
@@ -11285,7 +11345,7 @@ Lo más fácil fue identificar los botones por su color llamativo; lo más difí
 
 <img src="assets/img/interviews/entrevista-validacion-yolanda.png" alt="Screenshot entrevista de validación Yolanda Bardalez" width="700"/>
 
-<p align="center"><i>Imagen 206. Captura de la entrevista de validación con Yolanda Bardalez.</i></p>
+<p align="center"><i>Imagen 210. Captura de la entrevista de validación con Yolanda Bardalez.</i></p>
 
 <br>
 
@@ -11322,7 +11382,7 @@ Finalmente, tras revisar la sección de la cuenta y el flujo completo de la inte
 
 <img src="assets/img/interviews/validation-interview-arturo-eva.png" alt="Screenshot de entrevista de validación - Eva Martinez" width="700"/>
 
-<p align="center"><i>Imagen 207. Captura de la entrevista de validación con Eva Martínez.</i></p>
+<p align="center"><i>Imagen 211. Captura de la entrevista de validación con Eva Martínez.</i></p>
 
 <br>
 
@@ -11362,7 +11422,7 @@ Como en las entrevistas de descubrimiento, participan José (20 años) y Enrique
 
 <img src="assets/img/interviews/validacion-jose.png" alt="Screenshot validación José Cámara" width="700"/>
 
-<p align="center"><i>Imagen 208. Captura de la entrevista de validación con José Cámara.</i></p>
+<p align="center"><i>Imagen 212. Captura de la entrevista de validación con José Cámara.</i></p>
 
 <br>
 
@@ -11394,7 +11454,7 @@ Durante la sesión de validación, José interactuó con la Landing Page y los f
 
 <img src="assets/img/interviews/validacion-kevin.png" alt="Screenshot validación Kevin" width="700"/>
 
-<p align="center"><i>Imagen 209. Captura de la entrevista de validación con Kevin.</i></p>
+<p align="center"><i>Imagen 213. Captura de la entrevista de validación con Kevin.</i></p>
 
 <br>
 
@@ -11428,7 +11488,7 @@ Kevin evaluó el prototipo móvil y la Landing Page enfocándose en la usabilida
 
 <img src="assets/img/interviews/validacion-brianna.png" alt="Screenshot entrevista de validación Enrique Guzmán" width="700"/>
 
-<p align="center"><i>Imagen 210. Captura de la entrevista de validación con Enrique Guzmán.</i></p>
+<p align="center"><i>Imagen 214. Captura de la entrevista de validación con Enrique Guzmán.</i></p>
 
 <br>
 
@@ -11521,7 +11581,7 @@ En la vista "Cuéntale cómo estuvo tu día" del adulto mayor, la instrucción i
 <div align="center">
 
 ![Evidencia Problema 1](assets/img/heuristics/problema-1-audio.png)
-  <br/><i>Imagen 211. Evidencia del problema 1: pantalla de grabación de audio del adulto mayor.</i>
+  <br/><i>Imagen 215. Evidencia del problema 1: pantalla de grabación de audio del adulto mayor.</i>
 </div>
 
 **Recomendación:**
@@ -11539,7 +11599,7 @@ En la vista de "Alertas" de la aplicación del familiar, tanto la notificación 
 <div align="center">
 
 ![Evidencia Problema 2](assets/img/heuristics/problema-2-alertas.png)
-  <br/><i>Imagen 212. Evidencia del problema 2: historial de alertas del familiar a distancia.</i>
+  <br/><i>Imagen 216. Evidencia del problema 2: historial de alertas del familiar a distancia.</i>
 </div>
 
 **Recomendación:**
@@ -11557,7 +11617,7 @@ Cuando el adulto mayor activa la función de "Pausa diaria" (no recibir pregunta
 <div align="center">
 
 ![Evidencia Problema 3](assets/img/heuristics/problema-3-pausa.png)
-  <br/><i>Imagen 213. Evidencia del problema 3: panel de estado diario mostrando "Hoy prefirió no responder".</i>
+  <br/><i>Imagen 217. Evidencia del problema 3: panel de estado diario mostrando "Hoy prefirió no responder".</i>
 </div>
 
 **Recomendación:**
@@ -11575,7 +11635,7 @@ En la vista "Turnos de atención", los familiares coordinan qué día se hace ca
 <div align="center">
 
 ![Evidencia Problema 4](assets/img/heuristics/problema-4-turnos.png)
-  <br/><i>Imagen 214. Evidencia del problema 4: pantalla de asignación de turnos de atención.</i>
+  <br/><i>Imagen 218. Evidencia del problema 4: pantalla de asignación de turnos de atención.</i>
 </div>
 
 **Recomendación:**
@@ -11593,7 +11653,7 @@ El botón de emergencia, por su naturaleza, debe ser de fácil acceso. Sin embar
 <div align="center">
 
 ![Evidencia Problema 5](assets/img/heuristics/problema-5-sos.png)
-  <br/><i>Imagen 215. Evidencia del problema 5: pantalla principal y navegación del adulto mayor.</i>
+  <br/><i>Imagen 219. Evidencia del problema 5: pantalla principal y navegación del adulto mayor.</i>
 </div>
 
 **Recomendación:**
@@ -11676,7 +11736,7 @@ Las sesiones de este segmento validan la aplicación Android del adulto mayor. S
 
 <img src="assets/img/interviews/validacion-app-yrma.png" alt="Screenshot de la validación de la aplicación Android con Yrma Huamán" width="700"/>
 
-<p align="center"><i>Imagen 216. Captura de la entrevista de validación de la aplicación Android con Yrma Huamán Jiménez.</i></p>
+<p align="center"><i>Imagen 220. Captura de la entrevista de validación de la aplicación Android con Yrma Huamán Jiménez.</i></p>
 
 <br>
 
@@ -11737,7 +11797,7 @@ Recomendaría la aplicación a sus familiares y a amigas de su edad. Explicó qu
 
 <img src="assets/img/interviews/entrevista_app_validation.png" alt="Screenshot validación maria" width="700"/>
 
-<p align="center"><i>Imagen 217. Captura de la entrevista de validación de la aplicación Android.</i></p>
+<p align="center"><i>Imagen 221. Captura de la entrevista de validación de la aplicación Android.</i></p>
 
 <br>
 
@@ -11802,7 +11862,7 @@ Las sesiones de este segmento validan la aplicación Flutter del familiar a dist
 
 <img src="assets/img/interviews/entrevista-validacion-kelber.jpg" alt="Captura de la entrevista de validación de Serenia Flutter con Claudio Angel Moreno Palacios" width="700"/>
 
-<p align="center"><i>Imagen 218. Captura de la entrevista de validación de la aplicación Flutter con Claudio Angel Moreno Palacios.</i></p>
+<p align="center"><i>Imagen 222. Captura de la entrevista de validación de la aplicación Flutter con Claudio Angel Moreno Palacios.</i></p>
 
 <br>
 
@@ -11863,7 +11923,7 @@ En general, la sesión permitió observar una valoración positiva de las funcio
 
 **Entrevista 2:**
 
-<p align="center"><i>Imagen 219. Captura de la entrevista de validación de la aplicación Flutter.</i></p>
+<p align="center"><i>Imagen 223. Captura de la entrevista de validación de la aplicación Flutter.</i></p>
 
 <br>
 
@@ -11922,7 +11982,7 @@ El video About The Product presenta Serenia, la aplicación que acompaña a los 
 
 ![Video About The Product](assets/img/about-the-product/abouttheproduct.png)
 
-<p align="center"><i>Imagen 220. Portada del video About the Product.</i></p>
+<p align="center"><i>Imagen 224. Portada del video About the Product.</i></p>
 
 [Ver video en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410239_upc_edu_pe/IQBLJlI41_q3R6QeAQVK0hzrAdNeL5r_pPn91m704I-48F4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=QX9xRb)
 
@@ -11943,7 +12003,7 @@ El video About The Team presenta al equipo detrás de Serenia y el trabajo que r
 
 ![Video About The Team](assets/img/about-the-team/abouttheteam.png)
 
-<p align="center"><i>Imagen 221. Portada del video About the Team.</i></p>
+<p align="center"><i>Imagen 225. Portada del video About the Team.</i></p>
 
 [Ver video en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410239_upc_edu_pe/IQAn0BIMhvSkRL250UwWte4aAcyqSpS7y7ZUcXUX7iLixBA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Wrjlwl)
 
