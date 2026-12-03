@@ -11173,7 +11173,7 @@ A continuación se presentan los analíticos de colaboración extraídos de GitH
 **Resumen de actividad: Repositorio serenia-mobile-flutter (aplicación móvil)**
 
 Top Committers: Repositorio serenia-mobile-flutter
-En la rama `main` de la aplicación Flutter se registraron 87 commits durante el Sprint 3, todos realizados por Arturouu. Arturouu implementó la pestaña Inicio del familiar con el check-in del día, el turno y los avisos de emergencia e inactividad, el historial de check-ins con el detalle por día, la reproducción de audios y el envío de fotografías en la pestaña Mensajes, y las pequeñas victorias y sugerencias de Wellbeing Monitoring. También corrigió el detalle de las alertas de inactividad, agregó la opción de deshacer al resolver una alerta y actualizó el README.
+En la rama `main` de la aplicación Flutter se registraron 87 commits durante el Sprint 3, realizados por el equipo. El equipo implementó la pestaña Inicio del familiar con el check-in del día, el turno y los avisos de emergencia e inactividad, el historial de check-ins con el detalle por día, la reproducción de audios y el envío de fotografías en la pestaña Mensajes, y las pequeñas victorias y sugerencias de Wellbeing Monitoring. También corrigió el detalle de las alertas de inactividad, agregó la opción de deshacer al resolver una alerta y actualizó el README.
 
 <div align="center">
 
@@ -11217,7 +11217,7 @@ Se mergearon 2 Pull Requests: `feature/daily-check-in-questions` (#16) hacia `de
 **Resumen de actividad: Repositorio serenia-website (landing page)**
 
 Top Committers: Repositorio serenia-website
-En la rama `main` de la landing page se registraron 2 commits durante el Sprint 3, realizados por Arturouu. El primero agregó las tarjetas de la misión y la visión de VitalCare a la sección Conócenos y el segundo incorporó sus textos en inglés.
+En la rama `main` de la landing page se registraron 2 commits durante el Sprint 3, realizados por el equipo. El primero agregó las tarjetas de la misión y la visión de VitalCare a la sección Conócenos y el segundo incorporó sus textos en inglés.
 
 Pull Requests mergeados: Repositorio serenia-website
 Se mergearon 2 Pull Requests: `feature/landing-mission-vision` (#13) hacia `develop` y la integración de `develop` a `main` (#14). Al cierre del sprint se publicó la versión `v3.0.0`.
