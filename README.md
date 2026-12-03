@@ -10739,7 +10739,7 @@ Se mergearon 4 Pull Requests hacia `develop`: `feature/README` (#11), `feature/p
 | **Sprint Planning Background** | |
 | Date | 2026-11-25 |
 | Sprint Period | 2026-11-14 al 2026-12-01 |
-| Evidence Cut-off | 2026-12-01. Versiones evaluadas: backend v3.0.0 (2026-12-01) y aplicación Flutter v2.0.0 (2026-12-01). |
+| Evidence Cut-off | 2026-12-01. Versiones evaluadas: backend v3.0.0, aplicación Flutter v2.0.0, aplicación Android v3.0.0 y landing page v3.0.0 (2026-12-01). |
 | Time | 16:45 pm |
 | Location | Universidad Peruana de Ciencias Aplicadas |
 | Prepared By | Gallardo Morales, Carla Alejandra |
@@ -10947,7 +10947,7 @@ Las historias implementadas antes del sprint, en la aplicación Android v2.0.0, 
 
 #### 4.2.3.6. Execution Evidence for Sprint Review
 
-Al cierre del Sprint 3, la aplicación Flutter del familiar quedó completa y conectada al backend en todas sus pestañas: Inicio, Alertas, Círculo, Mensajes y Cuenta. Ya no quedan secciones con datos de ejemplo. La aplicación Android del adulto mayor se mantiene en la versión publicada en el Sprint 2, en la que ya estaban implementadas las historias del sprint que le corresponden, y la landing page incorpora la misión y la visión de VitalCare en la sección Conócenos.
+Al cierre del Sprint 3, la aplicación Flutter del familiar, en su versión v2.0.0, quedó completa y conectada al backend en todas sus pestañas: Inicio, Alertas, Círculo, Mensajes y Cuenta. Ya no quedan secciones con datos de ejemplo. La aplicación Android del adulto mayor no tuvo cambios de código, ya que las historias del sprint que le corresponden estaban implementadas desde el Sprint 2, y se publicó como v3.0.0 junto con el resto de los productos. La landing page, también en su versión v3.0.0, incorpora la misión y la visión de VitalCare en la sección Conócenos, y el backend v3.0.0 ajustó las preguntas del check-in.
 
 La siguiente tabla resume las vistas de la aplicación Flutter implementadas o completadas durante el sprint.
 
