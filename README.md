@@ -12078,7 +12078,7 @@ En general, la sesión permitió observar una valoración positiva de las funcio
 
 <img src="assets/img/interviews/entrevista_app_validation2.png" alt="Captura de la entrevista de validación de Serenia Flutter con Enrique Guzman Miranda" width="700"/>
 
-<p align="center"><i>Imagen 232. Captura de la entrevista de validación de la aplicación Flutter con Claudio Angel Moreno Palacios.</i></p>
+<p align="center"><i>Imagen 232. Captura de la entrevista de validación de la aplicación Flutter con Enrique Guzmán Miranda.</i></p>
 
 <br>
 
