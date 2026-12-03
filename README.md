@@ -10493,9 +10493,9 @@ Al llamar `GET /api/v1/check-ins?olderAdultId=3f2b8c9e-6a1d-4f0e-9b7a-2c5d8e1f4a
 
 ---
 
-***Casos de aceptación ejecutados en Swagger***
+***Casos de aceptación ejecutados contra el backend desplegado***
 
-Los siguientes casos se ejecutaron el 2 de diciembre de 2026 contra el backend desplegado en Azure, con cuentas de prueba, y cada uno se asocia a la historia y al escenario de aceptación definidos en la sección 2.4.1.
+Los siguientes casos se ejecutaron el 2 de diciembre de 2026 contra el backend desplegado en Azure, enviando peticiones HTTP a los endpoints documentados en Swagger, con cuentas de prueba. Cada caso se asocia a la historia y al escenario de aceptación definidos en la sección 2.4.1.
 
 **Caso 1. Familiar sin vínculo (NF03, Escenario 1: acceso no autorizado denegado)**
 
