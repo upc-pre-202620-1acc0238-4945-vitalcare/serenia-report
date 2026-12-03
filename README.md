@@ -11009,6 +11009,8 @@ La siguiente tabla presenta los escenarios revisados para las funcionalidades de
 
 Las historias implementadas antes del sprint, en la aplicación Android v2.0.0, en la aplicación Flutter v1.0.0 y en la landing page, se revisaron del mismo modo contra sus criterios de aceptación antes de pasar a la lista `Done (sprint3)`.
 
+**Verificación de las reglas del backend.** Las reglas críticas del backend se verificaron con casos de aceptación ejecutados contra el backend desplegado (sección 4.2.2.7), cada uno asociado a su historia y a su escenario de aceptación. El siguiente paso es automatizar esos mismos casos con JUnit 5 (`spring-boot-starter-test`, ya incluido en el backend), empezando por la pausa del check-in (`CheckIn.skip` y `CheckInCommandServiceImpl`), el rechazo de una fecha de turno ya cubierta (`CareShiftDateAlreadyCoveredException`) y el acceso denegado con `403` a un familiar sin vínculo.
+
 #### 4.2.3.6. Execution Evidence for Sprint Review
 
 Al cierre del Sprint 3, la aplicación Flutter del familiar, en su versión v2.0.0, quedó completa y conectada al backend en todas sus pestañas: Inicio, Alertas, Círculo, Mensajes y Cuenta. Ya no quedan secciones con datos de ejemplo. La aplicación Android del adulto mayor no tuvo cambios de código, ya que las historias del sprint que le corresponden estaban implementadas desde el Sprint 2, y se publicó como v3.0.0 junto con el resto de los productos. La landing page, también en su versión v3.0.0, incorpora la misión y la visión de VitalCare en la sección Conócenos, y el backend v3.0.0 ajustó las preguntas del check-in.
