@@ -11298,7 +11298,7 @@ El 1 de diciembre de 2026 se comprobó que el backend y la landing page seguían
 
 Durante el Sprint 3 el equipo continuó trabajando con la estrategia de control de versiones GitFlow. El desarrollo de la aplicación móvil Flutter, el ajuste del backend, la misión y la visión de la landing page y la documentación del informe se trabajaron en ramas independientes (`feature/*` y `fix/*`), cuyos cambios se integraron mediante Pull Requests. Esto permitió mantener la trazabilidad del trabajo de cada integrante.
 
-A continuación se presentan los analíticos de colaboración extraídos de GitHub Insights para los repositorios de la aplicación Flutter, del backend, de la landing page y del informe. Estos analíticos cubren del 14 de noviembre al 1 de diciembre de 2026 y no consideran los merge commits. Los datos de la aplicación Flutter, del backend y de la landing page corresponden a la rama `main`, y los del informe a la rama `develop`. El repositorio serenia-mobile-android no registró cambios de código en este periodo, por lo que su versión `v3.0.0` conserva el código de la `v2.0.0` publicada en el Sprint 2.
+A continuación se presentan los analíticos de colaboración extraídos de GitHub Insights para los repositorios de la aplicación Flutter, del backend, de la landing page y del informe. Estos analíticos cubren del 14 de noviembre al 1 de diciembre de 2026 y no consideran los merge commits. Los datos de la aplicación Flutter, del backend y de la landing page corresponden a la rama `main`, y los del informe corresponden a su resumen de actividad (Pulse) del 25 de noviembre al 2 de diciembre de 2026, la semana en la que se concentró su trabajo. El repositorio serenia-mobile-android no registró cambios de código en este periodo, por lo que su versión `v3.0.0` conserva el código de la `v2.0.0` publicada en el Sprint 2.
 
 **Resumen de actividad: Repositorio serenia-mobile-flutter (aplicación móvil)**
 
@@ -11369,21 +11369,21 @@ Se mergearon 2 Pull Requests: `feature/landing-mission-vision` (#13) hacia `deve
 **Resumen de actividad: Repositorio serenia-report (informe)**
 
 Top Committers: Repositorio serenia-report
-En la rama `develop` del informe se registraron 26 commits durante el Sprint 3: Arturouu con 17 commits, vicmacode con 8 commits y Carlsss28 con 1 commit. Arturouu preparó la estructura de la entrega TB2, corrigió la jerarquía de los encabezados, reorganizó los wireframes y mock-ups, unificó la numeración de imágenes y tablas y revisó la bibliografía, las conclusiones y la validación de la aplicación. vicmacode agregó el seguimiento de los hallazgos heurísticos, precisó el significado de la confirmación de entrega de las alertas, justificó los participantes del segmento familiar fuera del rango de edad y completó el periodo, los roles y el alcance del Sprint 2. Carlsss28 documentó el Sprint Planning 3, incluida la retrospectiva del Sprint 2.
+En el informe se registraron 65 commits durante el Sprint 3, realizados por los 5 integrantes del equipo. Arturouu preparó la estructura de la entrega TB2, corrigió la jerarquía de los encabezados, reorganizó los wireframes y mock-ups, unificó la numeración de imágenes y tablas, revisó la bibliografía y documentó la revisión del Sprint 3, junto con los videos de visualización y navegación de los Sprints 2 y 3. vicmacode agregó el seguimiento de los hallazgos heurísticos, precisó el significado de la confirmación de entrega de las alertas, justificó los participantes del segmento familiar fuera del rango de edad, completó el periodo, los roles, las tareas y la velocidad del Sprint 2, añadió los casos de aceptación ejecutados sobre el backend y actualizó las conclusiones. Carlsss28 documentó el Sprint Planning 3, incluida la retrospectiva del Sprint 2, y los analíticos de colaboración del sprint, corrigió la evidencia del Product Backlog y agregó un video de validación. brianna-salinas y Kelber Sandoval documentaron las entrevistas de validación de la aplicación Flutter con familiares.
 
 <div align="center">
 
-![insight](./assets/img/insight-sprint3/insights5.png)
+![insight](./assets/img/insight-sprint3/insight3_7.png)
   <br/><i>Imagen 216. Top committers del repositorio serenia-report durante el Sprint 3.</i>
 
 </div>
 
 Pull Requests mergeados: Repositorio serenia-report
-Se mergearon 13 Pull Requests hacia `develop` (del #183 al #195): `feature/new-tb2`, `feature/fix-headings`, `feature/standardize-mockups`, `feature/numbering-and-images`, `fix/alert-delivery-meaning`, `fix/heuristic-findings-follow-up`, `fix/family-segment-definition`, `fix/platform-scope-sprint-2`, `fix/lacx-flutter-roles`, `fix/sprint-2-period`, `fix/bibliography-cleanup`, `fix/app-validation-autonomous-use` y `feature/sprintplanning3`.
+Se mergearon 37 Pull Requests (del #183 al #219). La mayoría se integró a `develop` desde ramas como `feature/new-tb2`, `feature/sprintplanning3`, `feature/sprint-3-review`, `docs/app-validation` y `docs/sprint-videos`, y desde ramas `fix/` que atendieron las observaciones de la entrega anterior, como `fix/sprint-2-period`, `fix/alert-delivery-meaning`, `fix/heuristic-findings-follow-up` y `fix/acceptance-case-pause`. El Pull Request #215 integró `develop` a la rama principal.
 
 <div align="center">
 
-![insight](./assets/img/insight-sprint3/insights6.png)
+![insight](./assets/img/insight-sprint3/insight3_8.png)
   <br/><i>Imagen 217. Pull requests mergeados en el repositorio serenia-report durante el Sprint 3.</i>
 
 </div>
