@@ -12075,7 +12075,10 @@ En general, la sesión permitió observar una valoración positiva de las funcio
 
 **Entrevista 2: Enrique Guzmán Miranda**
 
-<p align="center"><i>Imagen 227. Captura de la entrevista de validación de la aplicación Flutter.</i></p>
+
+<img src="assets/img/interviews/entrevista_app_validation2.png" alt="Captura de la entrevista de validación de Serenia Flutter con Enrique Guzman Miranda" width="700"/>
+
+<p align="center"><i>Imagen 227. Captura de la entrevista de validación de la aplicación Flutter con Claudio Angel Moreno Palacios.</i></p>
 
 <br>
 
@@ -12117,6 +12120,17 @@ En general, la sesión permitió observar una valoración positiva de las funcio
 
 **Resumen:**
 
+Durante la sesión, Enrique Guzmán Miranda probó Serenia desde el rol de familiar, utilizando la aplicación Flutter para unirse al círculo de Dani y conocer las herramientas disponibles para acompañarlo a distancia.
+
+La entrevista comenzó en la pantalla de inicio, donde se presentan las opciones "Crear mi cuenta" y "Ya tengo mi cuenta". El participante creó una cuenta nueva, ingresó sus nombres y su correo, y eligió su parentesco con el adulto mayor entre las opciones disponibles (hijo, hija, nieto, nieta u otro). Luego ingresó el código de invitación y el código de verificación, con lo cual accedió al círculo familiar de Dani.
+
+Una vez dentro, se exploró el menú inferior, que incluye las secciones de Círculo, Mensajes y Cuenta. En estas secciones se mostró el historial de mensajes que Dani envía al círculo, los turnos de atención para cuidarlo, las alertas y las notas compartidas, además de la posibilidad de recibir audios e imágenes. También se revisó dónde editar los datos personales.
+
+Para probar la función de ayuda, Dani presionó el botón de alerta desde su aplicación. El participante recibió el aviso, pudo ver la alerta y marcó que se encargaba de la situación hasta resolverla. A continuación, consultó el check-in de Dani para conocer cómo se sentía y revisó los audios e imágenes que había enviado. Finalmente, se mostraron los datos del círculo, la opción de cambiar la contraseña y la opción de salir del círculo.
+
+Al finalizar, se le preguntó su opinión sobre la navegación y la interfaz de la aplicación. Enrique Guzmán Miranda la calificó como muy interesante y destacó que permite entrar en contacto rápidamente con la familia, enviar mensajes para comunicarse y estar enterado de la situación del adulto mayor en tiempo real.
+
+En general, la sesión permitió observar una valoración positiva de las funciones principales de registro, vinculación al círculo, alertas, seguimiento del check-in y comunicación familiar. El participante no señaló aspectos por mejorar y manifestó que el trabajo le parece bien.
 
 <br>
 
