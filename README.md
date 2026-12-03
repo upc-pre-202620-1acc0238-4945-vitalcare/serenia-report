@@ -9977,7 +9977,7 @@ Los 5 integrantes del equipo participaron en la implementación de la plataforma
 | **Sprint 2** | Sprint 2 |
 |---|---|
 | **Sprint Planning Background** | 
-| Date | 2026-11-07 |
+| Date | 2026-10-11 |
 | Sprint Period | 2026-10-11 al 2026-11-13 |
 | Evidence Cut-off | 2026-11-13. Versiones evaluadas: backend v2.0.0 (2026-11-12), aplicación Android v2.0.0 y aplicación Flutter v1.0.0 (2026-11-13). |
 | Time | 11:00 AM |
@@ -10784,7 +10784,7 @@ Se mergearon 4 Pull Requests hacia `develop`: `feature/README` (#11), `feature/p
 | **Sprint 3** | Sprint 3 |
 |---|---|
 | **Sprint Planning Background** | |
-| Date | 2026-11-25 |
+| Date | 2026-11-14 |
 | Sprint Period | 2026-11-14 al 2026-12-01 |
 | Evidence Cut-off | 2026-12-01. Versiones evaluadas: backend v3.0.0, aplicación Flutter v2.0.0, aplicación Android v3.0.0 y landing page v3.0.0 (2026-12-01). |
 | Time | 16:45 pm |
