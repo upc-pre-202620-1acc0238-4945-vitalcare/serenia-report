@@ -27,7 +27,7 @@
 </table>
 <br>
 <p align="center"><strong>Período 202620</strong></p>
-<p align="center"><strong>Noviembre 2026</strong></p>
+<p align="center"><strong>Diciembre 2026</strong></p>
 
 <br>
 
@@ -116,7 +116,7 @@
     </tr>
       <tr>
       <td><b>Cuarta Entrega (TB2)</b></td>
-      <td>1/12/2026</td>
+      <td>2/12/2026</td>
       <td>
         Contreras Torres, Arturo Valentino <br>
         <p></p>
